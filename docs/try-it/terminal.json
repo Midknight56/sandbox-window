@@ -1,5 +1,5 @@
 {
- "note": "Text printed by the real commands during the film run of 22 Dec 2026, copied from the recorded film. Times are the time each command took. Agent session ids are shortened. One dash in the agent's reply is shown as a comma. The data folder in the saved file path is left out.",
+ "note": "Text printed by the real commands during the film run of 22 Dec 2026, copied from the recorded film. Times are the time each command took. Agent session ids are shortened. The data folder in the saved file path is left out.",
  "solutions": {
   "command": "sbw list solutions",
   "took": "0.8 s",
@@ -28,7 +28,7 @@
  "decide": {
   "command": "sbw decide 0953b3b0433446e8a6426aaaacba5394 approve --by Maya",
   "took": "7.7 s",
-  "text": "Next Steps has been updated to: \"Send the revised plan to the buyer on Friday.\"\n\nYour opportunity has been updated. The Opportunity Quality Score may be recalculated based on these changes, let me know if you'd like to check your updated score.\nSession: session-84b97592-...\nStatus: complete"
+  "text": "Next Steps has been updated to: \"Send the revised plan to the buyer on Friday.\"\n\nYour opportunity has been updated. The Opportunity Quality Score may be recalculated based on these changes — let me know if you'd like to check your updated score.\nSession: session-84b97592-...\nStatus: complete"
  },
  "events": {
   "command": "sbw events tail --since 1h",
