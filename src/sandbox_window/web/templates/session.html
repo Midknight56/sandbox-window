@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block split_class %} split-wide{% endblock %}
+{% block you %}
+<p><a class="btn" href="/sessions" data-testid="back">All recordings</a></p>
+<h3>{{ name }}</h3>
+{% for item in items if item.side == "you" %}
+<div class="msg" data-testid="you-item">
+  {% if item.kind == "decision" %}Decision: {{ item.decision }}{% if item.message %} ({{ item.message }}){% endif %}
+  {% elif item.kind == "document" %}File: {{ item.filename }}
+  {% else %}{{ item.text | pieces }}{% endif %}
+</div>
+{% else %}<p class="empty">Nothing sent.</p>{% endfor %}
+{% endblock %}
+{% block aws %}
+{% for item in items if item.side == "aws" %}
+<div class="msg{% if item.kind == 'approval' %} card-warn{% endif %}" data-testid="aws-item">
+  {% if item.kind == "approval" %}Asks for approval: {{ item.tool_name }}<pre>{{ item.parameters | tojson(indent=2) }}</pre>
+  {% else %}{{ item.text | pieces }}{% endif %}
+</div>
+{% else %}<p class="empty">Nothing answered.</p>{% endfor %}
+{% endblock %}

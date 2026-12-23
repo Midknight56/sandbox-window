@@ -1,0 +1,143 @@
+A partner team that follows the AWS developer guide for the Sandbox meets two limits on day one. The guide page ["Testing in a sandbox for the Selling API"](https://docs.aws.amazon.com/partner-central/latest/developer-guide/testing-sandbox.html) says: “Use the default solution "S-1234567" for testing the AssociateOpportunity action.” On 22 Dec 2026 the real Sandbox refused that id with its own words, “added to the opportunity is not Valid”, and ListSolutions returned 0 solutions, so 0 test deals could reach the Committed or Launched stage ([probe results](https://github.com/Midknight56/sandbox-window/blob/main/docs/PROBE-RESULTS.md)). The guide page ["Testing in a sandbox"](https://docs.aws.amazon.com/partner-central/latest/developer-guide/testing.html) also says: “AWS does not provide a user interface to the sandbox environment.” It adds that AWS refreshes the sandbox data once per year, so the Sandbox has 1 refresh a year and 0 screens from AWS.
+
+Sandbox Window is for the people who build on the Partner Central APIs and the Partner Central agent, such as a partner's integration developer. It gives the Sandbox a screen, a reset and an AWS side you can play. You seed invented customers into the Sandbox from a file, so a lost pipeline is one command to rebuild. You see the pipeline on a board. You play the AWS review yourself, watch the change arrive, save a copy and put it back, and ask the Partner Central agent a question. Every write the agent wants to make waits for a named person's yes.
+
+It fits the theme because it brings Partner Central into the tools a team already uses: a web screen, a command line, and a plugin (an MCP server, nine tools) for a coding tool. It is for Track 4, Community Connectors, under the Apache 2.0 licence. It uses the Partner Central agent through the Partner Central MCP server, and the Partner Central APIs: Selling (opportunities), Benefits, Account and Revenue Measurement.
+
+## Judging criteria at a glance
+
+**Technological Implementation.** Every call goes through one kit, `pckit`. It signs the agent calls with SigV4 and reads the agent's reply, including the approval request ([mcp_client.py](https://github.com/Midknight56/sandbox-window/blob/main/src/pckit/mcp_client.py), [agent_reply.py](https://github.com/Midknight56/sandbox-window/blob/main/src/pckit/agent_reply.py)). A guard refuses any write to the live `AWS` catalog before a call is made ([guard.py](https://github.com/Midknight56/sandbox-window/blob/main/src/pckit/guard.py)). A write waits for a named person in a local store ([approvals.py](https://github.com/Midknight56/sandbox-window/blob/main/src/pckit/approvals.py)). The kit also holds an in memory Sandbox that follows the rules the real one showed us ([fake.py](https://github.com/Midknight56/sandbox-window/blob/main/src/pckit/fake.py)). On 22 Dec 2026 the 5 live contract cases ran once on the real Sandbox: 3 matched what the in memory Sandbox does, 2 stayed skipped with AWS's own refusal text (they need a Launched opportunity), and 0 were wrong. Then 2 of 2 replay pages matched the recorded real agent sessions they were made from, step by step, with 0 misses ([results-2026-12-22.json](https://github.com/Midknight56/sandbox-window/blob/main/docs/outside-check/results-2026-12-22.json), [outside_check.py](https://github.com/Midknight56/sandbox-window/blob/main/tools/outside_check.py)). Proof today: 733 tests pass with no live call (660 unit, 5 contract on the fake, 68 end to end in a headless browser), and 14 probes asked the real Sandbox real questions ([PROBE-RESULTS.md](https://github.com/Midknight56/sandbox-window/blob/main/docs/PROBE-RESULTS.md)).
+
+**Design.** One product, not a proof of concept: 11 screens (board, opportunity, invitations, benefits, revenue, events, sessions, session, seed, contract, about), the same actions on a command line with 15 commands, and a plugin with 9 tools. The screens run at 3 sizes in the tests (1366 by 768, 1920 by 1080 and a 390 pixel phone), and a test fails on any console error, any sideways scroll and any text that spills out of its box ([conftest.py](https://github.com/Midknight56/sandbox-window/blob/main/tests/e2e/conftest.py), [app.py](https://github.com/Midknight56/sandbox-window/blob/main/src/sandbox_window/web/app.py)). Every 12 digit number shows as `1234••••5678`. Writes are one a second.
+
+**Potential Impact.** The audience is a partner's integration developer, and the problem is in AWS's own guide (the story above). Today the tool seeds 20 invented opportunities from 3 fixture files ([fixtures](https://github.com/Midknight56/sandbox-window/tree/main/fixtures)), and a test proves that a second seed creates nothing new. On the real Sandbox it closed 33 leftover test records in one run with 0 failures and said "Nothing to tidy" on the second run ([TEST-LOG.md](https://github.com/Midknight56/sandbox-window/blob/main/docs/TEST-LOG.md)). It also writes down every rule the Sandbox enforced, with AWS's own refusal text, so the next developer does not find them again ([PROBE-RESULTS.md](https://github.com/Midknight56/sandbox-window/blob/main/docs/PROBE-RESULTS.md)). We have not yet measured hours saved.
+
+**Innovation/Idea.** AWS gives no screen and no AWS side in the Sandbox. This tool plays the AWS review, so a partner can see an opportunity go from Pending Submission to Approved ([play.py](https://github.com/Midknight56/sandbox-window/blob/main/src/sandbox_window/play.py)). It saves and restores a pipeline ([snapshot.py](https://github.com/Midknight56/sandbox-window/blob/main/src/sandbox_window/snapshot.py)). It runs a contract check that tells you when the agent stops answering the way you rely on ([contract.py](https://github.com/Midknight56/sandbox-window/blob/main/src/sandbox_window/contract.py)). It turns a recorded agent session into a page that needs no network ([replay_export.py](https://github.com/Midknight56/sandbox-window/blob/main/src/sandbox_window/replay_export.py)). We did not compare it with other projects.
+
+**Presentation.** The board below was read from the real Sandbox on 22 Dec 2026, with Committed and Launched empty because the Sandbox has no valid solution (a [phone width picture](https://github.com/Midknight56/sandbox-window/blob/main/docs/pictures/board-phone.png) is in the repo too). Two diagrams are in the repo: [architecture](https://github.com/Midknight56/sandbox-window/blob/main/docs/pictures/architecture.png) and the [flow with three approval points](https://github.com/Midknight56/sandbox-window/blob/main/docs/pictures/flow.png); their sources are [architecture.mmd](https://github.com/Midknight56/sandbox-window/blob/main/docs/diagrams/architecture.mmd) and [flow.mmd](https://github.com/Midknight56/sandbox-window/blob/main/docs/diagrams/flow.mmd).
+
+![The Sandbox Window board, read from the real Sandbox on 22 Dec 2026](docs/pictures/board.png)
+
+The picture above is the board as it was on 22 Dec 2026.
+
+Film (2:52, with voice and captions): https://www.youtube.com/watch?v=zCua5n7G0BY
+
+Try it in a browser with no AWS account (a recorded walk through, no login): https://sandbox-window-walk.pages.dev/
+
+What the Sandbox does not allow: the stages Committed and Launched need a valid solution, and this Sandbox has none (`S-1234567` was refused). The seed stops there and prints the Sandbox's own words. Revenue entries need a Launched opportunity, so they are not shown working.
+
+## What runs on real data in the film
+
+Everything in the film ran live on the real Sandbox catalog on 22 Dec 2026. Nothing is a mock up. The terminal in the film types a command and runs that exact command. The time each one took is printed under it.
+
+| Part of the film | What ran | Real data |
+| --- | --- | --- |
+| The board | The web screens (`sbw serve --showcase`) | 14 records read live from the Sandbox catalog |
+| The two AWS guide pages | Loaded live, with the sentences marked | AWS's own words |
+| Raw JSON, `sbw list solutions` | The command line | The catalog's records, and its empty solution list |
+| Play the AWS side | One approve that worked, and one change that AWS refused | AWS's own refusal text (an Approved review cannot be changed back) |
+| `sbw seed week-of-pipeline` | Run again on the real catalog | Created 0, skipped 11, one deal brought up to date, and AWS's own refusals for Committed and Launched |
+| `sbw snapshot save` and `restore` | Save is real; restore is a dry run | Every record read live; nothing is missing today, so nothing is restored |
+| `sbw ask` and `sbw decide` | The Partner Central agent, 2 messages | A write that waits for a named person's yes, then changes the next steps in AWS |
+| `sbw events tail` | The poller | The changes made a few minutes earlier |
+| The plugin | A short client calls `sbw mcp` over stdio | Nine tools, one live read |
+| The contract and outside check | `docs/outside-check/results-2026-12-22.json` | 7 checks, 5 matched, 2 refused with AWS's text, 0 wrong |
+
+What the film does not show: any Committed or Launched card, any revenue entry, and a wipe of the Sandbox. The Sandbox refuses the first two and cannot delete a record. Details, call counts and the rule found on camera are in [docs/FILM.md](https://github.com/Midknight56/sandbox-window/blob/main/docs/FILM.md).
+
+## Try it
+
+You need Python 3.12 or newer, and for the live steps an AWS key for an IAM user (a login made for programs) that may use the Partner Central APIs. Use the Sandbox catalog only.
+
+0. Want to see it first, with no key and no network? Run `python tools/build_try_it.py`, then open `try-it\index.html`. It is a recorded walk through of one real run, made from files. The hosted copy is at https://sandbox-window-walk.pages.dev/.
+1. Install: `python -m venv .venv`, then `.venv\Scripts\python -m pip install -e ".[dev]"`.
+2. Run the checks with no key and no network use: `.venv\Scripts\python tools\gate.py --no-live`. It runs lint, unit, contract on the fake and end to end.
+3. Point the tool at your key: set `PCKIT_KEY_FILE` to a JSON file with `aws_access_key_id` and `aws_secret_access_key`, or set `PCKIT_PROFILE` to an AWS profile.
+4. Check the four doctor tests: `sbw doctor`.
+5. Look at what the seed would do: `sbw seed week-of-pipeline --dry-run`. Then run it without `--dry-run`.
+6. Open the screens: `sbw serve`, then go to `http://127.0.0.1:8765`.
+7. Play the AWS side from the command line or the opportunity page: `sbw play approve <opportunity id>`, with an id from `sbw list opportunities`.
+8. Save a copy with `sbw snapshot save NAME`. A restore is a dry run until you add `--apply`.
+9. For a coding tool: copy `integrations/mcp-client/mcp.example.json` into your MCP client's settings and run `sbw mcp`.
+
+The first AWS call after a new Sandbox partner is made can be refused for about a minute. The kit waits and tries again for up to 120 seconds.
+
+## Set up
+
+```
+python -m venv .venv
+.venv\Scripts\python -m pip install -e ".[dev]"
+```
+
+## What is in the kit
+
+| Part | What it does |
+| --- | --- |
+| `pckit.config` | Settings from the environment. Never reads or prints a key. |
+| `pckit.guard` | Refuses every write to the live `AWS` catalog. |
+| `pckit.aws` | Sessions and clients. Waits out the short delay after a new partner is made. |
+| `pckit.selling` | Opportunities, engagements, invitations, and Sandbox only helpers that play the AWS side. |
+| `pckit.revenue` | Revenue attributions and monthly allocations. |
+| `pckit.benefits`, `pckit.account` | Benefits (read only) and the Sandbox partner. |
+| `pckit.mcp_client`, `pckit.agent_reply`, `pckit.approvals` | The Partner Central agent: signed calls, reading replies, and a person's approval of each write. |
+| `pckit.documents` | Upload a file for the agent. |
+| `pckit.cassette`, `pckit.redact` | Record and replay calls with account numbers and emails hidden. |
+| `pckit.fake` | An in memory stand in that follows what the Sandbox does. |
+| `pckit.ratelimit`, `pckit.clock`, `pckit.errors` | Rate limits, the month lock clock, errors. |
+
+## Tests
+
+```
+.venv\Scripts\python -m pytest -q
+```
+
+No test calls AWS. `tests\contract` also runs against the real Sandbox when a key file exists and `PCKIT_CONTRACT_LIVE=yes` is set.
+
+## Probes
+
+`probes\p01_identity.py` to `probes\p14_scope.py` are small scripts that ask the Sandbox real questions and save the answers in `probes\out` (not in git). The masked results are in `docs\PROBE-RESULTS.md`. Probe P1 makes a Sandbox partner if none exists: it uses the legal name in the environment variable `PCKIT_PARTNER_LEGAL_NAME` (default `Example Partner Ltd`) and a contact file named by `PCKIT_ALLIANCE_LEAD_FILE`.
+
+## Safety
+
+The kit only writes to the `Sandbox` catalog. Account numbers are masked before anything is saved or shown.
+
+## Sandbox Window
+
+`sbw` gives the Sandbox a screen, a reset and an AWS side you can play.
+
+| Command | What it does |
+| --- | --- |
+| `sbw doctor` | Four checks: identity, partner, selling read, agent hello. |
+| `sbw list <kind>` and `sbw get <kind> <id>` | Read opportunities, invitations, benefit applications, attributions, allocations, solutions. |
+| `sbw seed <fixture> [--dry-run]` | Put invented customers into the Sandbox. Running it twice creates nothing new. |
+| `sbw play approve`, `action-required`, `referral` | Play the AWS side. |
+| `sbw snapshot save`, `restore [--apply]`, `list` | Save the pipeline, put back what is missing. A restore is a dry run unless you add `--apply`. |
+| `sbw events tail [--since 15m]` | Opportunities that changed. |
+| `sbw ask`, `sbw decide` | Talk to the Partner Central agent. A write waits for a named person's decision. |
+| `sbw contract run`, `report` | Check that the agent still answers the way we rely on, and compare with the last run. |
+| `sbw record on NAME`, `off`, `sbw export-replay NAME --out DIR` | Record an agent session and turn it into a page with no network use. |
+| `sbw serve [--port 8765] [--showcase]` | The screens, on `127.0.0.1` only. `--showcase` leaves the label (fictional) off the customer names. |
+| `sbw mcp` | The same tools for a coding tool, over stdio. See `integrations`. |
+
+Fixtures are in `fixtures` (`week-of-pipeline`, `revenue-month`, `launch-day`). Every company ends with "(fictional)" and every address is `example.com`.
+
+### What the Sandbox allows today
+
+The seed goes as far as the Sandbox lets it and prints the Sandbox's own words for each step it refuses. Found on the real Sandbox:
+a past target close date is refused on create; an AWS referral is made but never listed; the stage can change only after the review status is set, and not while AWS asks for changes; an Approved review cannot be changed back, so playing the approve is one way only; Committed and Launched need a valid solution, and the Sandbox has none. See `docs/PROBE-RESULTS.md`.
+
+### Gate
+
+```
+.venv\Scripts\python tools\gate.py
+```
+
+Lint, unit, contract on the fake, end to end in a headless browser (three sizes), then a short run against the real Sandbox when a key file exists. The whole gate waits while a game runs.
+
+### Use it from a coding tool
+
+`sbw mcp` is an MCP server over stdio with nine tools. The plugin works with any MCP client (a program that talks to tools over the MCP protocol). `integrations/mcp-client/mcp.example.json` is an example config. It was run in one coding tool on 22 Dec 2026: the server connected, listed its nine tools and answered a `sandbox_status` call from the real Sandbox. Run it from the repo folder, or change the command to the full path of `sbw.exe`. No other coding tool has been tried.
+
+### Tidy up
+
+The Sandbox cannot delete an opportunity. `sbw tidy` lists what is not in the seed set. `sbw tidy --yes` moves those records out of the way (review set to Approved, stage Closed Lost with a reason, one write a second). The board hides them by default and folds Closed Lost. A closed record keeps its identifier.

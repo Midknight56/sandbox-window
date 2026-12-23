@@ -1,0 +1,43 @@
+{
+ "note": "Text printed by the real commands during the film run of 22 Dec 2026, copied from the recorded film. Times are the time each command took. Agent session ids are shortened. One dash in the agent's reply is shown as a comma. The data folder in the saved file path is left out.",
+ "solutions": {
+  "command": "sbw list solutions",
+  "took": "0.8 s",
+  "text": "No solutions."
+ },
+ "seed": {
+  "command": "sbw seed week-of-pipeline",
+  "took": "14.3 s",
+  "text": "week-of-pipeline.\nCreated 0. Skipped 11 (already there). Failed 0.\nBrought up to date 1: kestrel-logistics (move to Qualified).\nThe Sandbox refused these steps (the rest went on):\n  move to Committed: ValidationException: BUSINESS_VALIDATION_EXCEPTION relatedEntityIdentifiers.solutions:Specify a valid solution before moving the opportunity to \"Committed\" or \"Launched\" stage. \"Other\" is not an acceptable value as a solution offered once a deal has progressed beyond Business Validation. Solutions can be managed in Solutions page (https://partnercentral.awspartner.com/partnercentral2/s/offeringlistview). See Creating a solution (https://docs.aws.amazon.com/partner-central/latest/builder-guide/creating-a-solution.html) for more information. (sable-ridge-winery)\n  move to Launched: ValidationException: BUSINESS_VALIDATION_EXCEPTION relatedEntityIdentifiers.solutions:Specify a valid solution before moving the opportunity to \"Committed\" or \"Launched\" stage. \"Other\" is not an acceptable value as a solution offered once a deal has progressed beyond Business Validation. Solutions can be managed in Solutions page (https://partnercentral.awspartner.com/partnercentral2/s/offeringlistview). See Creating a solution (https://docs.aws.amazon.com/partner-central/latest/builder-guide/creating-a-solution.html) for more information. (tidewell-marine)"
+ },
+ "snapshot_save": {
+  "command": "sbw snapshot save film",
+  "took": "43 s",
+  "text": "Saved snapshots\\film.json"
+ },
+ "snapshot_restore": {
+  "command": "sbw snapshot restore film",
+  "took": "0.4 s",
+  "text": "snapshot film. Dry run: 0 opportunities would be made. Nothing was written.\n27 not ours, not restored."
+ },
+ "ask": {
+  "command": "sbw ask \"Set the next steps of O16579824 to: Send the revised plan to the buyer on Friday.\"",
+  "took": "14.4 s",
+  "text": "Prerequisites aren't met, but the request is about an opportunity, so I'll route it to the opportunity agent.\nI'll update that now.\nSession: session-84b97592-...\nStatus: requires_approval\nNeeds your approval (0953b3b0433446e8a6426aaaacba5394): update_opportunity_enhanced {\"payload\": {\"Identifier\": \"O16579824\", \"LifeCycle\": {\"NextSteps\": \"Send the revised plan to the buyer on Friday.\"}}}\nAnswer with: sbw decide 0953b3b0433446e8a6426aaaacba5394 approve|reject|override --by NAME"
+ },
+ "decide": {
+  "command": "sbw decide 0953b3b0433446e8a6426aaaacba5394 approve --by Maya",
+  "took": "7.7 s",
+  "text": "Next Steps has been updated to: \"Send the revised plan to the buyer on Friday.\"\n\nYour opportunity has been updated. The Opportunity Quality Score may be recalculated based on these changes, let me know if you'd like to check your updated score.\nSession: session-84b97592-...\nStatus: complete"
+ },
+ "events": {
+  "command": "sbw events tail --since 1h",
+  "took": "3.6 s",
+  "text": "2026-12-23T00:17:35.240000+00:00  Opportunity Updated (polled)  O16586915\n2026-12-23T00:35:42.653000+00:00  Opportunity Updated (polled)  O16579677\n2026-12-23T00:39:18.086000+00:00  Opportunity Updated (polled)  O16579824"
+ },
+ "mcp": {
+  "command": "python film/mcp_client.py",
+  "took": "4.5 s",
+  "text": "The plugin has 9 tools:\n  sandbox_status\n  sandbox_list\n  sandbox_get\n  sandbox_seed\n  sandbox_play_aws\n  sandbox_snapshot\n  sandbox_events\n  agent_ask\n  agent_decide\n\ncall sandbox_list {\"kind\": \"opportunities\"}\nThe first five open records it returned:\n  O16579824  Prospect              Tidewell Marine Supply\n  O16579677  Qualified             Kestrel Logistics\n  O16579686  Business Validation   Northgate Tool and Die\n  O16579684  Business Validation   Quillon Printworks\n  O16579678  Technical Validation  Marrow Street Bakery Group"
+ }
+}

@@ -1,0 +1,268 @@
+# A week of pipeline for a small software partner. Every company and person is invented.
+name: week-of-pipeline
+partner_solution: S-1234567
+opportunities:
+  - key: harbour-loom
+    company: Harbour Loom (fictional)
+    website: https://example.com/harbour-loom
+    industry: Professional Services
+    country: US
+    title: Order desk on a hosted tool
+    problem: >-
+      Harbour Loom re-keys supplier orders by hand and loses about a day each week to it. The head of
+      operations wants a hosted tool before the planning cycle in March, and the current vendor contract
+      ends then. The team compared two tools and wants a pilot with five users. The budget sits with
+      the head of operations.
+    delivery_models: [SaaS or PaaS]
+    monthly_spend_usd: 4000
+    stage: Prospect
+    target_close: +60d
+    next_steps: Send the intro deck by {date:+3d}.
+    primary_need: Co-Sell - Technical Consultation
+    opportunity_type: Net New Business
+    contacts:
+      - {first_name: Mara, last_name: Quill, email: mara.quill@example.com, title: Head of Operations}
+    submit: false
+  - key: oak-anchor-dental
+    company: Oak and Anchor Dental (fictional)
+    website: https://example.com/oak-anchor
+    industry: Healthcare
+    country: US
+    title: Recall reminders
+    problem: >-
+      Oak and Anchor Dental sends patient recall reminders by phone and about a third are missed. The
+      practice manager wants automatic reminders by text and email before the new year. The current
+      booking vendor offers it at twice the price. A one clinic pilot is the evaluation. The practice
+      manager holds the budget.
+    delivery_models: [SaaS or PaaS]
+    monthly_spend_usd: 900
+    stage: Prospect
+    target_close: +40d
+    next_steps: Share the pilot plan by {date:+4d}.
+    primary_need: Co-Sell - Pricing Assistance
+    opportunity_type: Net New Business
+    contacts:
+      - {first_name: Ines, last_name: Park, email: ines.park@example.com, title: Practice Manager}
+    submit: false
+  - key: brightwater-coop
+    company: Brightwater Cooperative (fictional)
+    website: https://example.com/brightwater
+    industry: Wholesale and Distribution
+    country: US
+    title: Member ordering portal
+    problem: >-
+      Brightwater Cooperative takes member orders by email and fax. Errors cost the co-op money each
+      month and the board asked for an online portal this year. Two portal vendors were compared and
+      both were too heavy. A demo for the board is booked. The finance lead owns the budget.
+    delivery_models: [SaaS or PaaS]
+    monthly_spend_usd: 3200
+    stage: Qualified
+    target_close: +55d
+    next_steps: Prepare the board demo for {date:+9d}.
+    primary_need: Co-Sell - Business Presentation
+    opportunity_type: Net New Business
+    contacts:
+      - {first_name: Rhea, last_name: Voss, email: rhea.voss@example.com, title: Finance Lead}
+    submit: true
+    aws_review: Approved
+  - key: kestrel-logistics
+    company: Kestrel Logistics (fictional)
+    website: https://example.com/kestrel
+    industry: Transportation and Logistics
+    country: US
+    title: Driver app rollout
+    problem: >-
+      Kestrel Logistics gives drivers paper manifests, and proof of delivery takes days to reach billing.
+      The operations director wants a driver app live before the spring contracts renew. The current
+      vendor app was dropped after poor reviews. A pilot with ten drivers will decide it. The operations
+      director holds the budget.
+    delivery_models: [SaaS or PaaS]
+    monthly_spend_usd: 6000
+    stage: Qualified
+    target_close: +50d
+    next_steps: Confirm the ten pilot drivers by {date:+6d}.
+    primary_need: Co-Sell - Technical Consultation
+    opportunity_type: Net New Business
+    contacts:
+      - {first_name: Jonah, last_name: Fell, email: jonah.fell@example.com, title: Operations Director}
+    submit: true
+    aws_review: Action Required
+    aws_review_comments: Add the pilot start date and the budget owner.
+  - key: marrow-street-bakery
+    company: Marrow Street Bakery Group (fictional)
+    website: https://example.com/marrow-street
+    industry: Retail
+    country: US
+    title: Shop floor ordering
+    problem: >-
+      Marrow Street Bakery Group has six shops that order flour and butter by phone each night. Waste is
+      high because orders drift from sales. The founder wants one shared order sheet tied to sales
+      before the holiday rush. Two inventory tools were tried and dropped as too complex. A two shop
+      trial is planned. The founder signs.
+    delivery_models: [SaaS or PaaS]
+    monthly_spend_usd: 1800
+    stage: Technical Validation
+    target_close: +45d
+    next_steps: Run the two shop trial from {date:+7d}.
+    primary_need: Co-Sell - Architectural Validation
+    opportunity_type: Net New Business
+    contacts:
+      - {first_name: Priya, last_name: Anand, email: priya.anand@example.com, title: Founder}
+    submit: true
+    aws_review: Approved
+  - key: alder-health
+    company: Alder Health Partners (fictional)
+    website: https://example.com/alder-health
+    industry: Healthcare
+    country: US
+    title: Referral tracking
+    problem: >-
+      Alder Health Partners tracks specialist referrals in email and one in five is lost. The clinical
+      director wants a tracker with reminders before the next audit. The current system is a shared
+      inbox. Two clinics will test it for a month. The clinical director owns the budget.
+    delivery_models: [SaaS or PaaS]
+    monthly_spend_usd: 2200
+    stage: Technical Validation
+    target_close: +42d
+    next_steps: Set up the two clinic test by {date:+8d}.
+    primary_need: Co-Sell - Architectural Validation
+    opportunity_type: Net New Business
+    contacts:
+      - {first_name: Wes, last_name: Ito, email: wes.ito@example.com, title: Clinical Director}
+    submit: true
+    aws_review: Action Required
+    aws_review_comments: Name the two clinics and the test start date.
+  - key: quillon-printworks
+    company: Quillon Printworks (fictional)
+    website: https://example.com/quillon
+    industry: Manufacturing
+    country: US
+    title: Job quote engine
+    problem: >-
+      Quillon Printworks quotes print jobs by hand and answers take two days, so some buyers go
+      elsewhere. The sales lead wants instant quotes before the autumn catalogue season. The current
+      tool is a workbook only one person understands. A side by side test on last month's jobs is the
+      evaluation. The sales lead holds the budget.
+    delivery_models: [SaaS or PaaS]
+    monthly_spend_usd: 3500
+    stage: Business Validation
+    target_close: +35d
+    next_steps: Share the quote test results by {date:+6d}.
+    primary_need: Co-Sell - Total Cost of Ownership Evaluation
+    opportunity_type: Net New Business
+    contacts:
+      - {first_name: Dana, last_name: Holt, email: dana.holt@example.com, title: Sales Lead}
+    submit: true
+    aws_review: Approved
+  - key: northgate-tool-die
+    company: Northgate Tool and Die (fictional)
+    website: https://example.com/northgate
+    industry: Manufacturing
+    country: US
+    title: Machine downtime log
+    problem: >-
+      Northgate Tool and Die logs machine downtime on paper and cannot see patterns. The plant manager
+      wants a simple log with weekly reports before the insurance review. The current process is a
+      clipboard by each machine. A trial on three machines will decide it. The plant manager has the
+      budget.
+    delivery_models: [SaaS or PaaS]
+    monthly_spend_usd: 1500
+    stage: Business Validation
+    target_close: +30d
+    next_steps: Review the three machine trial by {date:+10d}.
+    primary_need: Co-Sell - Pricing Assistance
+    opportunity_type: Net New Business
+    contacts:
+      - {first_name: Gus, last_name: Marlow, email: gus.marlow@example.com, title: Plant Manager}
+    submit: true
+    aws_review: Approved
+  - key: sable-ridge-winery
+    company: Sable Ridge Winery (fictional)
+    website: https://example.com/sable-ridge
+    industry: Retail
+    country: US
+    title: Club shipments
+    problem: >-
+      Sable Ridge Winery ships club boxes by hand lists and gets about ten address errors each cycle.
+      The owner wants a shipping tool tied to the club list before the next release. The current
+      process is a spreadsheet and a courier website. A single cycle test is the evaluation. The owner
+      approves the spend.
+    delivery_models: [SaaS or PaaS]
+    monthly_spend_usd: 1200
+    stage: Committed
+    target_close: +20d
+    next_steps: Sign the order form by {date:+10d}.
+    primary_need: Co-Sell - Deal Support
+    opportunity_type: Net New Business
+    contacts:
+      - {first_name: Lena, last_name: Boyd, email: lena.boyd@example.com, title: Owner}
+    submit: true
+    aws_review: Approved
+  - key: tidewell-marine
+    company: Tidewell Marine Supply (fictional)
+    website: https://example.com/tidewell
+    industry: Wholesale and Distribution
+    country: US
+    title: Dealer price lists
+    problem: >-
+      Tidewell Marine Supply sends dealer price lists as files and dealers quote old prices. The sales
+      manager wanted one live price list before the boat show, and the tool is now in use. The old
+      process was emailed workbooks. The trial ran with eight dealers and passed. The sales manager owns
+      the budget.
+    delivery_models: [SaaS or PaaS]
+    monthly_spend_usd: 2700
+    stage: Launched
+    target_close: -5d
+    next_steps: Collect dealer feedback by {date:+14d}.
+    primary_need: Co-Sell - Deal Support
+    opportunity_type: Net New Business
+    contacts:
+      - {first_name: Omar, last_name: Teague, email: omar.teague@example.com, title: Sales Manager}
+    submit: true
+    aws_review: Approved
+    customer_aws_account: "444455556666"
+  - key: foxglove-education
+    company: Foxglove Education Trust (fictional)
+    website: https://example.com/foxglove
+    industry: Education
+    country: US
+    title: Attendance reports
+    problem: >-
+      Foxglove Education Trust builds attendance reports by hand across four schools. The data lead
+      wanted automatic reports before the term started. The trust chose a competitor with a bundled
+      package. The evaluation compared two tools on one school. The data lead held the budget but the
+      board chose the bundle.
+    delivery_models: [SaaS or PaaS]
+    monthly_spend_usd: 800
+    stage: Closed Lost
+    closed_lost_reason: Price
+    target_close: -10d
+    next_steps: Check back next term.
+    primary_need: Co-Sell - Pricing Assistance
+    opportunity_type: Net New Business
+    contacts:
+      - {first_name: Nell, last_name: Ward, email: nell.ward@example.com, title: Data Lead}
+    submit: true
+    aws_review: Approved
+  - key: referral-bluefin
+    company: Bluefin Print Studio (fictional)
+    website: https://example.com/bluefin
+    industry: Media and Entertainment
+    country: US
+    title: Proof approval flow
+    problem: >-
+      Bluefin Print Studio approves proofs by email and loses track of versions. An AWS contact passed
+      the lead and the studio wants a shared approval flow before the next big campaign. The incumbent
+      is email and chat. A pilot on one client account is planned. The creative director owns the
+      budget.
+    delivery_models: [SaaS or PaaS]
+    monthly_spend_usd: 1600
+    stage: Prospect
+    target_close: +50d
+    next_steps: Reply to the AWS contact by {date:+2d}.
+    primary_need: Co-Sell - Business Presentation
+    opportunity_type: Net New Business
+    origin: AWS Referral
+    contacts:
+      - {first_name: Cole, last_name: Rivers, email: cole.rivers@example.com, title: Creative Director}
+    submit: false

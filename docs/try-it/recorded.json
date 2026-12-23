@@ -1,0 +1,4980 @@
+{
+ "recorded_on": "2026-12-23",
+ "catalog": "Sandbox",
+ "rows": [
+  {
+   "Catalog": "Sandbox",
+   "Id": "O16579824",
+   "Arn": "arn:aws:partnercentral:us-east-1:2365••••3393:catalog/Sandbox/opportunity/O16579824",
+   "PartnerOpportunityIdentifier": "sbw:week-of-pipeline:tidewell-marine",
+   "OpportunityType": "Net New Business",
+   "LastModifiedDate": "2026-12-23T00:39:18.086000+00:00",
+   "CreatedDate": "2026-12-22T05:49:12+00:00",
+   "LifeCycle": {
+    "Stage": "Prospect",
+    "TargetCloseDate": "2027-01-21",
+    "ReviewStatus": "Approved"
+   },
+   "Customer": {
+    "Account": {
+     "Industry": "Wholesale and Distribution",
+     "CompanyName": "Tidewell Marine Supply (fictional)",
+     "WebsiteUrl": "https://example.com/tidewell",
+     "Address": {
+      "PostalCode": "75001",
+      "StateOrRegion": "Texas",
+      "CountryCode": "US"
+     }
+    }
+   },
+   "Project": {
+    "DeliveryModels": [
+     "SaaS or PaaS"
+    ],
+    "ExpectedCustomerSpend": [
+     {
+      "Amount": "2700.0",
+      "CurrencyCode": "USD",
+      "Frequency": "Monthly",
+      "TargetCompany": "AWS"
+     }
+    ]
+   }
+  },
+  {
+   "Catalog": "Sandbox",
+   "Id": "O16579677",
+   "Arn": "arn:aws:partnercentral:us-east-1:2365••••3393:catalog/Sandbox/opportunity/O16579677",
+   "PartnerOpportunityIdentifier": "sbw:week-of-pipeline:kestrel-logistics",
+   "OpportunityType": "Net New Business",
+   "LastModifiedDate": "2026-12-23T00:35:42.653000+00:00",
+   "CreatedDate": "2026-12-22T05:28:20+00:00",
+   "LifeCycle": {
+    "Stage": "Qualified",
+    "TargetCloseDate": "2027-02-10",
+    "ReviewStatus": "Approved",
+    "ReviewComments": "Add the pilot start date and the budget owner."
+   },
+   "Customer": {
+    "Account": {
+     "Industry": "Transportation and Logistics",
+     "CompanyName": "Kestrel Logistics (fictional)",
+     "WebsiteUrl": "https://example.com/kestrel",
+     "Address": {
+      "PostalCode": "75001",
+      "StateOrRegion": "Texas",
+      "CountryCode": "US"
+     }
+    }
+   },
+   "Project": {
+    "DeliveryModels": [
+     "SaaS or PaaS"
+    ],
+    "ExpectedCustomerSpend": [
+     {
+      "Amount": "6000.0",
+      "CurrencyCode": "USD",
+      "Frequency": "Monthly",
+      "TargetCompany": "AWS"
+     }
+    ]
+   }
+  },
+  {
+   "Catalog": "Sandbox",
+   "Id": "O16586915",
+   "Arn": "arn:aws:partnercentral:us-east-1:2365••••3393:catalog/Sandbox/opportunity/O16586915",
+   "PartnerOpportunityIdentifier": "wl-live-de7427f8",
+   "OpportunityType": "Net New Business",
+   "LastModifiedDate": "2026-12-23T00:17:35.240000+00:00",
+   "CreatedDate": "2026-12-23T00:16:01+00:00",
+   "LifeCycle": {
+    "Stage": "Closed Lost",
+    "ClosedLostReason": "Other",
+    "TargetCloseDate": "2027-01-31",
+    "ReviewStatus": "Approved"
+   },
+   "Customer": {
+    "Account": {
+     "Industry": "Retail",
+     "CompanyName": "Live Card Orchard (fictional)",
+     "WebsiteUrl": "https://example.com/live",
+     "Address": {
+      "StateOrRegion": "Washington",
+      "CountryCode": "US"
+     }
+    }
+   },
+   "Project": {
+    "DeliveryModels": [
+     "SaaS or PaaS"
+    ],
+    "ExpectedCustomerSpend": [
+     {
+      "Amount": "1200.0",
+      "CurrencyCode": "USD",
+      "Frequency": "Monthly",
+      "TargetCompany": "AWS"
+     }
+    ]
+   }
+  },
+  {
+   "Catalog": "Sandbox",
+   "Id": "O16585597",
+   "Arn": "arn:aws:partnercentral:us-east-1:2365••••3393:catalog/Sandbox/opportunity/O16585597",
+   "PartnerOpportunityIdentifier": "wl-live-6e5d8d18",
+   "OpportunityType": "Net New Business",
+   "LastModifiedDate": "2026-12-22T20:58:36.018000+00:00",
+   "CreatedDate": "2026-12-22T20:57:03+00:00",
+   "LifeCycle": {
+    "Stage": "Closed Lost",
+    "ClosedLostReason": "Other",
+    "TargetCloseDate": "2027-01-31",
+    "ReviewStatus": "Approved"
+   },
+   "Customer": {
+    "Account": {
+     "Industry": "Retail",
+     "CompanyName": "Live Card Orchard (fictional)",
+     "WebsiteUrl": "https://example.com/live",
+     "Address": {
+      "StateOrRegion": "Washington",
+      "CountryCode": "US"
+     }
+    }
+   },
+   "Project": {
+    "DeliveryModels": [
+     "SaaS or PaaS"
+    ],
+    "ExpectedCustomerSpend": [
+     {
+      "Amount": "1200.0",
+      "CurrencyCode": "USD",
+      "Frequency": "Monthly",
+      "TargetCompany": "AWS"
+     }
+    ]
+   }
+  },
+  {
+   "Catalog": "Sandbox",
+   "Id": "O16585591",
+   "Arn": "arn:aws:partnercentral:us-east-1:2365••••3393:catalog/Sandbox/opportunity/O16585591",
+   "PartnerOpportunityIdentifier": "wl-live-b0cb8992",
+   "OpportunityType": "Net New Business",
+   "LastModifiedDate": "2026-12-22T20:56:27.748000+00:00",
+   "CreatedDate": "2026-12-22T20:55:01+00:00",
+   "LifeCycle": {
+    "Stage": "Closed Lost",
+    "ClosedLostReason": "Other",
+    "TargetCloseDate": "2027-01-31",
+    "ReviewStatus": "Approved"
+   },
+   "Customer": {
+    "Account": {
+     "Industry": "Retail",
+     "CompanyName": "Live Card Orchard (fictional)",
+     "WebsiteUrl": "https://example.com/live",
+     "Address": {
+      "StateOrRegion": "Washington",
+      "CountryCode": "US"
+     }
+    }
+   },
+   "Project": {
+    "DeliveryModels": [
+     "SaaS or PaaS"
+    ],
+    "ExpectedCustomerSpend": [
+     {
+      "Amount": "1200.0",
+      "CurrencyCode": "USD",
+      "Frequency": "Monthly",
+      "TargetCompany": "AWS"
+     }
+    ]
+   }
+  },
+  {
+   "Catalog": "Sandbox",
+   "Id": "O16585562",
+   "Arn": "arn:aws:partnercentral:us-east-1:2365••••3393:catalog/Sandbox/opportunity/O16585562",
+   "PartnerOpportunityIdentifier": "wl-live-46d96e83",
+   "OpportunityType": "Net New Business",
+   "LastModifiedDate": "2026-12-22T20:53:28.635000+00:00",
+   "CreatedDate": "2026-12-22T20:52:23+00:00",
+   "LifeCycle": {
+    "Stage": "Closed Lost",
+    "ClosedLostReason": "Other",
+    "TargetCloseDate": "2027-01-31",
+    "ReviewStatus": "Approved"
+   },
+   "Customer": {
+    "Account": {
+     "Industry": "Retail",
+     "CompanyName": "Live Card Orchard (fictional)",
+     "WebsiteUrl": "https://example.com/live",
+     "Address": {
+      "StateOrRegion": "Washington",
+      "CountryCode": "US"
+     }
+    }
+   },
+   "Project": {
+    "DeliveryModels": [
+     "SaaS or PaaS"
+    ],
+    "ExpectedCustomerSpend": [
+     {
+      "Amount": "1200.0",
+      "CurrencyCode": "USD",
+      "Frequency": "Monthly",
+      "TargetCompany": "AWS"
+     }
+    ]
+   }
+  },
+  {
+   "Catalog": "Sandbox",
+   "Id": "O16582367",
+   "Arn": "arn:aws:partnercentral:us-east-1:2365••••3393:catalog/Sandbox/opportunity/O16582367",
+   "PartnerOpportunityIdentifier": "sbw:test:Contract 48e815 (fic",
+   "OpportunityType": "Net New Business",
+   "LastModifiedDate": "2026-12-22T12:53:37.635000+00:00",
+   "CreatedDate": "2026-12-22T12:50:01+00:00",
+   "LifeCycle": {
+    "Stage": "Closed Lost",
+    "ClosedLostReason": "Other",
+    "TargetCloseDate": "2027-03-31",
+    "ReviewStatus": "Approved"
+   },
+   "Customer": {
+    "Account": {
+     "Industry": "Professional Services",
+     "CompanyName": "Contract 48e815 (fictional)",
+     "WebsiteUrl": "https://example.com",
+     "Address": {
+      "StateOrRegion": "Texas",
+      "CountryCode": "US"
+     }
+    }
+   },
+   "Project": {
+    "DeliveryModels": [
+     "SaaS or PaaS"
+    ],
+    "ExpectedCustomerSpend": [
+     {
+      "Amount": "1000.0",
+      "CurrencyCode": "USD",
+      "Frequency": "Monthly",
+      "TargetCompany": "AWS"
+     }
+    ]
+   }
+  },
+  {
+   "Catalog": "Sandbox",
+   "Id": "O16582368",
+   "Arn": "arn:aws:partnercentral:us-east-1:2365••••3393:catalog/Sandbox/opportunity/O16582368",
+   "PartnerOpportunityIdentifier": "sbw:test:Review ed264a (ficti",
+   "OpportunityType": "Net New Business",
+   "LastModifiedDate": "2026-12-22T12:53:31.528000+00:00",
+   "CreatedDate": "2026-12-22T12:50:05+00:00",
+   "LifeCycle": {
+    "Stage": "Closed Lost",
+    "ClosedLostReason": "Other",
+    "TargetCloseDate": "2027-03-31",
+    "ReviewStatus": "Approved"
+   },
+   "Customer": {
+    "Account": {
+     "Industry": "Professional Services",
+     "CompanyName": "Review ed264a (fictional)",
+     "WebsiteUrl": "https://example.com",
+     "Address": {
+      "StateOrRegion": "Texas",
+      "CountryCode": "US"
+     }
+    }
+   },
+   "Project": {
+    "DeliveryModels": [
+     "SaaS or PaaS"
+    ],
+    "ExpectedCustomerSpend": [
+     {
+      "Amount": "1000.0",
+      "CurrencyCode": "USD",
+      "Frequency": "Monthly",
+      "TargetCompany": "AWS"
+     }
+    ]
+   }
+  },
+  {
+   "Catalog": "Sandbox",
+   "Id": "O16582370",
+   "Arn": "arn:aws:partnercentral:us-east-1:2365••••3393:catalog/Sandbox/opportunity/O16582370",
+   "PartnerOpportunityIdentifier": "sbw:test:Agent 46b4ac (fictio",
+   "OpportunityType": "Net New Business",
+   "LastModifiedDate": "2026-12-22T12:53:28.498000+00:00",
+   "CreatedDate": "2026-12-22T12:50:17+00:00",
+   "LifeCycle": {
+    "Stage": "Closed Lost",
+    "ClosedLostReason": "Other",
+    "TargetCloseDate": "2027-03-31",
+    "ReviewStatus": "Approved"
+   },
+   "Customer": {
+    "Account": {
+     "Industry": "Professional Services",
+     "CompanyName": "Agent 46b4ac (fictional)",
+     "WebsiteUrl": "https://example.com",
+     "Address": {
+      "StateOrRegion": "Texas",
+      "CountryCode": "US"
+     }
+    }
+   },
+   "Project": {
+    "DeliveryModels": [
+     "SaaS or PaaS"
+    ],
+    "ExpectedCustomerSpend": [
+     {
+      "Amount": "1000.0",
+      "CurrencyCode": "USD",
+      "Frequency": "Monthly",
+      "TargetCompany": "AWS"
+     }
+    ]
+   }
+  },
+  {
+   "Catalog": "Sandbox",
+   "Id": "O16580129",
+   "Arn": "arn:aws:partnercentral:us-east-1:2365••••3393:catalog/Sandbox/opportunity/O16580129",
+   "PartnerOpportunityIdentifier": "wl-contract-742e0d86",
+   "OpportunityType": "Net New Business",
+   "LastModifiedDate": "2026-12-22T06:37:01.510000+00:00",
+   "CreatedDate": "2026-12-22T06:36:49+00:00",
+   "LifeCycle": {
+    "Stage": "Closed Lost",
+    "ClosedLostReason": "Other",
+    "TargetCloseDate": "2027-01-31",
+    "ReviewStatus": "Approved"
+   },
+   "Customer": {
+    "Account": {
+     "Industry": "Retail",
+     "CompanyName": "Harbour Loom Foods (fictional)",
+     "WebsiteUrl": "https://example.com/harbour",
+     "Address": {
+      "StateOrRegion": "Washington",
+      "CountryCode": "US"
+     }
+    }
+   },
+   "Project": {
+    "DeliveryModels": [
+     "SaaS or PaaS"
+    ],
+    "ExpectedCustomerSpend": [
+     {
+      "Amount": "2500.0",
+      "CurrencyCode": "USD",
+      "Frequency": "Monthly",
+      "TargetCompany": "AWS"
+     }
+    ]
+   }
+  },
+  {
+   "Catalog": "Sandbox",
+   "Id": "O16580126",
+   "Arn": "arn:aws:partnercentral:us-east-1:2365••••3393:catalog/Sandbox/opportunity/O16580126",
+   "PartnerOpportunityIdentifier": "wl-contract-6222f757",
+   "OpportunityType": "Net New Business",
+   "LastModifiedDate": "2026-12-22T06:36:46.333000+00:00",
+   "CreatedDate": "2026-12-22T06:36:30+00:00",
+   "LifeCycle": {
+    "Stage": "Closed Lost",
+    "ClosedLostReason": "Other",
+    "TargetCloseDate": "2027-01-31",
+    "ReviewStatus": "Approved"
+   },
+   "Customer": {
+    "Account": {
+     "Industry": "Retail",
+     "CompanyName": "Harbour Loom Foods (fictional)",
+     "WebsiteUrl": "https://example.com/harbour",
+     "Address": {
+      "StateOrRegion": "Washington",
+      "CountryCode": "US"
+     }
+    }
+   },
+   "Project": {
+    "DeliveryModels": [
+     "SaaS or PaaS"
+    ],
+    "ExpectedCustomerSpend": [
+     {
+      "Amount": "2500.0",
+      "CurrencyCode": "USD",
+      "Frequency": "Monthly",
+      "TargetCompany": "AWS"
+     }
+    ]
+   }
+  },
+  {
+   "Catalog": "Sandbox",
+   "Id": "O16580123",
+   "Arn": "arn:aws:partnercentral:us-east-1:2365••••3393:catalog/Sandbox/opportunity/O16580123",
+   "PartnerOpportunityIdentifier": "wl-contract-d6cceed4",
+   "OpportunityType": "Net New Business",
+   "LastModifiedDate": "2026-12-22T06:36:27.778000+00:00",
+   "CreatedDate": "2026-12-22T06:36:14+00:00",
+   "LifeCycle": {
+    "Stage": "Closed Lost",
+    "ClosedLostReason": "Other",
+    "TargetCloseDate": "2027-01-31",
+    "ReviewStatus": "Approved"
+   },
+   "Customer": {
+    "Account": {
+     "Industry": "Retail",
+     "CompanyName": "Harbour Loom Foods (fictional)",
+     "WebsiteUrl": "https://example.com/harbour",
+     "Address": {
+      "StateOrRegion": "Washington",
+      "CountryCode": "US"
+     }
+    }
+   },
+   "Project": {
+    "DeliveryModels": [
+     "SaaS or PaaS"
+    ],
+    "ExpectedCustomerSpend": [
+     {
+      "Amount": "2500.0",
+      "CurrencyCode": "USD",
+      "Frequency": "Monthly",
+      "TargetCompany": "AWS"
+     }
+    ]
+   }
+  },
+  {
+   "Catalog": "Sandbox",
+   "Id": "O16579686",
+   "Arn": "arn:aws:partnercentral:us-east-1:2365••••3393:catalog/Sandbox/opportunity/O16579686",
+   "PartnerOpportunityIdentifier": "sbw:week-of-pipeline:northgate-tool-die",
+   "OpportunityType": "Net New Business",
+   "LastModifiedDate": "2026-12-22T06:29:13.782000+00:00",
+   "CreatedDate": "2026-12-22T05:29:02+00:00",
+   "LifeCycle": {
+    "Stage": "Business Validation",
+    "TargetCloseDate": "2027-01-21",
+    "ReviewStatus": "Approved"
+   },
+   "Customer": {
+    "Account": {
+     "Industry": "Manufacturing",
+     "CompanyName": "Northgate Tool and Die (fictional)",
+     "WebsiteUrl": "https://example.com/northgate",
+     "Address": {
+      "PostalCode": "75001",
+      "StateOrRegion": "Texas",
+      "CountryCode": "US"
+     }
+    }
+   },
+   "Project": {
+    "DeliveryModels": [
+     "SaaS or PaaS"
+    ],
+    "ExpectedCustomerSpend": [
+     {
+      "Amount": "1500.0",
+      "CurrencyCode": "USD",
+      "Frequency": "Monthly",
+      "TargetCompany": "AWS"
+     }
+    ]
+   }
+  },
+  {
+   "Catalog": "Sandbox",
+   "Id": "O16579684",
+   "Arn": "arn:aws:partnercentral:us-east-1:2365••••3393:catalog/Sandbox/opportunity/O16579684",
+   "PartnerOpportunityIdentifier": "sbw:week-of-pipeline:quillon-printworks",
+   "OpportunityType": "Net New Business",
+   "LastModifiedDate": "2026-12-22T06:29:10.503000+00:00",
+   "CreatedDate": "2026-12-22T05:28:53+00:00",
+   "LifeCycle": {
+    "Stage": "Business Validation",
+    "TargetCloseDate": "2027-01-26",
+    "ReviewStatus": "Approved"
+   },
+   "Customer": {
+    "Account": {
+     "Industry": "Manufacturing",
+     "CompanyName": "Quillon Printworks (fictional)",
+     "WebsiteUrl": "https://example.com/quillon",
+     "Address": {
+      "PostalCode": "75001",
+      "StateOrRegion": "Texas",
+      "CountryCode": "US"
+     }
+    }
+   },
+   "Project": {
+    "DeliveryModels": [
+     "SaaS or PaaS"
+    ],
+    "ExpectedCustomerSpend": [
+     {
+      "Amount": "3500.0",
+      "CurrencyCode": "USD",
+      "Frequency": "Monthly",
+      "TargetCompany": "AWS"
+     }
+    ]
+   }
+  },
+  {
+   "Catalog": "Sandbox",
+   "Id": "O16579678",
+   "Arn": "arn:aws:partnercentral:us-east-1:2365••••3393:catalog/Sandbox/opportunity/O16579678",
+   "PartnerOpportunityIdentifier": "sbw:week-of-pipeline:marrow-street-bakery",
+   "OpportunityType": "Net New Business",
+   "LastModifiedDate": "2026-12-22T06:29:06.860000+00:00",
+   "CreatedDate": "2026-12-22T05:28:31+00:00",
+   "LifeCycle": {
+    "Stage": "Technical Validation",
+    "TargetCloseDate": "2027-02-05",
+    "ReviewStatus": "Approved"
+   },
+   "Customer": {
+    "Account": {
+     "Industry": "Retail",
+     "CompanyName": "Marrow Street Bakery Group (fictional)",
+     "WebsiteUrl": "https://example.com/marrow-street",
+     "Address": {
+      "PostalCode": "75001",
+      "StateOrRegion": "Texas",
+      "CountryCode": "US"
+     }
+    }
+   },
+   "Project": {
+    "DeliveryModels": [
+     "SaaS or PaaS"
+    ],
+    "ExpectedCustomerSpend": [
+     {
+      "Amount": "1800.0",
+      "CurrencyCode": "USD",
+      "Frequency": "Monthly",
+      "TargetCompany": "AWS"
+     }
+    ]
+   }
+  },
+  {
+   "Catalog": "Sandbox",
+   "Id": "O16579675",
+   "Arn": "arn:aws:partnercentral:us-east-1:2365••••3393:catalog/Sandbox/opportunity/O16579675",
+   "PartnerOpportunityIdentifier": "sbw:week-of-pipeline:brightwater-coop",
+   "OpportunityType": "Net New Business",
+   "LastModifiedDate": "2026-12-22T06:29:03.243000+00:00",
+   "CreatedDate": "2026-12-22T05:28:09+00:00",
+   "LifeCycle": {
+    "Stage": "Qualified",
+    "TargetCloseDate": "2027-02-15",
+    "ReviewStatus": "Approved"
+   },
+   "Customer": {
+    "Account": {
+     "Industry": "Wholesale and Distribution",
+     "CompanyName": "Brightwater Cooperative (fictional)",
+     "WebsiteUrl": "https://example.com/brightwater",
+     "Address": {
+      "PostalCode": "75001",
+      "StateOrRegion": "Texas",
+      "CountryCode": "US"
+     }
+    }
+   },
+   "Project": {
+    "DeliveryModels": [
+     "SaaS or PaaS"
+    ],
+    "ExpectedCustomerSpend": [
+     {
+      "Amount": "3200.0",
+      "CurrencyCode": "USD",
+      "Frequency": "Monthly",
+      "TargetCompany": "AWS"
+     }
+    ]
+   }
+  },
+  {
+   "Catalog": "Sandbox",
+   "Id": "O16579366",
+   "Arn": "arn:aws:partnercentral:us-east-1:2365••••3393:catalog/Sandbox/opportunity/O16579366",
+   "PartnerOpportunityIdentifier": "sbw:probe:20261222T043444Z",
+   "OpportunityType": "Net New Business",
+   "LastModifiedDate": "2026-12-22T06:26:30.703000+00:00",
+   "CreatedDate": "2026-12-22T04:34:48+00:00",
+   "LifeCycle": {
+    "Stage": "Closed Lost",
+    "ClosedLostReason": "Other",
+    "TargetCloseDate": "2027-03-31",
+    "ReviewStatus": "Approved"
+   },
+   "Customer": {
+    "Account": {
+     "Industry": "Professional Services",
+     "CompanyName": "Probe Harbour Loom (fictional)",
+     "WebsiteUrl": "https://example.com",
+     "Address": {
+      "CountryCode": "US"
+     }
+    }
+   },
+   "Project": {
+    "DeliveryModels": [
+     "SaaS or PaaS"
+    ],
+    "ExpectedCustomerSpend": [
+     {
+      "Amount": "1000.0",
+      "CurrencyCode": "USD",
+      "Frequency": "Monthly",
+      "TargetCompany": "AWS"
+     }
+    ]
+   }
+  },
+  {
+   "Catalog": "Sandbox",
+   "Id": "O16579370",
+   "Arn": "arn:aws:partnercentral:us-east-1:2365••••3393:catalog/Sandbox/opportunity/O16579370",
+   "PartnerOpportunityIdentifier": "sbw:probe:20261222T043604Z",
+   "OpportunityType": "Net New Business",
+   "LastModifiedDate": "2026-12-22T06:26:27.328000+00:00",
+   "CreatedDate": "2026-12-22T04:36:07+00:00",
+   "LifeCycle": {
+    "Stage": "Closed Lost",
+    "ClosedLostReason": "Other",
+    "TargetCloseDate": "2027-03-31",
+    "ReviewStatus": "Approved"
+   },
+   "Customer": {
+    "Account": {
+     "Industry": "Professional Services",
+     "CompanyName": "Probe Harbour Loom (fictional)",
+     "WebsiteUrl": "https://example.com",
+     "Address": {
+      "CountryCode": "US"
+     }
+    }
+   },
+   "Project": {
+    "DeliveryModels": [
+     "SaaS or PaaS"
+    ],
+    "ExpectedCustomerSpend": [
+     {
+      "Amount": "1000.0",
+      "CurrencyCode": "USD",
+      "Frequency": "Monthly",
+      "TargetCompany": "AWS"
+     }
+    ]
+   }
+  },
+  {
+   "Catalog": "Sandbox",
+   "Id": "O16579373",
+   "Arn": "arn:aws:partnercentral:us-east-1:2365••••3393:catalog/Sandbox/opportunity/O16579373",
+   "PartnerOpportunityIdentifier": "sbw:probe:20261222T043636Z",
+   "OpportunityType": "Net New Business",
+   "LastModifiedDate": "2026-12-22T06:26:24.404000+00:00",
+   "CreatedDate": "2026-12-22T04:36:38+00:00",
+   "LifeCycle": {
+    "Stage": "Closed Lost",
+    "ClosedLostReason": "Other",
+    "TargetCloseDate": "2027-03-31",
+    "ReviewStatus": "Approved"
+   },
+   "Customer": {
+    "Account": {
+     "Industry": "Professional Services",
+     "CompanyName": "Probe Harbour Loom (fictional)",
+     "WebsiteUrl": "https://example.com",
+     "Address": {
+      "CountryCode": "US"
+     }
+    }
+   },
+   "Project": {
+    "DeliveryModels": [
+     "SaaS or PaaS"
+    ],
+    "ExpectedCustomerSpend": [
+     {
+      "Amount": "1000.0",
+      "CurrencyCode": "USD",
+      "Frequency": "Monthly",
+      "TargetCompany": "AWS"
+     }
+    ]
+   }
+  },
+  {
+   "Catalog": "Sandbox",
+   "Id": "O16579435",
+   "Arn": "arn:aws:partnercentral:us-east-1:2365••••3393:catalog/Sandbox/opportunity/O16579435",
+   "PartnerOpportunityIdentifier": "sbw:probe:b20261222T044604Z",
+   "OpportunityType": "Net New Business",
+   "LastModifiedDate": "2026-12-22T06:26:20.844000+00:00",
+   "CreatedDate": "2026-12-22T04:46:06+00:00",
+   "LifeCycle": {
+    "Stage": "Closed Lost",
+    "ClosedLostReason": "Other",
+    "TargetCloseDate": "2027-03-31",
+    "ReviewStatus": "Approved"
+   },
+   "Customer": {
+    "Account": {
+     "Industry": "Professional Services",
+     "CompanyName": "Probe Harbour Loom (fictional)",
+     "WebsiteUrl": "https://example.com",
+     "Address": {
+      "StateOrRegion": "Texas",
+      "CountryCode": "US"
+     }
+    }
+   },
+   "Project": {
+    "DeliveryModels": [
+     "SaaS or PaaS"
+    ],
+    "ExpectedCustomerSpend": [
+     {
+      "Amount": "1000.0",
+      "CurrencyCode": "USD",
+      "Frequency": "Monthly",
+      "TargetCompany": "AWS"
+     }
+    ]
+   }
+  },
+  {
+   "Catalog": "Sandbox",
+   "Id": "O16579500",
+   "Arn": "arn:aws:partnercentral:us-east-1:2365••••3393:catalog/Sandbox/opportunity/O16579500",
+   "PartnerOpportunityIdentifier": "sbw:test:Contract 9fbc74 (fic",
+   "OpportunityType": "Net New Business",
+   "LastModifiedDate": "2026-12-22T06:26:15.744000+00:00",
+   "CreatedDate": "2026-12-22T04:58:05+00:00",
+   "LifeCycle": {
+    "Stage": "Closed Lost",
+    "ClosedLostReason": "Other",
+    "TargetCloseDate": "2027-03-31",
+    "ReviewStatus": "Approved"
+   },
+   "Customer": {
+    "Account": {
+     "Industry": "Professional Services",
+     "CompanyName": "Contract 9fbc74 (fictional)",
+     "WebsiteUrl": "https://example.com",
+     "Address": {
+      "StateOrRegion": "Texas",
+      "CountryCode": "US"
+     }
+    }
+   },
+   "Project": {
+    "DeliveryModels": [
+     "SaaS or PaaS"
+    ],
+    "ExpectedCustomerSpend": [
+     {
+      "Amount": "1000.0",
+      "CurrencyCode": "USD",
+      "Frequency": "Monthly",
+      "TargetCompany": "AWS"
+     }
+    ]
+   }
+  },
+  {
+   "Catalog": "Sandbox",
+   "Id": "O16579501",
+   "Arn": "arn:aws:partnercentral:us-east-1:2365••••3393:catalog/Sandbox/opportunity/O16579501",
+   "PartnerOpportunityIdentifier": "sbw:test:Review e7f988 (ficti",
+   "OpportunityType": "Net New Business",
+   "LastModifiedDate": "2026-12-22T06:26:09.677000+00:00",
+   "CreatedDate": "2026-12-22T04:58:08+00:00",
+   "LifeCycle": {
+    "Stage": "Closed Lost",
+    "ClosedLostReason": "Other",
+    "TargetCloseDate": "2027-03-31",
+    "ReviewStatus": "Approved"
+   },
+   "Customer": {
+    "Account": {
+     "Industry": "Professional Services",
+     "CompanyName": "Review e7f988 (fictional)",
+     "WebsiteUrl": "https://example.com",
+     "Address": {
+      "StateOrRegion": "Texas",
+      "CountryCode": "US"
+     }
+    }
+   },
+   "Project": {
+    "DeliveryModels": [
+     "SaaS or PaaS"
+    ],
+    "ExpectedCustomerSpend": [
+     {
+      "Amount": "1000.0",
+      "CurrencyCode": "USD",
+      "Frequency": "Monthly",
+      "TargetCompany": "AWS"
+     }
+    ]
+   }
+  },
+  {
+   "Catalog": "Sandbox",
+   "Id": "O16579503",
+   "Arn": "arn:aws:partnercentral:us-east-1:2365••••3393:catalog/Sandbox/opportunity/O16579503",
+   "PartnerOpportunityIdentifier": "sbw:test:Agent b50812 (fictio",
+   "OpportunityType": "Net New Business",
+   "LastModifiedDate": "2026-12-22T06:26:06.943000+00:00",
+   "CreatedDate": "2026-12-22T04:58:17+00:00",
+   "LifeCycle": {
+    "Stage": "Closed Lost",
+    "ClosedLostReason": "Other",
+    "TargetCloseDate": "2027-03-31",
+    "ReviewStatus": "Approved"
+   },
+   "Customer": {
+    "Account": {
+     "Industry": "Professional Services",
+     "CompanyName": "Agent b50812 (fictional)",
+     "WebsiteUrl": "https://example.com",
+     "Address": {
+      "StateOrRegion": "Texas",
+      "CountryCode": "US"
+     }
+    }
+   },
+   "Project": {
+    "DeliveryModels": [
+     "SaaS or PaaS"
+    ],
+    "ExpectedCustomerSpend": [
+     {
+      "Amount": "1000.0",
+      "CurrencyCode": "USD",
+      "Frequency": "Monthly",
+      "TargetCompany": "AWS"
+     }
+    ]
+   }
+  },
+  {
+   "Catalog": "Sandbox",
+   "Id": "O16579509",
+   "Arn": "arn:aws:partnercentral:us-east-1:2365••••3393:catalog/Sandbox/opportunity/O16579509",
+   "PartnerOpportunityIdentifier": "sbw:test:Agent 3f2e01 (fictio",
+   "OpportunityType": "Net New Business",
+   "LastModifiedDate": "2026-12-22T06:26:01.180000+00:00",
+   "CreatedDate": "2026-12-22T04:58:45+00:00",
+   "LifeCycle": {
+    "Stage": "Closed Lost",
+    "ClosedLostReason": "Other",
+    "TargetCloseDate": "2027-03-31",
+    "ReviewStatus": "Approved"
+   },
+   "Customer": {
+    "Account": {
+     "Industry": "Professional Services",
+     "CompanyName": "Agent 3f2e01 (fictional)",
+     "WebsiteUrl": "https://example.com",
+     "Address": {
+      "StateOrRegion": "Texas",
+      "CountryCode": "US"
+     }
+    }
+   },
+   "Project": {
+    "DeliveryModels": [
+     "SaaS or PaaS"
+    ],
+    "ExpectedCustomerSpend": [
+     {
+      "Amount": "1000.0",
+      "CurrencyCode": "USD",
+      "Frequency": "Monthly",
+      "TargetCompany": "AWS"
+     }
+    ]
+   }
+  },
+  {
+   "Catalog": "Sandbox",
+   "Id": "O16579517",
+   "Arn": "arn:aws:partnercentral:us-east-1:2365••••3393:catalog/Sandbox/opportunity/O16579517",
+   "PartnerOpportunityIdentifier": "sbw:test:Contract 685b04 (fic",
+   "OpportunityType": "Net New Business",
+   "LastModifiedDate": "2026-12-22T06:25:58.469000+00:00",
+   "CreatedDate": "2026-12-22T05:00:52+00:00",
+   "LifeCycle": {
+    "Stage": "Closed Lost",
+    "ClosedLostReason": "Other",
+    "TargetCloseDate": "2027-03-31",
+    "ReviewStatus": "Approved"
+   },
+   "Customer": {
+    "Account": {
+     "Industry": "Professional Services",
+     "CompanyName": "Contract 685b04 (fictional)",
+     "WebsiteUrl": "https://example.com",
+     "Address": {
+      "StateOrRegion": "Texas",
+      "CountryCode": "US"
+     }
+    }
+   },
+   "Project": {
+    "DeliveryModels": [
+     "SaaS or PaaS"
+    ],
+    "ExpectedCustomerSpend": [
+     {
+      "Amount": "1000.0",
+      "CurrencyCode": "USD",
+      "Frequency": "Monthly",
+      "TargetCompany": "AWS"
+     }
+    ]
+   }
+  },
+  {
+   "Catalog": "Sandbox",
+   "Id": "O16579518",
+   "Arn": "arn:aws:partnercentral:us-east-1:2365••••3393:catalog/Sandbox/opportunity/O16579518",
+   "PartnerOpportunityIdentifier": "sbw:test:Review b56acf (ficti",
+   "OpportunityType": "Net New Business",
+   "LastModifiedDate": "2026-12-22T06:25:51.593000+00:00",
+   "CreatedDate": "2026-12-22T05:00:56+00:00",
+   "LifeCycle": {
+    "Stage": "Closed Lost",
+    "ClosedLostReason": "Other",
+    "TargetCloseDate": "2027-03-31",
+    "ReviewStatus": "Approved"
+   },
+   "Customer": {
+    "Account": {
+     "Industry": "Professional Services",
+     "CompanyName": "Review b56acf (fictional)",
+     "WebsiteUrl": "https://example.com",
+     "Address": {
+      "StateOrRegion": "Texas",
+      "CountryCode": "US"
+     }
+    }
+   },
+   "Project": {
+    "DeliveryModels": [
+     "SaaS or PaaS"
+    ],
+    "ExpectedCustomerSpend": [
+     {
+      "Amount": "1000.0",
+      "CurrencyCode": "USD",
+      "Frequency": "Monthly",
+      "TargetCompany": "AWS"
+     }
+    ]
+   }
+  },
+  {
+   "Catalog": "Sandbox",
+   "Id": "O16579374",
+   "Arn": "arn:aws:partnercentral:us-east-1:2365••••3393:catalog/Sandbox/opportunity/O16579374",
+   "PartnerOpportunityIdentifier": "sbw:probe:20261222T043701Z",
+   "OpportunityType": "Net New Business",
+   "LastModifiedDate": "2026-12-22T06:25:48.419000+00:00",
+   "CreatedDate": "2026-12-22T04:37:03+00:00",
+   "LifeCycle": {
+    "Stage": "Closed Lost",
+    "ClosedLostReason": "Other",
+    "TargetCloseDate": "2027-03-31",
+    "ReviewStatus": "Approved"
+   },
+   "Customer": {
+    "Account": {
+     "Industry": "Professional Services",
+     "CompanyName": "Probe Harbour Loom (fictional)",
+     "WebsiteUrl": "https://example.com",
+     "Address": {
+      "StateOrRegion": "Texas",
+      "CountryCode": "US"
+     }
+    }
+   },
+   "Project": {
+    "DeliveryModels": [
+     "SaaS or PaaS"
+    ],
+    "ExpectedCustomerSpend": [
+     {
+      "Amount": "1000.0",
+      "CurrencyCode": "USD",
+      "Frequency": "Monthly",
+      "TargetCompany": "AWS"
+     }
+    ]
+   }
+  },
+  {
+   "Catalog": "Sandbox",
+   "Id": "O16579698",
+   "Arn": "arn:aws:partnercentral:us-east-1:2365••••3393:catalog/Sandbox/opportunity/O16579698",
+   "PartnerOpportunityIdentifier": "wl-contract-3b837497",
+   "OpportunityType": "Net New Business",
+   "LastModifiedDate": "2026-12-22T06:25:45.372000+00:00",
+   "CreatedDate": "2026-12-22T05:30:09+00:00",
+   "LifeCycle": {
+    "Stage": "Closed Lost",
+    "ClosedLostReason": "Other",
+    "TargetCloseDate": "2027-01-31",
+    "ReviewStatus": "Approved"
+   },
+   "Customer": {
+    "Account": {
+     "Industry": "Retail",
+     "CompanyName": "Harbour Loom Foods (fictional)",
+     "WebsiteUrl": "https://example.com/harbour",
+     "Address": {
+      "StateOrRegion": "Washington",
+      "CountryCode": "US"
+     }
+    }
+   },
+   "Project": {
+    "DeliveryModels": [
+     "SaaS or PaaS"
+    ],
+    "ExpectedCustomerSpend": [
+     {
+      "Amount": "2500.0",
+      "CurrencyCode": "USD",
+      "Frequency": "Monthly",
+      "TargetCompany": "AWS"
+     }
+    ]
+   }
+  },
+  {
+   "Catalog": "Sandbox",
+   "Id": "O16579699",
+   "Arn": "arn:aws:partnercentral:us-east-1:2365••••3393:catalog/Sandbox/opportunity/O16579699",
+   "PartnerOpportunityIdentifier": "wl-contract-c18d9f5e",
+   "OpportunityType": "Net New Business",
+   "LastModifiedDate": "2026-12-22T06:25:42.351000+00:00",
+   "CreatedDate": "2026-12-22T05:30:22+00:00",
+   "LifeCycle": {
+    "Stage": "Closed Lost",
+    "ClosedLostReason": "Other",
+    "TargetCloseDate": "2027-01-31",
+    "ReviewStatus": "Approved"
+   },
+   "Customer": {
+    "Account": {
+     "Industry": "Retail",
+     "CompanyName": "Harbour Loom Foods (fictional)",
+     "WebsiteUrl": "https://example.com/harbour",
+     "Address": {
+      "StateOrRegion": "Washington",
+      "CountryCode": "US"
+     }
+    }
+   },
+   "Project": {
+    "DeliveryModels": [
+     "SaaS or PaaS"
+    ],
+    "ExpectedCustomerSpend": [
+     {
+      "Amount": "2500.0",
+      "CurrencyCode": "USD",
+      "Frequency": "Monthly",
+      "TargetCompany": "AWS"
+     }
+    ]
+   }
+  },
+  {
+   "Catalog": "Sandbox",
+   "Id": "O16579701",
+   "Arn": "arn:aws:partnercentral:us-east-1:2365••••3393:catalog/Sandbox/opportunity/O16579701",
+   "PartnerOpportunityIdentifier": "wl-contract-ae4d7965",
+   "OpportunityType": "Net New Business",
+   "LastModifiedDate": "2026-12-22T06:25:38.984000+00:00",
+   "CreatedDate": "2026-12-22T05:30:34+00:00",
+   "LifeCycle": {
+    "Stage": "Closed Lost",
+    "ClosedLostReason": "Other",
+    "TargetCloseDate": "2027-01-31",
+    "ReviewStatus": "Approved"
+   },
+   "Customer": {
+    "Account": {
+     "Industry": "Retail",
+     "CompanyName": "Harbour Loom Foods (fictional)",
+     "WebsiteUrl": "https://example.com/harbour",
+     "Address": {
+      "StateOrRegion": "Washington",
+      "CountryCode": "US"
+     }
+    }
+   },
+   "Project": {
+    "DeliveryModels": [
+     "SaaS or PaaS"
+    ],
+    "ExpectedCustomerSpend": [
+     {
+      "Amount": "2500.0",
+      "CurrencyCode": "USD",
+      "Frequency": "Monthly",
+      "TargetCompany": "AWS"
+     }
+    ]
+   }
+  },
+  {
+   "Catalog": "Sandbox",
+   "Id": "O16579704",
+   "Arn": "arn:aws:partnercentral:us-east-1:2365••••3393:catalog/Sandbox/opportunity/O16579704",
+   "PartnerOpportunityIdentifier": "wl-smoke-200d1cf8",
+   "OpportunityType": "Net New Business",
+   "LastModifiedDate": "2026-12-22T06:25:36.076000+00:00",
+   "CreatedDate": "2026-12-22T05:31:24+00:00",
+   "LifeCycle": {
+    "Stage": "Closed Lost",
+    "ClosedLostReason": "Other",
+    "TargetCloseDate": "2027-01-31",
+    "ReviewStatus": "Approved"
+   },
+   "Customer": {
+    "Account": {
+     "Industry": "Retail",
+     "CompanyName": "Smoke Test Orchard (fictional)",
+     "WebsiteUrl": "https://example.com/smoke",
+     "Address": {
+      "StateOrRegion": "Washington",
+      "CountryCode": "US"
+     }
+    }
+   },
+   "Project": {
+    "DeliveryModels": [
+     "SaaS or PaaS"
+    ],
+    "ExpectedCustomerSpend": [
+     {
+      "Amount": "1200.0",
+      "CurrencyCode": "USD",
+      "Frequency": "Monthly",
+      "TargetCompany": "AWS"
+     }
+    ]
+   }
+  },
+  {
+   "Catalog": "Sandbox",
+   "Id": "O16579705",
+   "Arn": "arn:aws:partnercentral:us-east-1:2365••••3393:catalog/Sandbox/opportunity/O16579705",
+   "PartnerOpportunityIdentifier": "exp:69a2fc7679",
+   "OpportunityType": "Net New Business",
+   "LastModifiedDate": "2026-12-22T06:25:32.608000+00:00",
+   "CreatedDate": "2026-12-22T05:31:33+00:00",
+   "LifeCycle": {
+    "Stage": "Closed Lost",
+    "ClosedLostReason": "Other",
+    "TargetCloseDate": "2027-03-31",
+    "ReviewStatus": "Approved",
+    "ReviewComments": "Add a date"
+   },
+   "Customer": {
+    "Account": {
+     "Industry": "Professional Services",
+     "CompanyName": "Experiment e6871 (fictional)",
+     "WebsiteUrl": "https://example.com",
+     "Address": {
+      "StateOrRegion": "Texas",
+      "CountryCode": "US"
+     }
+    }
+   },
+   "Project": {
+    "DeliveryModels": [
+     "SaaS or PaaS"
+    ],
+    "ExpectedCustomerSpend": [
+     {
+      "Amount": "1000.0",
+      "CurrencyCode": "USD",
+      "Frequency": "Monthly",
+      "TargetCompany": "AWS"
+     }
+    ]
+   }
+  },
+  {
+   "Catalog": "Sandbox",
+   "Id": "O16579706",
+   "Arn": "arn:aws:partnercentral:us-east-1:2365••••3393:catalog/Sandbox/opportunity/O16579706",
+   "PartnerOpportunityIdentifier": "exp:4bc1383ac5",
+   "OpportunityType": "Net New Business",
+   "LastModifiedDate": "2026-12-22T06:25:25.524000+00:00",
+   "CreatedDate": "2026-12-22T05:31:47+00:00",
+   "LifeCycle": {
+    "Stage": "Closed Lost",
+    "ClosedLostReason": "Other",
+    "TargetCloseDate": "2027-03-31",
+    "ReviewStatus": "Approved",
+    "ReviewComments": "Add a date"
+   },
+   "Customer": {
+    "Account": {
+     "Industry": "Professional Services",
+     "CompanyName": "Experiment 9c0c4 (fictional)",
+     "WebsiteUrl": "https://example.com",
+     "Address": {
+      "StateOrRegion": "Texas",
+      "CountryCode": "US"
+     }
+    }
+   },
+   "Project": {
+    "DeliveryModels": [
+     "SaaS or PaaS"
+    ],
+    "ExpectedCustomerSpend": [
+     {
+      "Amount": "1000.0",
+      "CurrencyCode": "USD",
+      "Frequency": "Monthly",
+      "TargetCompany": "AWS"
+     }
+    ]
+   }
+  },
+  {
+   "Catalog": "Sandbox",
+   "Id": "O16579707",
+   "Arn": "arn:aws:partnercentral:us-east-1:2365••••3393:catalog/Sandbox/opportunity/O16579707",
+   "PartnerOpportunityIdentifier": "exp:79eb1f4676",
+   "OpportunityType": "Net New Business",
+   "LastModifiedDate": "2026-12-22T06:25:18.463000+00:00",
+   "CreatedDate": "2026-12-22T05:32:14+00:00",
+   "LifeCycle": {
+    "Stage": "Closed Lost",
+    "ClosedLostReason": "Other",
+    "TargetCloseDate": "2027-03-31",
+    "ReviewStatus": "Approved"
+   },
+   "Customer": {
+    "Account": {
+     "Industry": "Professional Services",
+     "CompanyName": "Experiment bd18a (fictional)",
+     "WebsiteUrl": "https://example.com",
+     "Address": {
+      "StateOrRegion": "Texas",
+      "CountryCode": "US"
+     }
+    }
+   },
+   "Project": {
+    "DeliveryModels": [
+     "SaaS or PaaS"
+    ],
+    "ExpectedCustomerSpend": [
+     {
+      "Amount": "1000.0",
+      "CurrencyCode": "USD",
+      "Frequency": "Monthly",
+      "TargetCompany": "AWS"
+     }
+    ]
+   }
+  },
+  {
+   "Catalog": "Sandbox",
+   "Id": "O16579709",
+   "Arn": "arn:aws:partnercentral:us-east-1:2365••••3393:catalog/Sandbox/opportunity/O16579709",
+   "PartnerOpportunityIdentifier": "exp:e82dbb835f",
+   "OpportunityType": "Net New Business",
+   "LastModifiedDate": "2026-12-22T06:25:15.555000+00:00",
+   "CreatedDate": "2026-12-22T05:32:35+00:00",
+   "LifeCycle": {
+    "Stage": "Closed Lost",
+    "ClosedLostReason": "Other",
+    "TargetCloseDate": "2027-03-31",
+    "ReviewStatus": "Approved"
+   },
+   "Customer": {
+    "Account": {
+     "Industry": "Professional Services",
+     "CompanyName": "Experiment 97456 (fictional)",
+     "WebsiteUrl": "https://example.com",
+     "Address": {
+      "StateOrRegion": "Texas",
+      "CountryCode": "US"
+     }
+    }
+   },
+   "Project": {
+    "DeliveryModels": [
+     "SaaS or PaaS"
+    ],
+    "ExpectedCustomerSpend": [
+     {
+      "Amount": "1000.0",
+      "CurrencyCode": "USD",
+      "Frequency": "Monthly",
+      "TargetCompany": "AWS"
+     }
+    ]
+   }
+  },
+  {
+   "Catalog": "Sandbox",
+   "Id": "O16579742",
+   "Arn": "arn:aws:partnercentral:us-east-1:2365••••3393:catalog/Sandbox/opportunity/O16579742",
+   "PartnerOpportunityIdentifier": "wl-smoke-f331a03e",
+   "OpportunityType": "Net New Business",
+   "LastModifiedDate": "2026-12-22T06:25:11.663000+00:00",
+   "CreatedDate": "2026-12-22T05:35:52+00:00",
+   "LifeCycle": {
+    "Stage": "Closed Lost",
+    "ClosedLostReason": "Other",
+    "TargetCloseDate": "2027-01-31",
+    "ReviewStatus": "Approved"
+   },
+   "Customer": {
+    "Account": {
+     "Industry": "Retail",
+     "CompanyName": "Smoke Test Orchard (fictional)",
+     "WebsiteUrl": "https://example.com/smoke",
+     "Address": {
+      "StateOrRegion": "Washington",
+      "CountryCode": "US"
+     }
+    }
+   },
+   "Project": {
+    "DeliveryModels": [
+     "SaaS or PaaS"
+    ],
+    "ExpectedCustomerSpend": [
+     {
+      "Amount": "1200.0",
+      "CurrencyCode": "USD",
+      "Frequency": "Monthly",
+      "TargetCompany": "AWS"
+     }
+    ]
+   }
+  },
+  {
+   "Catalog": "Sandbox",
+   "Id": "O16579758",
+   "Arn": "arn:aws:partnercentral:us-east-1:2365••••3393:catalog/Sandbox/opportunity/O16579758",
+   "PartnerOpportunityIdentifier": "sbw:live-order-8b286:brightwater-coop",
+   "OpportunityType": "Net New Business",
+   "LastModifiedDate": "2026-12-22T06:25:08.219000+00:00",
+   "CreatedDate": "2026-12-22T05:38:43+00:00",
+   "LifeCycle": {
+    "Stage": "Closed Lost",
+    "ClosedLostReason": "Other",
+    "TargetCloseDate": "2027-02-15",
+    "ReviewStatus": "Approved"
+   },
+   "Customer": {
+    "Account": {
+     "Industry": "Wholesale and Distribution",
+     "CompanyName": "Brightwater Cooperative (fictional)",
+     "WebsiteUrl": "https://example.com/brightwater",
+     "Address": {
+      "PostalCode": "75001",
+      "StateOrRegion": "Texas",
+      "CountryCode": "US"
+     }
+    }
+   },
+   "Project": {
+    "DeliveryModels": [
+     "SaaS or PaaS"
+    ],
+    "ExpectedCustomerSpend": [
+     {
+      "Amount": "3200.0",
+      "CurrencyCode": "USD",
+      "Frequency": "Monthly",
+      "TargetCompany": "AWS"
+     }
+    ]
+   }
+  },
+  {
+   "Catalog": "Sandbox",
+   "Id": "O16579761",
+   "Arn": "arn:aws:partnercentral:us-east-1:2365••••3393:catalog/Sandbox/opportunity/O16579761",
+   "PartnerOpportunityIdentifier": "sbw:live-order-8b286:marrow-street-bakery",
+   "OpportunityType": "Net New Business",
+   "LastModifiedDate": "2026-12-22T06:25:04.394000+00:00",
+   "CreatedDate": "2026-12-22T05:39:07+00:00",
+   "LifeCycle": {
+    "Stage": "Closed Lost",
+    "ClosedLostReason": "Other",
+    "TargetCloseDate": "2027-02-05",
+    "ReviewStatus": "Approved"
+   },
+   "Customer": {
+    "Account": {
+     "Industry": "Retail",
+     "CompanyName": "Marrow Street Bakery Group (fictional)",
+     "WebsiteUrl": "https://example.com/marrow-street",
+     "Address": {
+      "PostalCode": "75001",
+      "StateOrRegion": "Texas",
+      "CountryCode": "US"
+     }
+    }
+   },
+   "Project": {
+    "DeliveryModels": [
+     "SaaS or PaaS"
+    ],
+    "ExpectedCustomerSpend": [
+     {
+      "Amount": "1800.0",
+      "CurrencyCode": "USD",
+      "Frequency": "Monthly",
+      "TargetCompany": "AWS"
+     }
+    ]
+   }
+  },
+  {
+   "Catalog": "Sandbox",
+   "Id": "O16579762",
+   "Arn": "arn:aws:partnercentral:us-east-1:2365••••3393:catalog/Sandbox/opportunity/O16579762",
+   "PartnerOpportunityIdentifier": "sbw:live-order-8b286:tidewell-marine",
+   "OpportunityType": "Net New Business",
+   "LastModifiedDate": "2026-12-22T06:25:01.265000+00:00",
+   "CreatedDate": "2026-12-22T05:39:22+00:00",
+   "LifeCycle": {
+    "Stage": "Closed Lost",
+    "ClosedLostReason": "Other",
+    "TargetCloseDate": "2027-01-21",
+    "ReviewStatus": "Approved"
+   },
+   "Customer": {
+    "Account": {
+     "Industry": "Wholesale and Distribution",
+     "CompanyName": "Tidewell Marine Supply (fictional)",
+     "WebsiteUrl": "https://example.com/tidewell",
+     "Address": {
+      "PostalCode": "75001",
+      "StateOrRegion": "Texas",
+      "CountryCode": "US"
+     }
+    }
+   },
+   "Project": {
+    "DeliveryModels": [
+     "SaaS or PaaS"
+    ],
+    "ExpectedCustomerSpend": [
+     {
+      "Amount": "2700.0",
+      "CurrencyCode": "USD",
+      "Frequency": "Monthly",
+      "TargetCompany": "AWS"
+     }
+    ]
+   }
+  },
+  {
+   "Catalog": "Sandbox",
+   "Id": "O16579773",
+   "Arn": "arn:aws:partnercentral:us-east-1:2365••••3393:catalog/Sandbox/opportunity/O16579773",
+   "PartnerOpportunityIdentifier": "wl-live-7d97982e",
+   "OpportunityType": "Net New Business",
+   "LastModifiedDate": "2026-12-22T06:24:58.111000+00:00",
+   "CreatedDate": "2026-12-22T05:40:52+00:00",
+   "LifeCycle": {
+    "Stage": "Closed Lost",
+    "ClosedLostReason": "Other",
+    "TargetCloseDate": "2027-01-31",
+    "ReviewStatus": "Approved"
+   },
+   "Customer": {
+    "Account": {
+     "Industry": "Retail",
+     "CompanyName": "Live Card Orchard (fictional)",
+     "WebsiteUrl": "https://example.com/live",
+     "Address": {
+      "StateOrRegion": "Washington",
+      "CountryCode": "US"
+     }
+    }
+   },
+   "Project": {
+    "DeliveryModels": [
+     "SaaS or PaaS"
+    ],
+    "ExpectedCustomerSpend": [
+     {
+      "Amount": "1200.0",
+      "CurrencyCode": "USD",
+      "Frequency": "Monthly",
+      "TargetCompany": "AWS"
+     }
+    ]
+   }
+  },
+  {
+   "Catalog": "Sandbox",
+   "Id": "O16579775",
+   "Arn": "arn:aws:partnercentral:us-east-1:2365••••3393:catalog/Sandbox/opportunity/O16579775",
+   "PartnerOpportunityIdentifier": "wl-live-ff331311",
+   "OpportunityType": "Net New Business",
+   "LastModifiedDate": "2026-12-22T06:24:54.936000+00:00",
+   "CreatedDate": "2026-12-22T05:41:43+00:00",
+   "LifeCycle": {
+    "Stage": "Closed Lost",
+    "ClosedLostReason": "Other",
+    "TargetCloseDate": "2027-01-31",
+    "ReviewStatus": "Approved"
+   },
+   "Customer": {
+    "Account": {
+     "Industry": "Retail",
+     "CompanyName": "Live Card Orchard (fictional)",
+     "WebsiteUrl": "https://example.com/live",
+     "Address": {
+      "StateOrRegion": "Washington",
+      "CountryCode": "US"
+     }
+    }
+   },
+   "Project": {
+    "DeliveryModels": [
+     "SaaS or PaaS"
+    ],
+    "ExpectedCustomerSpend": [
+     {
+      "Amount": "1200.0",
+      "CurrencyCode": "USD",
+      "Frequency": "Monthly",
+      "TargetCompany": "AWS"
+     }
+    ]
+   }
+  },
+  {
+   "Catalog": "Sandbox",
+   "Id": "O16579802",
+   "Arn": "arn:aws:partnercentral:us-east-1:2365••••3393:catalog/Sandbox/opportunity/O16579802",
+   "PartnerOpportunityIdentifier": "wl-live-605a1b49",
+   "OpportunityType": "Net New Business",
+   "LastModifiedDate": "2026-12-22T06:24:51.993000+00:00",
+   "CreatedDate": "2026-12-22T05:44:40+00:00",
+   "LifeCycle": {
+    "Stage": "Closed Lost",
+    "ClosedLostReason": "Other",
+    "TargetCloseDate": "2027-01-31",
+    "ReviewStatus": "Approved"
+   },
+   "Customer": {
+    "Account": {
+     "Industry": "Retail",
+     "CompanyName": "Live Card Orchard (fictional)",
+     "WebsiteUrl": "https://example.com/live",
+     "Address": {
+      "StateOrRegion": "Washington",
+      "CountryCode": "US"
+     }
+    }
+   },
+   "Project": {
+    "DeliveryModels": [
+     "SaaS or PaaS"
+    ],
+    "ExpectedCustomerSpend": [
+     {
+      "Amount": "1200.0",
+      "CurrencyCode": "USD",
+      "Frequency": "Monthly",
+      "TargetCompany": "AWS"
+     }
+    ]
+   }
+  },
+  {
+   "Catalog": "Sandbox",
+   "Id": "O16579806",
+   "Arn": "arn:aws:partnercentral:us-east-1:2365••••3393:catalog/Sandbox/opportunity/O16579806",
+   "PartnerOpportunityIdentifier": "wl-live-422a6d95",
+   "OpportunityType": "Net New Business",
+   "LastModifiedDate": "2026-12-22T06:24:48.482000+00:00",
+   "CreatedDate": "2026-12-22T05:45:32+00:00",
+   "LifeCycle": {
+    "Stage": "Closed Lost",
+    "ClosedLostReason": "Other",
+    "TargetCloseDate": "2027-01-31",
+    "ReviewStatus": "Approved"
+   },
+   "Customer": {
+    "Account": {
+     "Industry": "Retail",
+     "CompanyName": "Live Card Orchard (fictional)",
+     "WebsiteUrl": "https://example.com/live",
+     "Address": {
+      "StateOrRegion": "Washington",
+      "CountryCode": "US"
+     }
+    }
+   },
+   "Project": {
+    "DeliveryModels": [
+     "SaaS or PaaS"
+    ],
+    "ExpectedCustomerSpend": [
+     {
+      "Amount": "1200.0",
+      "CurrencyCode": "USD",
+      "Frequency": "Monthly",
+      "TargetCompany": "AWS"
+     }
+    ]
+   }
+  },
+  {
+   "Catalog": "Sandbox",
+   "Id": "O16579809",
+   "Arn": "arn:aws:partnercentral:us-east-1:2365••••3393:catalog/Sandbox/opportunity/O16579809",
+   "PartnerOpportunityIdentifier": "wl-live-4ac3cc9c",
+   "OpportunityType": "Net New Business",
+   "LastModifiedDate": "2026-12-22T06:24:45.672000+00:00",
+   "CreatedDate": "2026-12-22T05:46:50+00:00",
+   "LifeCycle": {
+    "Stage": "Closed Lost",
+    "ClosedLostReason": "Other",
+    "TargetCloseDate": "2027-01-31",
+    "ReviewStatus": "Approved"
+   },
+   "Customer": {
+    "Account": {
+     "Industry": "Retail",
+     "CompanyName": "Live Card Orchard (fictional)",
+     "WebsiteUrl": "https://example.com/live",
+     "Address": {
+      "StateOrRegion": "Washington",
+      "CountryCode": "US"
+     }
+    }
+   },
+   "Project": {
+    "DeliveryModels": [
+     "SaaS or PaaS"
+    ],
+    "ExpectedCustomerSpend": [
+     {
+      "Amount": "1200.0",
+      "CurrencyCode": "USD",
+      "Frequency": "Monthly",
+      "TargetCompany": "AWS"
+     }
+    ]
+   }
+  },
+  {
+   "Catalog": "Sandbox",
+   "Id": "O16579815",
+   "Arn": "arn:aws:partnercentral:us-east-1:2365••••3393:catalog/Sandbox/opportunity/O16579815",
+   "PartnerOpportunityIdentifier": "wl-live-03430297",
+   "OpportunityType": "Net New Business",
+   "LastModifiedDate": "2026-12-22T06:24:43.078000+00:00",
+   "CreatedDate": "2026-12-22T05:47:53+00:00",
+   "LifeCycle": {
+    "Stage": "Closed Lost",
+    "ClosedLostReason": "Other",
+    "TargetCloseDate": "2027-01-31",
+    "ReviewStatus": "Approved"
+   },
+   "Customer": {
+    "Account": {
+     "Industry": "Retail",
+     "CompanyName": "Live Card Orchard (fictional)",
+     "WebsiteUrl": "https://example.com/live",
+     "Address": {
+      "StateOrRegion": "Washington",
+      "CountryCode": "US"
+     }
+    }
+   },
+   "Project": {
+    "DeliveryModels": [
+     "SaaS or PaaS"
+    ],
+    "ExpectedCustomerSpend": [
+     {
+      "Amount": "1200.0",
+      "CurrencyCode": "USD",
+      "Frequency": "Monthly",
+      "TargetCompany": "AWS"
+     }
+    ]
+   }
+  },
+  {
+   "Catalog": "Sandbox",
+   "Id": "O16579822",
+   "Arn": "arn:aws:partnercentral:us-east-1:2365••••3393:catalog/Sandbox/opportunity/O16579822",
+   "PartnerOpportunityIdentifier": "wl-live-5ac2759b",
+   "OpportunityType": "Net New Business",
+   "LastModifiedDate": "2026-12-22T06:24:40.340000+00:00",
+   "CreatedDate": "2026-12-22T05:48:57+00:00",
+   "LifeCycle": {
+    "Stage": "Closed Lost",
+    "ClosedLostReason": "Other",
+    "TargetCloseDate": "2027-01-31",
+    "ReviewStatus": "Approved"
+   },
+   "Customer": {
+    "Account": {
+     "Industry": "Retail",
+     "CompanyName": "Live Card Orchard (fictional)",
+     "WebsiteUrl": "https://example.com/live",
+     "Address": {
+      "StateOrRegion": "Washington",
+      "CountryCode": "US"
+     }
+    }
+   },
+   "Project": {
+    "DeliveryModels": [
+     "SaaS or PaaS"
+    ],
+    "ExpectedCustomerSpend": [
+     {
+      "Amount": "1200.0",
+      "CurrencyCode": "USD",
+      "Frequency": "Monthly",
+      "TargetCompany": "AWS"
+     }
+    ]
+   }
+  },
+  {
+   "Catalog": "Sandbox",
+   "Id": "O16579840",
+   "Arn": "arn:aws:partnercentral:us-east-1:2365••••3393:catalog/Sandbox/opportunity/O16579840",
+   "PartnerOpportunityIdentifier": "wl-live-cb4cdf20",
+   "OpportunityType": "Net New Business",
+   "LastModifiedDate": "2026-12-22T06:24:37.712000+00:00",
+   "CreatedDate": "2026-12-22T05:50:35+00:00",
+   "LifeCycle": {
+    "Stage": "Closed Lost",
+    "ClosedLostReason": "Other",
+    "TargetCloseDate": "2027-01-31",
+    "ReviewStatus": "Approved"
+   },
+   "Customer": {
+    "Account": {
+     "Industry": "Retail",
+     "CompanyName": "Live Card Orchard (fictional)",
+     "WebsiteUrl": "https://example.com/live",
+     "Address": {
+      "StateOrRegion": "Washington",
+      "CountryCode": "US"
+     }
+    }
+   },
+   "Project": {
+    "DeliveryModels": [
+     "SaaS or PaaS"
+    ],
+    "ExpectedCustomerSpend": [
+     {
+      "Amount": "1200.0",
+      "CurrencyCode": "USD",
+      "Frequency": "Monthly",
+      "TargetCompany": "AWS"
+     }
+    ]
+   }
+  },
+  {
+   "Catalog": "Sandbox",
+   "Id": "O16579878",
+   "Arn": "arn:aws:partnercentral:us-east-1:2365••••3393:catalog/Sandbox/opportunity/O16579878",
+   "PartnerOpportunityIdentifier": "wl-smoke-c222bbb2",
+   "OpportunityType": "Net New Business",
+   "LastModifiedDate": "2026-12-22T06:24:34.241000+00:00",
+   "CreatedDate": "2026-12-22T05:55:05+00:00",
+   "LifeCycle": {
+    "Stage": "Closed Lost",
+    "ClosedLostReason": "Other",
+    "TargetCloseDate": "2027-01-31",
+    "ReviewStatus": "Approved"
+   },
+   "Customer": {
+    "Account": {
+     "Industry": "Retail",
+     "CompanyName": "Smoke Test Orchard (fictional)",
+     "WebsiteUrl": "https://example.com/smoke",
+     "Address": {
+      "StateOrRegion": "Washington",
+      "CountryCode": "US"
+     }
+    }
+   },
+   "Project": {
+    "DeliveryModels": [
+     "SaaS or PaaS"
+    ],
+    "ExpectedCustomerSpend": [
+     {
+      "Amount": "1200.0",
+      "CurrencyCode": "USD",
+      "Frequency": "Monthly",
+      "TargetCompany": "AWS"
+     }
+    ]
+   }
+  },
+  {
+   "Catalog": "Sandbox",
+   "Id": "O16579902",
+   "Arn": "arn:aws:partnercentral:us-east-1:2365••••3393:catalog/Sandbox/opportunity/O16579902",
+   "PartnerOpportunityIdentifier": "wl-live-c59773ef",
+   "OpportunityType": "Net New Business",
+   "LastModifiedDate": "2026-12-22T06:24:30.875000+00:00",
+   "CreatedDate": "2026-12-22T06:00:13+00:00",
+   "LifeCycle": {
+    "Stage": "Closed Lost",
+    "ClosedLostReason": "Other",
+    "TargetCloseDate": "2027-01-31",
+    "ReviewStatus": "Approved"
+   },
+   "Customer": {
+    "Account": {
+     "Industry": "Retail",
+     "CompanyName": "Live Card Orchard (fictional)",
+     "WebsiteUrl": "https://example.com/live",
+     "Address": {
+      "StateOrRegion": "Washington",
+      "CountryCode": "US"
+     }
+    }
+   },
+   "Project": {
+    "DeliveryModels": [
+     "SaaS or PaaS"
+    ],
+    "ExpectedCustomerSpend": [
+     {
+      "Amount": "1200.0",
+      "CurrencyCode": "USD",
+      "Frequency": "Monthly",
+      "TargetCompany": "AWS"
+     }
+    ]
+   }
+  },
+  {
+   "Catalog": "Sandbox",
+   "Id": "O16579520",
+   "Arn": "arn:aws:partnercentral:us-east-1:2365••••3393:catalog/Sandbox/opportunity/O16579520",
+   "PartnerOpportunityIdentifier": "sbw:test:Agent dfb71d (fictio",
+   "OpportunityType": "Net New Business",
+   "LastModifiedDate": "2026-12-22T06:15:46.915000+00:00",
+   "CreatedDate": "2026-12-22T05:01:05+00:00",
+   "LifeCycle": {
+    "Stage": "Closed Lost",
+    "ClosedLostReason": "Other",
+    "TargetCloseDate": "2027-03-31",
+    "ReviewStatus": "Approved"
+   },
+   "Customer": {
+    "Account": {
+     "Industry": "Professional Services",
+     "CompanyName": "Agent dfb71d (fictional)",
+     "WebsiteUrl": "https://example.com",
+     "Address": {
+      "StateOrRegion": "Texas",
+      "CountryCode": "US"
+     }
+    }
+   },
+   "Project": {
+    "DeliveryModels": [
+     "SaaS or PaaS"
+    ],
+    "ExpectedCustomerSpend": [
+     {
+      "Amount": "1000.0",
+      "CurrencyCode": "USD",
+      "Frequency": "Monthly",
+      "TargetCompany": "AWS"
+     }
+    ]
+   }
+  },
+  {
+   "Catalog": "Sandbox",
+   "Id": "O16579760",
+   "Arn": "arn:aws:partnercentral:us-east-1:2365••••3393:catalog/Sandbox/opportunity/O16579760",
+   "PartnerOpportunityIdentifier": "sbw:live-order-8b286:kestrel-logistics",
+   "OpportunityType": "Net New Business",
+   "LastModifiedDate": "2026-12-22T06:15:39.475000+00:00",
+   "CreatedDate": "2026-12-22T05:38:56+00:00",
+   "LifeCycle": {
+    "Stage": "Closed Lost",
+    "ClosedLostReason": "Other",
+    "TargetCloseDate": "2027-02-10",
+    "ReviewStatus": "Approved",
+    "ReviewComments": "Add the pilot start date and the budget owner."
+   },
+   "Customer": {
+    "Account": {
+     "Industry": "Transportation and Logistics",
+     "CompanyName": "Kestrel Logistics (fictional)",
+     "WebsiteUrl": "https://example.com/kestrel",
+     "Address": {
+      "PostalCode": "75001",
+      "StateOrRegion": "Texas",
+      "CountryCode": "US"
+     }
+    }
+   },
+   "Project": {
+    "DeliveryModels": [
+     "SaaS or PaaS"
+    ],
+    "ExpectedCustomerSpend": [
+     {
+      "Amount": "6000.0",
+      "CurrencyCode": "USD",
+      "Frequency": "Monthly",
+      "TargetCompany": "AWS"
+     }
+    ]
+   }
+  },
+  {
+   "Catalog": "Sandbox",
+   "Id": "O16579895",
+   "Arn": "arn:aws:partnercentral:us-east-1:2365••••3393:catalog/Sandbox/opportunity/O16579895",
+   "PartnerOpportunityIdentifier": "sbw:launch-day:lantern-books",
+   "OpportunityType": "Net New Business",
+   "LastModifiedDate": "2026-12-22T05:59:24.190000+00:00",
+   "CreatedDate": "2026-12-22T05:59:15+00:00",
+   "LifeCycle": {
+    "Stage": "Prospect",
+    "TargetCloseDate": "2027-01-01",
+    "ReviewStatus": "Approved"
+   },
+   "Customer": {
+    "Account": {
+     "Industry": "Retail",
+     "CompanyName": "Lantern Books Collective (fictional)",
+     "WebsiteUrl": "https://example.com/lantern-books",
+     "Address": {
+      "PostalCode": "75001",
+      "StateOrRegion": "Texas",
+      "CountryCode": "US"
+     }
+    }
+   },
+   "Project": {
+    "DeliveryModels": [
+     "SaaS or PaaS"
+    ],
+    "ExpectedCustomerSpend": [
+     {
+      "Amount": "950.0",
+      "CurrencyCode": "USD",
+      "Frequency": "Monthly",
+      "TargetCompany": "AWS"
+     }
+    ]
+   }
+  },
+  {
+   "Catalog": "Sandbox",
+   "Id": "O16579894",
+   "Arn": "arn:aws:partnercentral:us-east-1:2365••••3393:catalog/Sandbox/opportunity/O16579894",
+   "PartnerOpportunityIdentifier": "sbw:launch-day:ironbark-builders",
+   "OpportunityType": "Net New Business",
+   "LastModifiedDate": "2026-12-22T05:59:11.883000+00:00",
+   "CreatedDate": "2026-12-22T05:59:02+00:00",
+   "LifeCycle": {
+    "Stage": "Prospect",
+    "TargetCloseDate": "2027-01-12",
+    "ReviewStatus": "Approved"
+   },
+   "Customer": {
+    "Account": {
+     "Industry": "Real Estate and Construction",
+     "CompanyName": "Ironbark Builders (fictional)",
+     "WebsiteUrl": "https://example.com/ironbark",
+     "Address": {
+      "PostalCode": "75001",
+      "StateOrRegion": "Texas",
+      "CountryCode": "US"
+     }
+    }
+   },
+   "Project": {
+    "DeliveryModels": [
+     "SaaS or PaaS"
+    ],
+    "ExpectedCustomerSpend": [
+     {
+      "Amount": "2100.0",
+      "CurrencyCode": "USD",
+      "Frequency": "Monthly",
+      "TargetCompany": "AWS"
+     }
+    ]
+   }
+  },
+  {
+   "Catalog": "Sandbox",
+   "Id": "O16579890",
+   "Arn": "arn:aws:partnercentral:us-east-1:2365••••3393:catalog/Sandbox/opportunity/O16579890",
+   "PartnerOpportunityIdentifier": "sbw:launch-day:cedar-point-clinics",
+   "OpportunityType": "Net New Business",
+   "LastModifiedDate": "2026-12-22T05:58:58.250000+00:00",
+   "CreatedDate": "2026-12-22T05:58:45+00:00",
+   "LifeCycle": {
+    "Stage": "Prospect",
+    "TargetCloseDate": "2027-01-05",
+    "ReviewStatus": "Approved"
+   },
+   "Customer": {
+    "Account": {
+     "Industry": "Healthcare",
+     "CompanyName": "Cedar Point Clinics (fictional)",
+     "WebsiteUrl": "https://example.com/cedar-point",
+     "Address": {
+      "PostalCode": "75001",
+      "StateOrRegion": "Texas",
+      "CountryCode": "US"
+     }
+    }
+   },
+   "Project": {
+    "DeliveryModels": [
+     "SaaS or PaaS"
+    ],
+    "ExpectedCustomerSpend": [
+     {
+      "Amount": "5200.0",
+      "CurrencyCode": "USD",
+      "Frequency": "Monthly",
+      "TargetCompany": "AWS"
+     }
+    ]
+   }
+  },
+  {
+   "Catalog": "Sandbox",
+   "Id": "O16579826",
+   "Arn": "arn:aws:partnercentral:us-east-1:2365••••3393:catalog/Sandbox/opportunity/O16579826",
+   "PartnerOpportunityIdentifier": "sbw:week-of-pipeline:foxglove-education",
+   "OpportunityType": "Net New Business",
+   "LastModifiedDate": "2026-12-22T05:49:34.707000+00:00",
+   "CreatedDate": "2026-12-22T05:49:22+00:00",
+   "LifeCycle": {
+    "Stage": "Closed Lost",
+    "ClosedLostReason": "Price",
+    "TargetCloseDate": "2027-01-21",
+    "ReviewStatus": "Approved"
+   },
+   "Customer": {
+    "Account": {
+     "Industry": "Education",
+     "CompanyName": "Foxglove Education Trust (fictional)",
+     "WebsiteUrl": "https://example.com/foxglove",
+     "Address": {
+      "PostalCode": "75001",
+      "StateOrRegion": "Texas",
+      "CountryCode": "US"
+     }
+    }
+   },
+   "Project": {
+    "DeliveryModels": [
+     "SaaS or PaaS"
+    ],
+    "ExpectedCustomerSpend": [
+     {
+      "Amount": "800.0",
+      "CurrencyCode": "USD",
+      "Frequency": "Monthly",
+      "TargetCompany": "AWS"
+     }
+    ]
+   }
+  },
+  {
+   "Catalog": "Sandbox",
+   "Id": "O16579702",
+   "Arn": "arn:aws:partnercentral:us-east-1:2365••••3393:catalog/Sandbox/opportunity/O16579702",
+   "PartnerOpportunityIdentifier": "exp:0734a5ec87",
+   "OpportunityType": "Net New Business",
+   "LastModifiedDate": "2026-12-22T05:31:17.113000+00:00",
+   "CreatedDate": "2026-12-22T05:30:53+00:00",
+   "LifeCycle": {
+    "Stage": "Closed Lost",
+    "ClosedLostReason": "Price",
+    "TargetCloseDate": "2026-12-01",
+    "ReviewStatus": "Approved"
+   },
+   "Customer": {
+    "Account": {
+     "Industry": "Professional Services",
+     "CompanyName": "Experiment d75d0 (fictional)",
+     "WebsiteUrl": "https://example.com",
+     "Address": {
+      "StateOrRegion": "Texas",
+      "CountryCode": "US"
+     }
+    }
+   },
+   "Project": {
+    "DeliveryModels": [
+     "SaaS or PaaS"
+    ],
+    "ExpectedCustomerSpend": [
+     {
+      "Amount": "1000.0",
+      "CurrencyCode": "USD",
+      "Frequency": "Monthly",
+      "TargetCompany": "AWS"
+     }
+    ]
+   }
+  },
+  {
+   "Catalog": "Sandbox",
+   "Id": "O16579673",
+   "Arn": "arn:aws:partnercentral:us-east-1:2365••••3393:catalog/Sandbox/opportunity/O16579673",
+   "PartnerOpportunityIdentifier": "sbw:week-of-pipeline:harbour-loom",
+   "OpportunityType": "Net New Business",
+   "LastModifiedDate": "2026-12-22T05:29:29.923000+00:00",
+   "CreatedDate": "2026-12-22T05:28:02+00:00",
+   "LifeCycle": {
+    "Stage": "Prospect",
+    "TargetCloseDate": "2027-02-20",
+    "ReviewStatus": "Approved"
+   },
+   "Customer": {
+    "Account": {
+     "Industry": "Professional Services",
+     "CompanyName": "Harbour Loom (fictional)",
+     "WebsiteUrl": "https://example.com/harbour-loom",
+     "Address": {
+      "PostalCode": "75001",
+      "StateOrRegion": "Texas",
+      "CountryCode": "US"
+     }
+    }
+   },
+   "Project": {
+    "DeliveryModels": [
+     "SaaS or PaaS"
+    ],
+    "ExpectedCustomerSpend": [
+     {
+      "Amount": "4000.0",
+      "CurrencyCode": "USD",
+      "Frequency": "Monthly",
+      "TargetCompany": "AWS"
+     }
+    ]
+   }
+  },
+  {
+   "Catalog": "Sandbox",
+   "Id": "O16579688",
+   "Arn": "arn:aws:partnercentral:us-east-1:2365••••3393:catalog/Sandbox/opportunity/O16579688",
+   "PartnerOpportunityIdentifier": "sbw:week-of-pipeline:sable-ridge-winery",
+   "OpportunityType": "Net New Business",
+   "LastModifiedDate": "2026-12-22T05:29:18.930000+00:00",
+   "CreatedDate": "2026-12-22T05:29:12+00:00",
+   "LifeCycle": {
+    "Stage": "Prospect",
+    "TargetCloseDate": "2027-01-11",
+    "ReviewStatus": "Approved"
+   },
+   "Customer": {
+    "Account": {
+     "Industry": "Retail",
+     "CompanyName": "Sable Ridge Winery (fictional)",
+     "WebsiteUrl": "https://example.com/sable-ridge",
+     "Address": {
+      "PostalCode": "75001",
+      "StateOrRegion": "Texas",
+      "CountryCode": "US"
+     }
+    }
+   },
+   "Project": {
+    "DeliveryModels": [
+     "SaaS or PaaS"
+    ],
+    "ExpectedCustomerSpend": [
+     {
+      "Amount": "1200.0",
+      "CurrencyCode": "USD",
+      "Frequency": "Monthly",
+      "TargetCompany": "AWS"
+     }
+    ]
+   }
+  },
+  {
+   "Catalog": "Sandbox",
+   "Id": "O16579680",
+   "Arn": "arn:aws:partnercentral:us-east-1:2365••••3393:catalog/Sandbox/opportunity/O16579680",
+   "PartnerOpportunityIdentifier": "sbw:week-of-pipeline:alder-health",
+   "OpportunityType": "Net New Business",
+   "LastModifiedDate": "2026-12-22T05:28:49.772000+00:00",
+   "CreatedDate": "2026-12-22T05:28:42+00:00",
+   "LifeCycle": {
+    "Stage": "Prospect",
+    "TargetCloseDate": "2027-02-02",
+    "ReviewStatus": "Action Required",
+    "ReviewComments": "Name the two clinics and the test start date."
+   },
+   "Customer": {
+    "Account": {
+     "Industry": "Healthcare",
+     "CompanyName": "Alder Health Partners (fictional)",
+     "WebsiteUrl": "https://example.com/alder-health",
+     "Address": {
+      "PostalCode": "75001",
+      "StateOrRegion": "Texas",
+      "CountryCode": "US"
+     }
+    }
+   },
+   "Project": {
+    "DeliveryModels": [
+     "SaaS or PaaS"
+    ],
+    "ExpectedCustomerSpend": [
+     {
+      "Amount": "2200.0",
+      "CurrencyCode": "USD",
+      "Frequency": "Monthly",
+      "TargetCompany": "AWS"
+     }
+    ]
+   }
+  },
+  {
+   "Catalog": "Sandbox",
+   "Id": "O16579674",
+   "Arn": "arn:aws:partnercentral:us-east-1:2365••••3393:catalog/Sandbox/opportunity/O16579674",
+   "PartnerOpportunityIdentifier": "sbw:week-of-pipeline:oak-anchor-dental",
+   "OpportunityType": "Net New Business",
+   "LastModifiedDate": "2026-12-22T05:28:05.426000+00:00",
+   "CreatedDate": "2026-12-22T05:28:05+00:00",
+   "LifeCycle": {
+    "Stage": "Prospect",
+    "TargetCloseDate": "2027-01-31",
+    "ReviewStatus": "Pending Submission"
+   },
+   "Customer": {
+    "Account": {
+     "Industry": "Healthcare",
+     "CompanyName": "Oak and Anchor Dental (fictional)",
+     "WebsiteUrl": "https://example.com/oak-anchor",
+     "Address": {
+      "PostalCode": "75001",
+      "StateOrRegion": "Texas",
+      "CountryCode": "US"
+     }
+    }
+   },
+   "Project": {
+    "DeliveryModels": [
+     "SaaS or PaaS"
+    ],
+    "ExpectedCustomerSpend": [
+     {
+      "Amount": "900.0",
+      "CurrencyCode": "USD",
+      "Frequency": "Monthly",
+      "TargetCompany": "AWS"
+     }
+    ]
+   }
+  }
+ ],
+ "records": {
+  "O16579824": {
+   "Catalog": "Sandbox",
+   "PrimaryNeedsFromAws": [
+    "Co-Sell - Deal Support"
+   ],
+   "NationalSecurity": "No",
+   "PartnerOpportunityIdentifier": "sbw:week-of-pipeline:tidewell-marine",
+   "Customer": {
+    "Account": {
+     "Industry": "Wholesale and Distribution",
+     "CompanyName": "Tidewell Marine Supply (fictional)",
+     "WebsiteUrl": "https://example.com/tidewell",
+     "AwsAccountId": "4444••••6666",
+     "Address": {
+      "PostalCode": "75001",
+      "StateOrRegion": "Texas",
+      "CountryCode": "US"
+     }
+    },
+    "Contacts": [
+     {
+      "Email": "omar.teague@example.com",
+      "FirstName": "Omar",
+      "LastName": "Teague",
+      "BusinessTitle": "Sales Manager"
+     }
+    ]
+   },
+   "Project": {
+    "DeliveryModels": [
+     "SaaS or PaaS"
+    ],
+    "ExpectedCustomerSpend": [
+     {
+      "Amount": "2700",
+      "CurrencyCode": "USD",
+      "Frequency": "Monthly",
+      "TargetCompany": "AWS"
+     }
+    ],
+    "Title": "Dealer price lists",
+    "CustomerBusinessProblem": "Tidewell Marine Supply sends dealer price lists as files and dealers quote old prices. The sales manager wanted one live price list before the boat show, and the tool is now in use. The old process was emailed workbooks. The trial ran with eight dealers and passed. The sales manager owns the budget.",
+    "CustomerUseCase": "AI Machine Learning and Analytics",
+    "SalesActivities": [
+     "Initialized discussions with customer"
+    ],
+    "OtherSolutionDescription": "A hosted tool for small businesses."
+   },
+   "OpportunityType": "Net New Business",
+   "Marketing": {
+    "Source": "None"
+   },
+   "Id": "O16579824",
+   "Arn": "arn:aws:partnercentral:us-east-1:2365••••3393:catalog/Sandbox/opportunity/O16579824",
+   "LastModifiedDate": "2026-12-23T00:39:18.086000+00:00",
+   "CreatedDate": "2026-12-22T05:49:12+00:00",
+   "RelatedEntityIdentifiers": {
+    "AwsMarketplaceOffers": [],
+    "AwsMarketplaceOfferSets": [],
+    "Solutions": [],
+    "AwsProducts": [],
+    "AwsMarketplaceSolutions": [],
+    "AwsMarketplaceProducts": []
+   },
+   "LifeCycle": {
+    "Stage": "Prospect",
+    "NextSteps": "Send the revised plan to the buyer on Friday.",
+    "TargetCloseDate": "2027-01-21",
+    "ReviewStatus": "Approved",
+    "NextStepsHistory": [
+     {
+      "Value": "Collect dealer feedback by 2027-01-05.",
+      "Time": "2026-12-22T05:49:12+00:00"
+     }
+    ]
+   },
+   "OpportunityTeam": [
+    {
+     "Email": "partner-yh65syhjrx6m2@example.com",
+     "FirstName": "Rowan",
+     "LastName": "Ashby",
+     "BusinessTitle": "OpportunityOwner"
+    }
+   ]
+  },
+  "O16579677": {
+   "Catalog": "Sandbox",
+   "PrimaryNeedsFromAws": [
+    "Co-Sell - Technical Consultation"
+   ],
+   "NationalSecurity": "No",
+   "PartnerOpportunityIdentifier": "sbw:week-of-pipeline:kestrel-logistics",
+   "Customer": {
+    "Account": {
+     "Industry": "Transportation and Logistics",
+     "CompanyName": "Kestrel Logistics (fictional)",
+     "WebsiteUrl": "https://example.com/kestrel",
+     "Address": {
+      "PostalCode": "75001",
+      "StateOrRegion": "Texas",
+      "CountryCode": "US"
+     }
+    },
+    "Contacts": [
+     {
+      "Email": "jonah.fell@example.com",
+      "FirstName": "Jonah",
+      "LastName": "Fell",
+      "BusinessTitle": "Operations Director"
+     }
+    ]
+   },
+   "Project": {
+    "DeliveryModels": [
+     "SaaS or PaaS"
+    ],
+    "ExpectedCustomerSpend": [
+     {
+      "Amount": "6000",
+      "CurrencyCode": "USD",
+      "Frequency": "Monthly",
+      "TargetCompany": "AWS"
+     }
+    ],
+    "Title": "Driver app rollout",
+    "CustomerBusinessProblem": "Kestrel Logistics gives drivers paper manifests, and proof of delivery takes days to reach billing. The operations director wants a driver app live before the spring contracts renew. The current vendor app was dropped after poor reviews. A pilot with ten drivers will decide it. The operations director holds the budget.",
+    "CustomerUseCase": "AI Machine Learning and Analytics",
+    "SalesActivities": [
+     "Initialized discussions with customer"
+    ],
+    "OtherSolutionDescription": "A hosted tool for small businesses."
+   },
+   "OpportunityType": "Net New Business",
+   "Marketing": {
+    "Source": "None"
+   },
+   "Id": "O16579677",
+   "Arn": "arn:aws:partnercentral:us-east-1:2365••••3393:catalog/Sandbox/opportunity/O16579677",
+   "LastModifiedDate": "2026-12-23T00:35:42.653000+00:00",
+   "CreatedDate": "2026-12-22T05:28:20+00:00",
+   "RelatedEntityIdentifiers": {
+    "AwsMarketplaceOffers": [],
+    "AwsMarketplaceOfferSets": [],
+    "Solutions": [],
+    "AwsProducts": [],
+    "AwsMarketplaceSolutions": [],
+    "AwsMarketplaceProducts": []
+   },
+   "LifeCycle": {
+    "Stage": "Qualified",
+    "NextSteps": "Confirm the ten pilot drivers by 2026-12-28.",
+    "TargetCloseDate": "2027-02-10",
+    "ReviewStatus": "Approved",
+    "ReviewComments": "Add the pilot start date and the budget owner."
+   },
+   "OpportunityTeam": [
+    {
+     "Email": "partner-yh65syhjrx6m2@example.com",
+     "FirstName": "Rowan",
+     "LastName": "Ashby",
+     "BusinessTitle": "OpportunityOwner"
+    }
+   ]
+  },
+  "O16579686": {
+   "Catalog": "Sandbox",
+   "PrimaryNeedsFromAws": [
+    "Co-Sell - Pricing Assistance"
+   ],
+   "NationalSecurity": "No",
+   "PartnerOpportunityIdentifier": "sbw:week-of-pipeline:northgate-tool-die",
+   "Customer": {
+    "Account": {
+     "Industry": "Manufacturing",
+     "CompanyName": "Northgate Tool and Die (fictional)",
+     "WebsiteUrl": "https://example.com/northgate",
+     "Address": {
+      "PostalCode": "75001",
+      "StateOrRegion": "Texas",
+      "CountryCode": "US"
+     }
+    },
+    "Contacts": [
+     {
+      "Email": "gus.marlow@example.com",
+      "FirstName": "Gus",
+      "LastName": "Marlow",
+      "BusinessTitle": "Plant Manager"
+     }
+    ]
+   },
+   "Project": {
+    "DeliveryModels": [
+     "SaaS or PaaS"
+    ],
+    "ExpectedCustomerSpend": [
+     {
+      "Amount": "1500",
+      "CurrencyCode": "USD",
+      "Frequency": "Monthly",
+      "TargetCompany": "AWS"
+     }
+    ],
+    "Title": "Machine downtime log",
+    "CustomerBusinessProblem": "Northgate Tool and Die logs machine downtime on paper and cannot see patterns. The plant manager wants a simple log with weekly reports before the insurance review. The current process is a clipboard by each machine. A trial on three machines will decide it. The plant manager has the budget.",
+    "CustomerUseCase": "AI Machine Learning and Analytics",
+    "SalesActivities": [
+     "Initialized discussions with customer"
+    ],
+    "OtherSolutionDescription": "A hosted tool for small businesses."
+   },
+   "OpportunityType": "Net New Business",
+   "Marketing": {
+    "Source": "None"
+   },
+   "Id": "O16579686",
+   "Arn": "arn:aws:partnercentral:us-east-1:2365••••3393:catalog/Sandbox/opportunity/O16579686",
+   "LastModifiedDate": "2026-12-22T06:29:13.782000+00:00",
+   "CreatedDate": "2026-12-22T05:29:02+00:00",
+   "RelatedEntityIdentifiers": {
+    "AwsMarketplaceOffers": [],
+    "AwsMarketplaceOfferSets": [],
+    "Solutions": [],
+    "AwsProducts": [],
+    "AwsMarketplaceSolutions": [],
+    "AwsMarketplaceProducts": []
+   },
+   "LifeCycle": {
+    "Stage": "Business Validation",
+    "NextSteps": "Review the three machine trial by 2027-01-01.",
+    "TargetCloseDate": "2027-01-21",
+    "ReviewStatus": "Approved"
+   },
+   "OpportunityTeam": [
+    {
+     "Email": "partner-yh65syhjrx6m2@example.com",
+     "FirstName": "Rowan",
+     "LastName": "Ashby",
+     "BusinessTitle": "OpportunityOwner"
+    }
+   ]
+  },
+  "O16579684": {
+   "Catalog": "Sandbox",
+   "PrimaryNeedsFromAws": [
+    "Co-Sell - Total Cost of Ownership Evaluation"
+   ],
+   "NationalSecurity": "No",
+   "PartnerOpportunityIdentifier": "sbw:week-of-pipeline:quillon-printworks",
+   "Customer": {
+    "Account": {
+     "Industry": "Manufacturing",
+     "CompanyName": "Quillon Printworks (fictional)",
+     "WebsiteUrl": "https://example.com/quillon",
+     "Address": {
+      "PostalCode": "75001",
+      "StateOrRegion": "Texas",
+      "CountryCode": "US"
+     }
+    },
+    "Contacts": [
+     {
+      "Email": "dana.holt@example.com",
+      "FirstName": "Dana",
+      "LastName": "Holt",
+      "BusinessTitle": "Sales Lead"
+     }
+    ]
+   },
+   "Project": {
+    "DeliveryModels": [
+     "SaaS or PaaS"
+    ],
+    "ExpectedCustomerSpend": [
+     {
+      "Amount": "3500",
+      "CurrencyCode": "USD",
+      "Frequency": "Monthly",
+      "TargetCompany": "AWS"
+     }
+    ],
+    "Title": "Job quote engine",
+    "CustomerBusinessProblem": "Quillon Printworks quotes print jobs by hand and answers take two days, so some buyers go elsewhere. The sales lead wants instant quotes before the autumn catalogue season. The current tool is a workbook only one person understands. A side by side test on last month's jobs is the evaluation. The sales lead holds the budget.",
+    "CustomerUseCase": "AI Machine Learning and Analytics",
+    "SalesActivities": [
+     "Initialized discussions with customer"
+    ],
+    "OtherSolutionDescription": "A hosted tool for small businesses."
+   },
+   "OpportunityType": "Net New Business",
+   "Marketing": {
+    "Source": "None"
+   },
+   "Id": "O16579684",
+   "Arn": "arn:aws:partnercentral:us-east-1:2365••••3393:catalog/Sandbox/opportunity/O16579684",
+   "LastModifiedDate": "2026-12-22T06:29:10.503000+00:00",
+   "CreatedDate": "2026-12-22T05:28:53+00:00",
+   "RelatedEntityIdentifiers": {
+    "AwsMarketplaceOffers": [],
+    "AwsMarketplaceOfferSets": [],
+    "Solutions": [],
+    "AwsProducts": [],
+    "AwsMarketplaceSolutions": [],
+    "AwsMarketplaceProducts": []
+   },
+   "LifeCycle": {
+    "Stage": "Business Validation",
+    "NextSteps": "Share the quote test results by 2026-12-28.",
+    "TargetCloseDate": "2027-01-26",
+    "ReviewStatus": "Approved"
+   },
+   "OpportunityTeam": [
+    {
+     "Email": "partner-yh65syhjrx6m2@example.com",
+     "FirstName": "Rowan",
+     "LastName": "Ashby",
+     "BusinessTitle": "OpportunityOwner"
+    }
+   ]
+  },
+  "O16579678": {
+   "Catalog": "Sandbox",
+   "PrimaryNeedsFromAws": [
+    "Co-Sell - Architectural Validation"
+   ],
+   "NationalSecurity": "No",
+   "PartnerOpportunityIdentifier": "sbw:week-of-pipeline:marrow-street-bakery",
+   "Customer": {
+    "Account": {
+     "Industry": "Retail",
+     "CompanyName": "Marrow Street Bakery Group (fictional)",
+     "WebsiteUrl": "https://example.com/marrow-street",
+     "Address": {
+      "PostalCode": "75001",
+      "StateOrRegion": "Texas",
+      "CountryCode": "US"
+     }
+    },
+    "Contacts": [
+     {
+      "Email": "priya.anand@example.com",
+      "FirstName": "Priya",
+      "LastName": "Anand",
+      "BusinessTitle": "Founder"
+     }
+    ]
+   },
+   "Project": {
+    "DeliveryModels": [
+     "SaaS or PaaS"
+    ],
+    "ExpectedCustomerSpend": [
+     {
+      "Amount": "1800",
+      "CurrencyCode": "USD",
+      "Frequency": "Monthly",
+      "TargetCompany": "AWS"
+     }
+    ],
+    "Title": "Shop floor ordering",
+    "CustomerBusinessProblem": "Marrow Street Bakery Group has six shops that order flour and butter by phone each night. Waste is high because orders drift from sales. The founder wants one shared order sheet tied to sales before the holiday rush. Two inventory tools were tried and dropped as too complex. A two shop trial is planned. The founder signs.",
+    "CustomerUseCase": "AI Machine Learning and Analytics",
+    "SalesActivities": [
+     "Initialized discussions with customer"
+    ],
+    "OtherSolutionDescription": "A hosted tool for small businesses."
+   },
+   "OpportunityType": "Net New Business",
+   "Marketing": {
+    "Source": "None"
+   },
+   "Id": "O16579678",
+   "Arn": "arn:aws:partnercentral:us-east-1:2365••••3393:catalog/Sandbox/opportunity/O16579678",
+   "LastModifiedDate": "2026-12-22T06:29:06.860000+00:00",
+   "CreatedDate": "2026-12-22T05:28:31+00:00",
+   "RelatedEntityIdentifiers": {
+    "AwsMarketplaceOffers": [],
+    "AwsMarketplaceOfferSets": [],
+    "Solutions": [],
+    "AwsProducts": [],
+    "AwsMarketplaceSolutions": [],
+    "AwsMarketplaceProducts": []
+   },
+   "LifeCycle": {
+    "Stage": "Technical Validation",
+    "NextSteps": "Run the two shop trial from 2026-12-29.",
+    "TargetCloseDate": "2027-02-05",
+    "ReviewStatus": "Approved"
+   },
+   "OpportunityTeam": [
+    {
+     "Email": "partner-yh65syhjrx6m2@example.com",
+     "FirstName": "Rowan",
+     "LastName": "Ashby",
+     "BusinessTitle": "OpportunityOwner"
+    }
+   ]
+  },
+  "O16579675": {
+   "Catalog": "Sandbox",
+   "PrimaryNeedsFromAws": [
+    "Co-Sell - Business Presentation"
+   ],
+   "NationalSecurity": "No",
+   "PartnerOpportunityIdentifier": "sbw:week-of-pipeline:brightwater-coop",
+   "Customer": {
+    "Account": {
+     "Industry": "Wholesale and Distribution",
+     "CompanyName": "Brightwater Cooperative (fictional)",
+     "WebsiteUrl": "https://example.com/brightwater",
+     "Address": {
+      "PostalCode": "75001",
+      "StateOrRegion": "Texas",
+      "CountryCode": "US"
+     }
+    },
+    "Contacts": [
+     {
+      "Email": "rhea.voss@example.com",
+      "FirstName": "Rhea",
+      "LastName": "Voss",
+      "BusinessTitle": "Finance Lead"
+     }
+    ]
+   },
+   "Project": {
+    "DeliveryModels": [
+     "SaaS or PaaS"
+    ],
+    "ExpectedCustomerSpend": [
+     {
+      "Amount": "3200",
+      "CurrencyCode": "USD",
+      "Frequency": "Monthly",
+      "TargetCompany": "AWS"
+     }
+    ],
+    "Title": "Member ordering portal",
+    "CustomerBusinessProblem": "Brightwater Cooperative takes member orders by email and fax. Errors cost the co-op money each month and the board asked for an online portal this year. Two portal vendors were compared and both were too heavy. A demo for the board is booked. The finance lead owns the budget.",
+    "CustomerUseCase": "AI Machine Learning and Analytics",
+    "SalesActivities": [
+     "Initialized discussions with customer"
+    ],
+    "OtherSolutionDescription": "A hosted tool for small businesses."
+   },
+   "OpportunityType": "Net New Business",
+   "Marketing": {
+    "Source": "None"
+   },
+   "Id": "O16579675",
+   "Arn": "arn:aws:partnercentral:us-east-1:2365••••3393:catalog/Sandbox/opportunity/O16579675",
+   "LastModifiedDate": "2026-12-22T06:29:03.243000+00:00",
+   "CreatedDate": "2026-12-22T05:28:09+00:00",
+   "RelatedEntityIdentifiers": {
+    "AwsMarketplaceOffers": [],
+    "AwsMarketplaceOfferSets": [],
+    "Solutions": [],
+    "AwsProducts": [],
+    "AwsMarketplaceSolutions": [],
+    "AwsMarketplaceProducts": []
+   },
+   "LifeCycle": {
+    "Stage": "Qualified",
+    "NextSteps": "Prepare the board demo for 2026-12-31.",
+    "TargetCloseDate": "2027-02-15",
+    "ReviewStatus": "Approved"
+   },
+   "OpportunityTeam": [
+    {
+     "Email": "partner-yh65syhjrx6m2@example.com",
+     "FirstName": "Rowan",
+     "LastName": "Ashby",
+     "BusinessTitle": "OpportunityOwner"
+    }
+   ]
+  },
+  "O16579895": {
+   "Catalog": "Sandbox",
+   "PrimaryNeedsFromAws": [
+    "Co-Sell - Deal Support"
+   ],
+   "NationalSecurity": "No",
+   "PartnerOpportunityIdentifier": "sbw:launch-day:lantern-books",
+   "Customer": {
+    "Account": {
+     "Industry": "Retail",
+     "CompanyName": "Lantern Books Collective (fictional)",
+     "WebsiteUrl": "https://example.com/lantern-books",
+     "AwsAccountId": "2222••••4444",
+     "Address": {
+      "PostalCode": "75001",
+      "StateOrRegion": "Texas",
+      "CountryCode": "US"
+     }
+    },
+    "Contacts": [
+     {
+      "Email": "yuki.brandt@example.com",
+      "FirstName": "Yuki",
+      "LastName": "Brandt",
+      "BusinessTitle": "Shop Manager"
+     }
+    ]
+   },
+   "Project": {
+    "DeliveryModels": [
+     "SaaS or PaaS"
+    ],
+    "ExpectedCustomerSpend": [
+     {
+      "Amount": "950",
+      "CurrencyCode": "USD",
+      "Frequency": "Monthly",
+      "TargetCompany": "AWS"
+     }
+    ],
+    "Title": "Shared stock list",
+    "CustomerBusinessProblem": "Lantern Books Collective has three shops that cannot see each other's stock, so customers are sent away. The shop manager wants a shared stock list before the holiday weeks. The incumbent is a text message group. A one week test across the three shops went well. The shop manager holds the budget.",
+    "CustomerUseCase": "AI Machine Learning and Analytics",
+    "SalesActivities": [
+     "Initialized discussions with customer"
+    ],
+    "OtherSolutionDescription": "A hosted tool for small businesses."
+   },
+   "OpportunityType": "Net New Business",
+   "Marketing": {
+    "Source": "None"
+   },
+   "Id": "O16579895",
+   "Arn": "arn:aws:partnercentral:us-east-1:2365••••3393:catalog/Sandbox/opportunity/O16579895",
+   "LastModifiedDate": "2026-12-22T05:59:24.190000+00:00",
+   "CreatedDate": "2026-12-22T05:59:15+00:00",
+   "RelatedEntityIdentifiers": {
+    "AwsMarketplaceOffers": [],
+    "AwsMarketplaceOfferSets": [],
+    "Solutions": [],
+    "AwsProducts": [],
+    "AwsMarketplaceSolutions": [],
+    "AwsMarketplaceProducts": []
+   },
+   "LifeCycle": {
+    "Stage": "Prospect",
+    "NextSteps": "Send the final quote by 2026-12-25.",
+    "TargetCloseDate": "2027-01-01",
+    "ReviewStatus": "Approved"
+   },
+   "OpportunityTeam": [
+    {
+     "Email": "partner-yh65syhjrx6m2@example.com",
+     "FirstName": "Rowan",
+     "LastName": "Ashby",
+     "BusinessTitle": "OpportunityOwner"
+    }
+   ]
+  },
+  "O16579894": {
+   "Catalog": "Sandbox",
+   "PrimaryNeedsFromAws": [
+    "Co-Sell - Deal Support"
+   ],
+   "NationalSecurity": "No",
+   "PartnerOpportunityIdentifier": "sbw:launch-day:ironbark-builders",
+   "Customer": {
+    "Account": {
+     "Industry": "Real Estate and Construction",
+     "CompanyName": "Ironbark Builders (fictional)",
+     "WebsiteUrl": "https://example.com/ironbark",
+     "AwsAccountId": "7777••••9999",
+     "Address": {
+      "PostalCode": "75001",
+      "StateOrRegion": "Texas",
+      "CountryCode": "US"
+     }
+    },
+    "Contacts": [
+     {
+      "Email": "hugo.reyes@example.com",
+      "FirstName": "Hugo",
+      "LastName": "Reyes",
+      "BusinessTitle": "Project Director"
+     }
+    ]
+   },
+   "Project": {
+    "DeliveryModels": [
+     "SaaS or PaaS"
+    ],
+    "ExpectedCustomerSpend": [
+     {
+      "Amount": "2100",
+      "CurrencyCode": "USD",
+      "Frequency": "Monthly",
+      "TargetCompany": "AWS"
+     }
+    ],
+    "Title": "Site photo records",
+    "CustomerBusinessProblem": "Ironbark Builders keeps site photos on phones and loses them when staff change. The project director wants one records tool before the next large build starts. The incumbent is a shared folder with no structure. A trial on one site passed last month. The project director owns the budget.",
+    "CustomerUseCase": "AI Machine Learning and Analytics",
+    "SalesActivities": [
+     "Initialized discussions with customer"
+    ],
+    "OtherSolutionDescription": "A hosted tool for small businesses."
+   },
+   "OpportunityType": "Net New Business",
+   "Marketing": {
+    "Source": "None"
+   },
+   "Id": "O16579894",
+   "Arn": "arn:aws:partnercentral:us-east-1:2365••••3393:catalog/Sandbox/opportunity/O16579894",
+   "LastModifiedDate": "2026-12-22T05:59:11.883000+00:00",
+   "CreatedDate": "2026-12-22T05:59:02+00:00",
+   "RelatedEntityIdentifiers": {
+    "AwsMarketplaceOffers": [],
+    "AwsMarketplaceOfferSets": [],
+    "Solutions": [],
+    "AwsProducts": [],
+    "AwsMarketplaceSolutions": [],
+    "AwsMarketplaceProducts": []
+   },
+   "LifeCycle": {
+    "Stage": "Prospect",
+    "NextSteps": "Confirm the start date by 2026-12-28.",
+    "TargetCloseDate": "2027-01-12",
+    "ReviewStatus": "Approved"
+   },
+   "OpportunityTeam": [
+    {
+     "Email": "partner-yh65syhjrx6m2@example.com",
+     "FirstName": "Rowan",
+     "LastName": "Ashby",
+     "BusinessTitle": "OpportunityOwner"
+    }
+   ]
+  },
+  "O16579890": {
+   "Catalog": "Sandbox",
+   "PrimaryNeedsFromAws": [
+    "Co-Sell - Deal Support"
+   ],
+   "NationalSecurity": "No",
+   "PartnerOpportunityIdentifier": "sbw:launch-day:cedar-point-clinics",
+   "Customer": {
+    "Account": {
+     "Industry": "Healthcare",
+     "CompanyName": "Cedar Point Clinics (fictional)",
+     "WebsiteUrl": "https://example.com/cedar-point",
+     "AwsAccountId": "1111••••3333",
+     "Address": {
+      "PostalCode": "75001",
+      "StateOrRegion": "Texas",
+      "CountryCode": "US"
+     }
+    },
+    "Contacts": [
+     {
+      "Email": "ada.lowe@example.com",
+      "FirstName": "Ada",
+      "LastName": "Lowe",
+      "BusinessTitle": "Operations Lead"
+     }
+    ]
+   },
+   "Project": {
+    "DeliveryModels": [
+     "SaaS or PaaS"
+    ],
+    "ExpectedCustomerSpend": [
+     {
+      "Amount": "5200",
+      "CurrencyCode": "USD",
+      "Frequency": "Monthly",
+      "TargetCompany": "AWS"
+     }
+    ],
+    "Title": "Clinic scheduling move",
+    "CustomerBusinessProblem": "Cedar Point Clinics books visits across five sites with a shared calendar that double books rooms. The operations lead wants one booking system live before the new year. The incumbent is the shared calendar and a front desk team. The pilot at two sites passed. The operations lead holds the budget.",
+    "CustomerUseCase": "AI Machine Learning and Analytics",
+    "SalesActivities": [
+     "Initialized discussions with customer"
+    ],
+    "OtherSolutionDescription": "A hosted tool for small businesses."
+   },
+   "OpportunityType": "Net New Business",
+   "Marketing": {
+    "Source": "None"
+   },
+   "Id": "O16579890",
+   "Arn": "arn:aws:partnercentral:us-east-1:2365••••3393:catalog/Sandbox/opportunity/O16579890",
+   "LastModifiedDate": "2026-12-22T05:58:58.250000+00:00",
+   "CreatedDate": "2026-12-22T05:58:45+00:00",
+   "RelatedEntityIdentifiers": {
+    "AwsMarketplaceOffers": [],
+    "AwsMarketplaceOfferSets": [],
+    "Solutions": [],
+    "AwsProducts": [],
+    "AwsMarketplaceSolutions": [],
+    "AwsMarketplaceProducts": []
+   },
+   "LifeCycle": {
+    "Stage": "Prospect",
+    "NextSteps": "Sign the order form by 2026-12-27.",
+    "TargetCloseDate": "2027-01-05",
+    "ReviewStatus": "Approved"
+   },
+   "OpportunityTeam": [
+    {
+     "Email": "partner-yh65syhjrx6m2@example.com",
+     "FirstName": "Rowan",
+     "LastName": "Ashby",
+     "BusinessTitle": "OpportunityOwner"
+    }
+   ]
+  },
+  "O16579826": {
+   "Catalog": "Sandbox",
+   "PrimaryNeedsFromAws": [
+    "Co-Sell - Pricing Assistance"
+   ],
+   "NationalSecurity": "No",
+   "PartnerOpportunityIdentifier": "sbw:week-of-pipeline:foxglove-education",
+   "Customer": {
+    "Account": {
+     "Industry": "Education",
+     "CompanyName": "Foxglove Education Trust (fictional)",
+     "WebsiteUrl": "https://example.com/foxglove",
+     "Address": {
+      "PostalCode": "75001",
+      "StateOrRegion": "Texas",
+      "CountryCode": "US"
+     }
+    },
+    "Contacts": [
+     {
+      "Email": "nell.ward@example.com",
+      "FirstName": "Nell",
+      "LastName": "Ward",
+      "BusinessTitle": "Data Lead"
+     }
+    ]
+   },
+   "Project": {
+    "DeliveryModels": [
+     "SaaS or PaaS"
+    ],
+    "ExpectedCustomerSpend": [
+     {
+      "Amount": "800",
+      "CurrencyCode": "USD",
+      "Frequency": "Monthly",
+      "TargetCompany": "AWS"
+     }
+    ],
+    "Title": "Attendance reports",
+    "CustomerBusinessProblem": "Foxglove Education Trust builds attendance reports by hand across four schools. The data lead wanted automatic reports before the term started. The trust chose a competitor with a bundled package. The evaluation compared two tools on one school. The data lead held the budget but the board chose the bundle.",
+    "CustomerUseCase": "AI Machine Learning and Analytics",
+    "SalesActivities": [
+     "Initialized discussions with customer"
+    ],
+    "OtherSolutionDescription": "A hosted tool for small businesses."
+   },
+   "OpportunityType": "Net New Business",
+   "Marketing": {
+    "Source": "None"
+   },
+   "Id": "O16579826",
+   "Arn": "arn:aws:partnercentral:us-east-1:2365••••3393:catalog/Sandbox/opportunity/O16579826",
+   "LastModifiedDate": "2026-12-22T05:49:34.707000+00:00",
+   "CreatedDate": "2026-12-22T05:49:22+00:00",
+   "RelatedEntityIdentifiers": {
+    "AwsMarketplaceOffers": [],
+    "AwsMarketplaceOfferSets": [],
+    "Solutions": [],
+    "AwsProducts": [],
+    "AwsMarketplaceSolutions": [],
+    "AwsMarketplaceProducts": []
+   },
+   "LifeCycle": {
+    "Stage": "Closed Lost",
+    "ClosedLostReason": "Price",
+    "NextSteps": "Check back next term.",
+    "TargetCloseDate": "2027-01-21",
+    "ReviewStatus": "Approved"
+   },
+   "OpportunityTeam": [
+    {
+     "Email": "partner-yh65syhjrx6m2@example.com",
+     "FirstName": "Rowan",
+     "LastName": "Ashby",
+     "BusinessTitle": "OpportunityOwner"
+    }
+   ]
+  },
+  "O16579673": {
+   "Catalog": "Sandbox",
+   "PrimaryNeedsFromAws": [
+    "Co-Sell - Technical Consultation"
+   ],
+   "NationalSecurity": "No",
+   "PartnerOpportunityIdentifier": "sbw:week-of-pipeline:harbour-loom",
+   "Customer": {
+    "Account": {
+     "Industry": "Professional Services",
+     "CompanyName": "Harbour Loom (fictional)",
+     "WebsiteUrl": "https://example.com/harbour-loom",
+     "Address": {
+      "PostalCode": "75001",
+      "StateOrRegion": "Texas",
+      "CountryCode": "US"
+     }
+    },
+    "Contacts": [
+     {
+      "Email": "mara.quill@example.com",
+      "FirstName": "Mara",
+      "LastName": "Quill",
+      "BusinessTitle": "Head of Operations"
+     }
+    ]
+   },
+   "Project": {
+    "DeliveryModels": [
+     "SaaS or PaaS"
+    ],
+    "ExpectedCustomerSpend": [
+     {
+      "Amount": "4000",
+      "CurrencyCode": "USD",
+      "Frequency": "Monthly",
+      "TargetCompany": "AWS"
+     }
+    ],
+    "Title": "Order desk on a hosted tool",
+    "CustomerBusinessProblem": "Harbour Loom re-keys supplier orders by hand and loses about a day each week to it. The head of operations wants a hosted tool before the planning cycle in March, and the current vendor contract ends then. The team compared two tools and wants a pilot with five users. The budget sits with the head of operations.",
+    "CustomerUseCase": "AI Machine Learning and Analytics",
+    "SalesActivities": [
+     "Initialized discussions with customer"
+    ]
+   },
+   "OpportunityType": "Net New Business",
+   "Marketing": {
+    "Source": "None"
+   },
+   "Id": "O16579673",
+   "Arn": "arn:aws:partnercentral:us-east-1:2365••••3393:catalog/Sandbox/opportunity/O16579673",
+   "LastModifiedDate": "2026-12-22T05:29:29.923000+00:00",
+   "CreatedDate": "2026-12-22T05:28:02+00:00",
+   "RelatedEntityIdentifiers": {
+    "AwsMarketplaceOffers": [],
+    "AwsMarketplaceOfferSets": [],
+    "Solutions": [],
+    "AwsProducts": [],
+    "AwsMarketplaceSolutions": [],
+    "AwsMarketplaceProducts": []
+   },
+   "LifeCycle": {
+    "Stage": "Prospect",
+    "NextSteps": "Send the intro deck by 2026-12-25.",
+    "TargetCloseDate": "2027-02-20",
+    "ReviewStatus": "Approved"
+   },
+   "OpportunityTeam": [
+    {
+     "Email": "partner-yh65syhjrx6m2@example.com",
+     "FirstName": "Rowan",
+     "LastName": "Ashby",
+     "BusinessTitle": "OpportunityOwner"
+    }
+   ]
+  },
+  "O16579688": {
+   "Catalog": "Sandbox",
+   "PrimaryNeedsFromAws": [
+    "Co-Sell - Deal Support"
+   ],
+   "NationalSecurity": "No",
+   "PartnerOpportunityIdentifier": "sbw:week-of-pipeline:sable-ridge-winery",
+   "Customer": {
+    "Account": {
+     "Industry": "Retail",
+     "CompanyName": "Sable Ridge Winery (fictional)",
+     "WebsiteUrl": "https://example.com/sable-ridge",
+     "Address": {
+      "PostalCode": "75001",
+      "StateOrRegion": "Texas",
+      "CountryCode": "US"
+     }
+    },
+    "Contacts": [
+     {
+      "Email": "lena.boyd@example.com",
+      "FirstName": "Lena",
+      "LastName": "Boyd",
+      "BusinessTitle": "Owner"
+     }
+    ]
+   },
+   "Project": {
+    "DeliveryModels": [
+     "SaaS or PaaS"
+    ],
+    "ExpectedCustomerSpend": [
+     {
+      "Amount": "1200",
+      "CurrencyCode": "USD",
+      "Frequency": "Monthly",
+      "TargetCompany": "AWS"
+     }
+    ],
+    "Title": "Club shipments",
+    "CustomerBusinessProblem": "Sable Ridge Winery ships club boxes by hand lists and gets about ten address errors each cycle. The owner wants a shipping tool tied to the club list before the next release. The current process is a spreadsheet and a courier website. A single cycle test is the evaluation. The owner approves the spend.",
+    "CustomerUseCase": "AI Machine Learning and Analytics",
+    "SalesActivities": [
+     "Initialized discussions with customer"
+    ]
+   },
+   "OpportunityType": "Net New Business",
+   "Marketing": {
+    "Source": "None"
+   },
+   "Id": "O16579688",
+   "Arn": "arn:aws:partnercentral:us-east-1:2365••••3393:catalog/Sandbox/opportunity/O16579688",
+   "LastModifiedDate": "2026-12-22T05:29:18.930000+00:00",
+   "CreatedDate": "2026-12-22T05:29:12+00:00",
+   "RelatedEntityIdentifiers": {
+    "AwsMarketplaceOffers": [],
+    "AwsMarketplaceOfferSets": [],
+    "Solutions": [],
+    "AwsProducts": [],
+    "AwsMarketplaceSolutions": [],
+    "AwsMarketplaceProducts": []
+   },
+   "LifeCycle": {
+    "Stage": "Prospect",
+    "NextSteps": "Sign the order form by 2027-01-01.",
+    "TargetCloseDate": "2027-01-11",
+    "ReviewStatus": "Approved"
+   },
+   "OpportunityTeam": [
+    {
+     "Email": "partner-yh65syhjrx6m2@example.com",
+     "FirstName": "Rowan",
+     "LastName": "Ashby",
+     "BusinessTitle": "OpportunityOwner"
+    }
+   ]
+  },
+  "O16579680": {
+   "Catalog": "Sandbox",
+   "PrimaryNeedsFromAws": [
+    "Co-Sell - Architectural Validation"
+   ],
+   "NationalSecurity": "No",
+   "PartnerOpportunityIdentifier": "sbw:week-of-pipeline:alder-health",
+   "Customer": {
+    "Account": {
+     "Industry": "Healthcare",
+     "CompanyName": "Alder Health Partners (fictional)",
+     "WebsiteUrl": "https://example.com/alder-health",
+     "Address": {
+      "PostalCode": "75001",
+      "StateOrRegion": "Texas",
+      "CountryCode": "US"
+     }
+    },
+    "Contacts": [
+     {
+      "Email": "wes.ito@example.com",
+      "FirstName": "Wes",
+      "LastName": "Ito",
+      "BusinessTitle": "Clinical Director"
+     }
+    ]
+   },
+   "Project": {
+    "DeliveryModels": [
+     "SaaS or PaaS"
+    ],
+    "ExpectedCustomerSpend": [
+     {
+      "Amount": "2200",
+      "CurrencyCode": "USD",
+      "Frequency": "Monthly",
+      "TargetCompany": "AWS"
+     }
+    ],
+    "Title": "Referral tracking",
+    "CustomerBusinessProblem": "Alder Health Partners tracks specialist referrals in email and one in five is lost. The clinical director wants a tracker with reminders before the next audit. The current system is a shared inbox. Two clinics will test it for a month. The clinical director owns the budget.",
+    "CustomerUseCase": "AI Machine Learning and Analytics",
+    "SalesActivities": [
+     "Initialized discussions with customer"
+    ]
+   },
+   "OpportunityType": "Net New Business",
+   "Marketing": {
+    "Source": "None"
+   },
+   "Id": "O16579680",
+   "Arn": "arn:aws:partnercentral:us-east-1:2365••••3393:catalog/Sandbox/opportunity/O16579680",
+   "LastModifiedDate": "2026-12-22T05:28:49.772000+00:00",
+   "CreatedDate": "2026-12-22T05:28:42+00:00",
+   "RelatedEntityIdentifiers": {
+    "AwsMarketplaceOffers": [],
+    "AwsMarketplaceOfferSets": [],
+    "Solutions": [],
+    "AwsProducts": [],
+    "AwsMarketplaceSolutions": [],
+    "AwsMarketplaceProducts": []
+   },
+   "LifeCycle": {
+    "Stage": "Prospect",
+    "NextSteps": "Set up the two clinic test by 2026-12-30.",
+    "TargetCloseDate": "2027-02-02",
+    "ReviewStatus": "Action Required",
+    "ReviewComments": "Name the two clinics and the test start date."
+   },
+   "OpportunityTeam": [
+    {
+     "Email": "partner-yh65syhjrx6m2@example.com",
+     "FirstName": "Rowan",
+     "LastName": "Ashby",
+     "BusinessTitle": "OpportunityOwner"
+    }
+   ]
+  },
+  "O16579674": {
+   "Catalog": "Sandbox",
+   "PrimaryNeedsFromAws": [
+    "Co-Sell - Pricing Assistance"
+   ],
+   "NationalSecurity": "No",
+   "PartnerOpportunityIdentifier": "sbw:week-of-pipeline:oak-anchor-dental",
+   "Customer": {
+    "Account": {
+     "Industry": "Healthcare",
+     "CompanyName": "Oak and Anchor Dental (fictional)",
+     "WebsiteUrl": "https://example.com/oak-anchor",
+     "Address": {
+      "PostalCode": "75001",
+      "StateOrRegion": "Texas",
+      "CountryCode": "US"
+     }
+    },
+    "Contacts": [
+     {
+      "Email": "ines.park@example.com",
+      "FirstName": "Ines",
+      "LastName": "Park",
+      "BusinessTitle": "Practice Manager"
+     }
+    ]
+   },
+   "Project": {
+    "DeliveryModels": [
+     "SaaS or PaaS"
+    ],
+    "ExpectedCustomerSpend": [
+     {
+      "Amount": "900",
+      "CurrencyCode": "USD",
+      "Frequency": "Monthly",
+      "TargetCompany": "AWS"
+     }
+    ],
+    "Title": "Recall reminders",
+    "CustomerBusinessProblem": "Oak and Anchor Dental sends patient recall reminders by phone and about a third are missed. The practice manager wants automatic reminders by text and email before the new year. The current booking vendor offers it at twice the price. A one clinic pilot is the evaluation. The practice manager holds the budget.",
+    "CustomerUseCase": "AI Machine Learning and Analytics",
+    "SalesActivities": [
+     "Initialized discussions with customer"
+    ]
+   },
+   "OpportunityType": "Net New Business",
+   "Marketing": {
+    "Source": "None"
+   },
+   "Id": "O16579674",
+   "Arn": "arn:aws:partnercentral:us-east-1:2365••••3393:catalog/Sandbox/opportunity/O16579674",
+   "LastModifiedDate": "2026-12-22T05:28:05.426000+00:00",
+   "CreatedDate": "2026-12-22T05:28:05+00:00",
+   "RelatedEntityIdentifiers": {
+    "AwsMarketplaceOffers": [],
+    "AwsMarketplaceOfferSets": [],
+    "Solutions": [],
+    "AwsProducts": [],
+    "AwsMarketplaceSolutions": [],
+    "AwsMarketplaceProducts": []
+   },
+   "LifeCycle": {
+    "Stage": "Prospect",
+    "NextSteps": "Share the pilot plan by 2026-12-26.",
+    "TargetCloseDate": "2027-01-31",
+    "ReviewStatus": "Pending Submission"
+   },
+   "OpportunityTeam": [
+    {
+     "Email": "partner-yh65syhjrx6m2@example.com",
+     "FirstName": "Rowan",
+     "LastName": "Ashby",
+     "BusinessTitle": "OpportunityOwner"
+    }
+   ]
+  }
+ },
+ "summaries": {
+  "O16579824": {
+   "RelatedOpportunityId": "O16579824",
+   "Origin": "Partner Referral",
+   "InvolvementType": "Co-Sell",
+   "Visibility": "Full",
+   "OpportunityTeam": [],
+   "Insights": {
+    "AwsProductsSpendInsightsBySource": {
+     "AWS": {
+      "CurrencyCode": "USD",
+      "Frequency": "Monthly",
+      "TotalAmount": "0",
+      "TotalOptimizedAmount": "0",
+      "TotalPotentialSavingsAmount": "0",
+      "TotalAmountByCategory": {},
+      "AwsProducts": [
+       {
+        "ProductCode": "AmazonEC2Linux",
+        "Categories": [],
+        "Optimizations": []
+       },
+       {
+        "ProductCode": "AmazonBedrock",
+        "Categories": [],
+        "Optimizations": []
+       }
+      ]
+     }
+    }
+   },
+   "RelatedEntityIds": {
+    "AwsProducts": [],
+    "Solutions": [],
+    "AwsMarketplaceSolutions": [],
+    "AwsMarketplaceProducts": []
+   },
+   "Customer": {
+    "Contacts": [
+     {
+      "Email": "omar.teague@example.com",
+      "FirstName": "Omar",
+      "LastName": "Teague",
+      "BusinessTitle": "Sales Manager"
+     }
+    ]
+   },
+   "Project": {
+    "ExpectedCustomerSpend": []
+   },
+   "CosellMotion": "Partner-led",
+   "CosellMotionReason": "Co-sell motion defaulted to Partner-led.",
+   "Catalog": "Sandbox"
+  },
+  "O16579677": {
+   "RelatedOpportunityId": "O16579677",
+   "Origin": "Partner Referral",
+   "InvolvementType": "Co-Sell",
+   "Visibility": "Full",
+   "OpportunityTeam": [],
+   "Insights": {
+    "AwsProductsSpendInsightsBySource": {
+     "AWS": {
+      "CurrencyCode": "USD",
+      "Frequency": "Monthly",
+      "TotalAmount": "0",
+      "TotalOptimizedAmount": "0",
+      "TotalPotentialSavingsAmount": "0",
+      "TotalAmountByCategory": {},
+      "AwsProducts": [
+       {
+        "ProductCode": "AmazonEC2Linux",
+        "Categories": [],
+        "Optimizations": []
+       },
+       {
+        "ProductCode": "AmazonBedrock",
+        "Categories": [],
+        "Optimizations": []
+       },
+       {
+        "ProductCode": "AWSLambda",
+        "Categories": [],
+        "Optimizations": []
+       }
+      ]
+     }
+    }
+   },
+   "RelatedEntityIds": {
+    "AwsProducts": [],
+    "Solutions": [],
+    "AwsMarketplaceSolutions": [],
+    "AwsMarketplaceProducts": []
+   },
+   "Customer": {
+    "Contacts": [
+     {
+      "Email": "jonah.fell@example.com",
+      "FirstName": "Jonah",
+      "LastName": "Fell",
+      "BusinessTitle": "Operations Director"
+     }
+    ]
+   },
+   "Project": {
+    "ExpectedCustomerSpend": []
+   },
+   "CosellMotion": "Partner-led",
+   "CosellMotionReason": "Co-sell motion defaulted to Partner-led.",
+   "Catalog": "Sandbox"
+  },
+  "O16579686": {
+   "RelatedOpportunityId": "O16579686",
+   "Origin": "Partner Referral",
+   "InvolvementType": "Co-Sell",
+   "Visibility": "Full",
+   "OpportunityTeam": [],
+   "Insights": {
+    "AwsProductsSpendInsightsBySource": {
+     "AWS": {
+      "CurrencyCode": "USD",
+      "Frequency": "Monthly",
+      "TotalAmount": "0",
+      "TotalOptimizedAmount": "0",
+      "TotalPotentialSavingsAmount": "0",
+      "TotalAmountByCategory": {},
+      "AwsProducts": [
+       {
+        "ProductCode": "AmazonEC2Linux",
+        "Categories": [],
+        "Optimizations": []
+       },
+       {
+        "ProductCode": "AmazonBedrock",
+        "Categories": [],
+        "Optimizations": []
+       },
+       {
+        "ProductCode": "AWSLambda",
+        "Categories": [],
+        "Optimizations": []
+       },
+       {
+        "ProductCode": "AmazonSQS",
+        "Categories": [],
+        "Optimizations": []
+       }
+      ]
+     }
+    }
+   },
+   "RelatedEntityIds": {
+    "AwsProducts": [],
+    "Solutions": [],
+    "AwsMarketplaceSolutions": [],
+    "AwsMarketplaceProducts": []
+   },
+   "Customer": {
+    "Contacts": [
+     {
+      "Email": "gus.marlow@example.com",
+      "FirstName": "Gus",
+      "LastName": "Marlow",
+      "BusinessTitle": "Plant Manager"
+     }
+    ]
+   },
+   "Project": {
+    "ExpectedCustomerSpend": [
+     {
+      "Amount": "12345.67",
+      "CurrencyCode": "USD",
+      "Frequency": "Monthly",
+      "TargetCompany": "AWS"
+     }
+    ]
+   },
+   "CosellMotion": "Partner-led",
+   "CosellMotionReason": "Co-sell motion defaulted to Partner-led.",
+   "Catalog": "Sandbox"
+  },
+  "O16579684": {
+   "RelatedOpportunityId": "O16579684",
+   "Origin": "Partner Referral",
+   "InvolvementType": "Co-Sell",
+   "Visibility": "Full",
+   "OpportunityTeam": [],
+   "Insights": {
+    "AwsProductsSpendInsightsBySource": {
+     "AWS": {
+      "CurrencyCode": "USD",
+      "Frequency": "Monthly",
+      "TotalAmount": "0",
+      "TotalOptimizedAmount": "0",
+      "TotalPotentialSavingsAmount": "0",
+      "TotalAmountByCategory": {},
+      "AwsProducts": []
+     }
+    }
+   },
+   "RelatedEntityIds": {
+    "AwsProducts": [],
+    "Solutions": [],
+    "AwsMarketplaceSolutions": [],
+    "AwsMarketplaceProducts": []
+   },
+   "Customer": {
+    "Contacts": [
+     {
+      "Email": "dana.holt@example.com",
+      "FirstName": "Dana",
+      "LastName": "Holt",
+      "BusinessTitle": "Sales Lead"
+     }
+    ]
+   },
+   "Project": {
+    "ExpectedCustomerSpend": []
+   },
+   "CosellMotion": "Partner-led",
+   "CosellMotionReason": "Co-sell motion defaulted to Partner-led.",
+   "Catalog": "Sandbox"
+  },
+  "O16579678": {
+   "RelatedOpportunityId": "O16579678",
+   "Origin": "Partner Referral",
+   "InvolvementType": "Co-Sell",
+   "Visibility": "Full",
+   "OpportunityTeam": [],
+   "Insights": {
+    "AwsProductsSpendInsightsBySource": {
+     "AWS": {
+      "CurrencyCode": "USD",
+      "Frequency": "Monthly",
+      "TotalAmount": "0",
+      "TotalOptimizedAmount": "0",
+      "TotalPotentialSavingsAmount": "0",
+      "TotalAmountByCategory": {},
+      "AwsProducts": [
+       {
+        "ProductCode": "AmazonEC2Linux",
+        "Categories": [],
+        "Optimizations": []
+       },
+       {
+        "ProductCode": "AmazonBedrock",
+        "Categories": [],
+        "Optimizations": []
+       },
+       {
+        "ProductCode": "AWSLambda",
+        "Categories": [],
+        "Optimizations": []
+       }
+      ]
+     }
+    }
+   },
+   "RelatedEntityIds": {
+    "AwsProducts": [],
+    "Solutions": [],
+    "AwsMarketplaceSolutions": [],
+    "AwsMarketplaceProducts": []
+   },
+   "Customer": {
+    "Contacts": [
+     {
+      "Email": "priya.anand@example.com",
+      "FirstName": "Priya",
+      "LastName": "Anand",
+      "BusinessTitle": "Founder"
+     }
+    ]
+   },
+   "Project": {
+    "ExpectedCustomerSpend": [
+     {
+      "Amount": "12345.67",
+      "CurrencyCode": "USD",
+      "Frequency": "Monthly",
+      "TargetCompany": "AWS"
+     }
+    ]
+   },
+   "CosellMotion": "Partner-led",
+   "CosellMotionReason": "Co-sell motion defaulted to Partner-led.",
+   "Catalog": "Sandbox"
+  },
+  "O16579675": {
+   "RelatedOpportunityId": "O16579675",
+   "Origin": "Partner Referral",
+   "InvolvementType": "Co-Sell",
+   "Visibility": "Full",
+   "OpportunityTeam": [],
+   "Insights": {
+    "AwsProductsSpendInsightsBySource": {
+     "AWS": {
+      "CurrencyCode": "USD",
+      "Frequency": "Monthly",
+      "TotalAmount": "0",
+      "TotalOptimizedAmount": "0",
+      "TotalPotentialSavingsAmount": "0",
+      "TotalAmountByCategory": {},
+      "AwsProducts": [
+       {
+        "ProductCode": "AmazonEC2Linux",
+        "Categories": [],
+        "Optimizations": []
+       },
+       {
+        "ProductCode": "AmazonBedrock",
+        "Categories": [],
+        "Optimizations": []
+       },
+       {
+        "ProductCode": "AWSLambda",
+        "Categories": [],
+        "Optimizations": []
+       }
+      ]
+     }
+    }
+   },
+   "RelatedEntityIds": {
+    "AwsProducts": [],
+    "Solutions": [],
+    "AwsMarketplaceSolutions": [],
+    "AwsMarketplaceProducts": []
+   },
+   "Customer": {
+    "Contacts": [
+     {
+      "Email": "rhea.voss@example.com",
+      "FirstName": "Rhea",
+      "LastName": "Voss",
+      "BusinessTitle": "Finance Lead"
+     }
+    ]
+   },
+   "Project": {
+    "ExpectedCustomerSpend": [
+     {
+      "Amount": "12345.67",
+      "CurrencyCode": "USD",
+      "Frequency": "Monthly",
+      "TargetCompany": "AWS"
+     }
+    ]
+   },
+   "CosellMotion": "Partner-led",
+   "CosellMotionReason": "Co-sell motion defaulted to Partner-led.",
+   "Catalog": "Sandbox"
+  },
+  "O16579895": {
+   "RelatedOpportunityId": "O16579895",
+   "Origin": "Partner Referral",
+   "InvolvementType": "Co-Sell",
+   "Visibility": "Full",
+   "OpportunityTeam": [],
+   "Insights": {
+    "AwsProductsSpendInsightsBySource": {
+     "AWS": {
+      "CurrencyCode": "USD",
+      "Frequency": "Monthly",
+      "TotalAmount": "0",
+      "TotalOptimizedAmount": "0",
+      "TotalPotentialSavingsAmount": "0",
+      "TotalAmountByCategory": {},
+      "AwsProducts": [
+       {
+        "ProductCode": "AmazonEC2Linux",
+        "Categories": [],
+        "Optimizations": []
+       },
+       {
+        "ProductCode": "AmazonBedrock",
+        "Categories": [],
+        "Optimizations": []
+       },
+       {
+        "ProductCode": "AWSLambda",
+        "Categories": [],
+        "Optimizations": []
+       }
+      ]
+     }
+    }
+   },
+   "RelatedEntityIds": {
+    "AwsProducts": [],
+    "Solutions": [],
+    "AwsMarketplaceSolutions": [],
+    "AwsMarketplaceProducts": []
+   },
+   "Customer": {
+    "Contacts": [
+     {
+      "Email": "yuki.brandt@example.com",
+      "FirstName": "Yuki",
+      "LastName": "Brandt",
+      "BusinessTitle": "Shop Manager"
+     }
+    ]
+   },
+   "Project": {
+    "ExpectedCustomerSpend": []
+   },
+   "CosellMotion": "Partner-led",
+   "CosellMotionReason": "Co-sell motion defaulted to Partner-led.",
+   "Catalog": "Sandbox"
+  },
+  "O16579894": {
+   "RelatedOpportunityId": "O16579894",
+   "Origin": "Partner Referral",
+   "InvolvementType": "Co-Sell",
+   "Visibility": "Full",
+   "OpportunityTeam": [],
+   "Insights": {
+    "AwsProductsSpendInsightsBySource": {
+     "AWS": {
+      "CurrencyCode": "USD",
+      "Frequency": "Monthly",
+      "TotalAmount": "0",
+      "TotalOptimizedAmount": "0",
+      "TotalPotentialSavingsAmount": "0",
+      "TotalAmountByCategory": {},
+      "AwsProducts": [
+       {
+        "ProductCode": "AmazonEC2Linux",
+        "Categories": [],
+        "Optimizations": []
+       },
+       {
+        "ProductCode": "AmazonBedrock",
+        "Categories": [],
+        "Optimizations": []
+       },
+       {
+        "ProductCode": "AWSLambda",
+        "Categories": [],
+        "Optimizations": []
+       },
+       {
+        "ProductCode": "AmazonSQS",
+        "Categories": [],
+        "Optimizations": []
+       }
+      ]
+     }
+    }
+   },
+   "RelatedEntityIds": {
+    "AwsProducts": [],
+    "Solutions": [],
+    "AwsMarketplaceSolutions": [],
+    "AwsMarketplaceProducts": []
+   },
+   "Customer": {
+    "Contacts": [
+     {
+      "Email": "hugo.reyes@example.com",
+      "FirstName": "Hugo",
+      "LastName": "Reyes",
+      "BusinessTitle": "Project Director"
+     }
+    ]
+   },
+   "Project": {
+    "ExpectedCustomerSpend": []
+   },
+   "CosellMotion": "Partner-led",
+   "CosellMotionReason": "Co-sell motion defaulted to Partner-led.",
+   "Catalog": "Sandbox"
+  },
+  "O16579890": {
+   "RelatedOpportunityId": "O16579890",
+   "Origin": "Partner Referral",
+   "InvolvementType": "Co-Sell",
+   "Visibility": "Full",
+   "OpportunityTeam": [],
+   "Insights": {
+    "AwsProductsSpendInsightsBySource": {
+     "AWS": {
+      "CurrencyCode": "USD",
+      "Frequency": "Monthly",
+      "TotalAmount": "0",
+      "TotalOptimizedAmount": "0",
+      "TotalPotentialSavingsAmount": "0",
+      "TotalAmountByCategory": {},
+      "AwsProducts": [
+       {
+        "ProductCode": "AmazonEC2Linux",
+        "Categories": [],
+        "Optimizations": []
+       },
+       {
+        "ProductCode": "AmazonBedrock",
+        "Categories": [],
+        "Optimizations": []
+       },
+       {
+        "ProductCode": "AWSLambda",
+        "Categories": [],
+        "Optimizations": []
+       }
+      ]
+     }
+    }
+   },
+   "RelatedEntityIds": {
+    "AwsProducts": [],
+    "Solutions": [],
+    "AwsMarketplaceSolutions": [],
+    "AwsMarketplaceProducts": []
+   },
+   "Customer": {
+    "Contacts": [
+     {
+      "Email": "ada.lowe@example.com",
+      "FirstName": "Ada",
+      "LastName": "Lowe",
+      "BusinessTitle": "Operations Lead"
+     }
+    ]
+   },
+   "Project": {
+    "ExpectedCustomerSpend": []
+   },
+   "CosellMotion": "Partner-led",
+   "CosellMotionReason": "Co-sell motion defaulted to Partner-led.",
+   "Catalog": "Sandbox"
+  },
+  "O16579826": {
+   "RelatedOpportunityId": "O16579826",
+   "Origin": "Partner Referral",
+   "InvolvementType": "Co-Sell",
+   "Visibility": "Full",
+   "OpportunityTeam": [],
+   "Insights": {
+    "AwsProductsSpendInsightsBySource": {
+     "AWS": {
+      "CurrencyCode": "USD",
+      "Frequency": "Monthly",
+      "TotalAmount": "0",
+      "TotalOptimizedAmount": "0",
+      "TotalPotentialSavingsAmount": "0",
+      "TotalAmountByCategory": {},
+      "AwsProducts": []
+     }
+    }
+   },
+   "RelatedEntityIds": {
+    "AwsProducts": [],
+    "Solutions": [],
+    "AwsMarketplaceSolutions": [],
+    "AwsMarketplaceProducts": []
+   },
+   "Customer": {
+    "Contacts": [
+     {
+      "Email": "nell.ward@example.com",
+      "FirstName": "Nell",
+      "LastName": "Ward",
+      "BusinessTitle": "Data Lead"
+     }
+    ]
+   },
+   "Project": {
+    "ExpectedCustomerSpend": [
+     {
+      "Amount": "12345.67",
+      "CurrencyCode": "USD",
+      "Frequency": "Monthly",
+      "TargetCompany": "AWS"
+     }
+    ]
+   },
+   "CosellMotion": "Partner-led",
+   "CosellMotionReason": "Co-sell motion defaulted to Partner-led.",
+   "Catalog": "Sandbox"
+  },
+  "O16579673": {
+   "RelatedOpportunityId": "O16579673",
+   "Origin": "Partner Referral",
+   "InvolvementType": "Co-Sell",
+   "Visibility": "Full",
+   "OpportunityTeam": [],
+   "Insights": {
+    "AwsProductsSpendInsightsBySource": {
+     "AWS": {
+      "CurrencyCode": "USD",
+      "Frequency": "Monthly",
+      "TotalAmount": "0",
+      "TotalOptimizedAmount": "0",
+      "TotalPotentialSavingsAmount": "0",
+      "TotalAmountByCategory": {},
+      "AwsProducts": []
+     }
+    }
+   },
+   "RelatedEntityIds": {
+    "AwsProducts": [],
+    "Solutions": [],
+    "AwsMarketplaceSolutions": [],
+    "AwsMarketplaceProducts": []
+   },
+   "Customer": {
+    "Contacts": [
+     {
+      "Email": "mara.quill@example.com",
+      "FirstName": "Mara",
+      "LastName": "Quill",
+      "BusinessTitle": "Head of Operations"
+     }
+    ]
+   },
+   "Project": {
+    "ExpectedCustomerSpend": [
+     {
+      "Amount": "12345.67",
+      "CurrencyCode": "USD",
+      "Frequency": "Monthly",
+      "TargetCompany": "AWS"
+     }
+    ]
+   },
+   "CosellMotion": "Partner-led",
+   "CosellMotionReason": "Co-sell motion defaulted to Partner-led.",
+   "Catalog": "Sandbox"
+  },
+  "O16579688": {
+   "RelatedOpportunityId": "O16579688",
+   "Origin": "Partner Referral",
+   "InvolvementType": "Co-Sell",
+   "Visibility": "Full",
+   "OpportunityTeam": [],
+   "Insights": {
+    "AwsProductsSpendInsightsBySource": {
+     "AWS": {
+      "CurrencyCode": "USD",
+      "Frequency": "Monthly",
+      "TotalAmount": "0",
+      "TotalOptimizedAmount": "0",
+      "TotalPotentialSavingsAmount": "0",
+      "TotalAmountByCategory": {},
+      "AwsProducts": []
+     }
+    }
+   },
+   "RelatedEntityIds": {
+    "AwsProducts": [],
+    "Solutions": [],
+    "AwsMarketplaceSolutions": [],
+    "AwsMarketplaceProducts": []
+   },
+   "Customer": {
+    "Contacts": [
+     {
+      "Email": "lena.boyd@example.com",
+      "FirstName": "Lena",
+      "LastName": "Boyd",
+      "BusinessTitle": "Owner"
+     }
+    ]
+   },
+   "Project": {
+    "ExpectedCustomerSpend": []
+   },
+   "CosellMotion": "Partner-led",
+   "CosellMotionReason": "Co-sell motion defaulted to Partner-led.",
+   "Catalog": "Sandbox"
+  },
+  "O16579680": {
+   "RelatedOpportunityId": "O16579680",
+   "Origin": "Partner Referral",
+   "InvolvementType": "Co-Sell",
+   "Visibility": "Full",
+   "OpportunityTeam": [],
+   "Insights": {
+    "AwsProductsSpendInsightsBySource": {
+     "AWS": {
+      "CurrencyCode": "USD",
+      "Frequency": "Monthly",
+      "TotalAmount": "0",
+      "TotalOptimizedAmount": "0",
+      "TotalPotentialSavingsAmount": "0",
+      "TotalAmountByCategory": {},
+      "AwsProducts": [
+       {
+        "ProductCode": "AmazonEC2Linux",
+        "Categories": [],
+        "Optimizations": []
+       },
+       {
+        "ProductCode": "AmazonBedrock",
+        "Categories": [],
+        "Optimizations": []
+       },
+       {
+        "ProductCode": "AWSLambda",
+        "Categories": [],
+        "Optimizations": []
+       }
+      ]
+     }
+    }
+   },
+   "RelatedEntityIds": {
+    "AwsProducts": [],
+    "Solutions": [],
+    "AwsMarketplaceSolutions": [],
+    "AwsMarketplaceProducts": []
+   },
+   "Customer": {
+    "Contacts": [
+     {
+      "Email": "wes.ito@example.com",
+      "FirstName": "Wes",
+      "LastName": "Ito",
+      "BusinessTitle": "Clinical Director"
+     }
+    ]
+   },
+   "Project": {
+    "ExpectedCustomerSpend": [
+     {
+      "Amount": "12345.67",
+      "CurrencyCode": "USD",
+      "Frequency": "Monthly",
+      "TargetCompany": "AWS"
+     }
+    ]
+   },
+   "CosellMotion": "Partner-led",
+   "CosellMotionReason": "Co-sell motion defaulted to Partner-led.",
+   "Catalog": "Sandbox"
+  },
+  "O16579674": {
+   "RelatedOpportunityId": "O16579674",
+   "Origin": "Partner Referral",
+   "OpportunityTeam": [],
+   "Insights": {
+    "AwsProductsSpendInsightsBySource": {
+     "AWS": {
+      "CurrencyCode": "USD",
+      "Frequency": "Monthly",
+      "TotalAmount": "0",
+      "TotalOptimizedAmount": "0",
+      "TotalPotentialSavingsAmount": "0",
+      "TotalAmountByCategory": {},
+      "AwsProducts": [
+       {
+        "ProductCode": "AmazonEC2Linux",
+        "Categories": [],
+        "Optimizations": []
+       },
+       {
+        "ProductCode": "AmazonBedrock",
+        "Categories": [],
+        "Optimizations": []
+       },
+       {
+        "ProductCode": "AWSLambda",
+        "Categories": [],
+        "Optimizations": []
+       },
+       {
+        "ProductCode": "AmazonSQS",
+        "Categories": [],
+        "Optimizations": []
+       }
+      ]
+     }
+    }
+   },
+   "RelatedEntityIds": {
+    "AwsProducts": [],
+    "Solutions": [],
+    "AwsMarketplaceSolutions": [],
+    "AwsMarketplaceProducts": []
+   },
+   "Customer": {
+    "Contacts": [
+     {
+      "Email": "ines.park@example.com",
+      "FirstName": "Ines",
+      "LastName": "Park",
+      "BusinessTitle": "Practice Manager"
+     }
+    ]
+   },
+   "Project": {
+    "ExpectedCustomerSpend": []
+   },
+   "CosellMotion": "Partner-led",
+   "CosellMotionReason": "Co-sell motion defaulted to Partner-led.",
+   "Catalog": "Sandbox"
+  }
+ },
+ "solutions": [],
+ "invitations": [
+  {
+   "Arn": "arn:aws:partnercentral:us-east-1::catalog/Sandbox/engagement-invitation/engi-jdzklkktlfb2y",
+   "PayloadType": "OpportunityInvitation",
+   "Id": "engi-jdzklkktlfb2y",
+   "EngagementId": "eng-83mywobtdewak8",
+   "EngagementTitle": "Proof approval flow",
+   "Status": "PENDING",
+   "InvitationDate": "2026-12-22T05:39:41.489314+00:00",
+   "ExpirationDate": "2026-12-29T06:59:41.489314+00:00",
+   "SenderAwsAccountId": "3904••••7881",
+   "SenderCompanyName": "AWS",
+   "Receiver": {
+    "Account": {
+     "Alias": "Example Partner Ltd",
+     "AwsAccountId": "2365••••3393"
+    }
+   },
+   "Catalog": "Sandbox",
+   "ParticipantType": "RECEIVER"
+  },
+  {
+   "Arn": "arn:aws:partnercentral:us-east-1::catalog/Sandbox/engagement-invitation/engi-b5lm7kbsd52oz",
+   "PayloadType": "OpportunityInvitation",
+   "Id": "engi-b5lm7kbsd52oz",
+   "EngagementId": "eng-z5e23f7z4g4law",
+   "EngagementTitle": "Proof approval flow",
+   "Status": "PENDING",
+   "InvitationDate": "2026-12-22T05:29:38.406378+00:00",
+   "ExpirationDate": "2026-12-29T06:59:38.406378+00:00",
+   "SenderAwsAccountId": "3904••••7881",
+   "SenderCompanyName": "AWS",
+   "Receiver": {
+    "Account": {
+     "Alias": "Example Partner Ltd",
+     "AwsAccountId": "2365••••3393"
+    }
+   },
+   "Catalog": "Sandbox",
+   "ParticipantType": "RECEIVER"
+  },
+  {
+   "Arn": "arn:aws:partnercentral:us-east-1::catalog/Sandbox/engagement-invitation/engi-xy1ildpwgawx9",
+   "PayloadType": "OpportunityInvitation",
+   "Id": "engi-xy1ildpwgawx9",
+   "EngagementId": "eng-0hc2q3ax2kzon7",
+   "EngagementTitle": "Probe project",
+   "Status": "PENDING",
+   "InvitationDate": "2026-12-22T04:46:36.714861+00:00",
+   "ExpirationDate": "2026-12-29T06:59:36.714861+00:00",
+   "SenderAwsAccountId": "3904••••7881",
+   "SenderCompanyName": "AWS",
+   "Receiver": {
+    "Account": {
+     "Alias": "Example Partner Ltd",
+     "AwsAccountId": "2365••••3393"
+    }
+   },
+   "Catalog": "Sandbox",
+   "ParticipantType": "RECEIVER"
+  }
+ ],
+ "benefits": [
+  {
+   "Id": "ben-uu0xpw2iri0bx1",
+   "Catalog": "Sandbox",
+   "Arn": "arn:aws:partnercentral:us-east-1::catalog/Sandbox/benefit/ben-uu0xpw2iri0bx1",
+   "Name": "Migration Acceleration Program Cash Bonus Claim",
+   "Description": "Migration Acceleration Program Cash Bonus Claim",
+   "Programs": [
+    "MAP"
+   ],
+   "FulfillmentTypes": [
+    "CASH"
+   ],
+   "Status": "ACTIVE"
+  },
+  {
+   "Id": "ben-j0cxmlwxg6fj15",
+   "Catalog": "Sandbox",
+   "Arn": "arn:aws:partnercentral:us-east-1::catalog/Sandbox/benefit/ben-j0cxmlwxg6fj15",
+   "Name": "Migration Acceleration Program Cash Claim",
+   "Description": "Migration Acceleration Program Cash Claim",
+   "Programs": [
+    "MAP"
+   ],
+   "FulfillmentTypes": [
+    "CASH"
+   ],
+   "Status": "ACTIVE"
+  },
+  {
+   "Id": "ben-j5qxtu7e6bgw1q",
+   "Catalog": "Sandbox",
+   "Arn": "arn:aws:partnercentral:us-east-1::catalog/Sandbox/benefit/ben-j5qxtu7e6bgw1q",
+   "Name": "SCA GenAI Production-Ready Funding",
+   "Description": "SCA GenAI Production-Ready Funding",
+   "Programs": [
+    "PIF"
+   ],
+   "FulfillmentTypes": [
+    "CREDITS",
+    "CASH"
+   ],
+   "Status": "ACTIVE"
+  },
+  {
+   "Id": "ben-des0wc42moac1t",
+   "Catalog": "Sandbox",
+   "Arn": "arn:aws:partnercentral:us-east-1::catalog/Sandbox/benefit/ben-des0wc42moac1t",
+   "Name": "Proof Of Concept Funding Template",
+   "Description": "Not Consumable Benefit for Proof Of Concept Funding Template",
+   "Programs": [
+    "POC"
+   ],
+   "FulfillmentTypes": [
+    "CREDITS",
+    "CASH"
+   ],
+   "Status": "ACTIVE"
+  },
+  {
+   "Id": "ben-4ctpth7tx8j4u1",
+   "Catalog": "Sandbox",
+   "Arn": "arn:aws:partnercentral:us-east-1::catalog/Sandbox/benefit/ben-4ctpth7tx8j4u1",
+   "Name": "SCA Operation Funding Benefit",
+   "Description": "SCA Operation Funding activities",
+   "Programs": [
+    "PIF"
+   ],
+   "FulfillmentTypes": [
+    "CASH",
+    "CREDITS"
+   ],
+   "Status": "ACTIVE"
+  },
+  {
+   "Id": "ben-8e60k9hgj7uo18",
+   "Catalog": "Sandbox",
+   "Arn": "arn:aws:partnercentral:us-east-1::catalog/Sandbox/benefit/ben-8e60k9hgj7uo18",
+   "Name": "SCA GenAI Proof Of Concept Funding",
+   "Description": "SCA GenAI Proof Of Concept Funding",
+   "Programs": [
+    "PIF"
+   ],
+   "FulfillmentTypes": [
+    "CREDITS",
+    "CASH"
+   ],
+   "Status": "ACTIVE"
+  },
+  {
+   "Id": "ben-kbdw3yj854vm1x",
+   "Catalog": "Sandbox",
+   "Arn": "arn:aws:partnercentral:us-east-1::catalog/Sandbox/benefit/ben-kbdw3yj854vm1x",
+   "Name": "Sandbox Funding Template",
+   "Description": "Not Consumable Benefit for Sandbox Funding Template",
+   "Programs": [
+    "Sandbox"
+   ],
+   "FulfillmentTypes": [
+    "CREDITS"
+   ],
+   "Status": "ACTIVE"
+  },
+  {
+   "Id": "ben-wdde6lll4ldvw6",
+   "Catalog": "Sandbox",
+   "Arn": "arn:aws:partnercentral:us-east-1::catalog/Sandbox/benefit/ben-wdde6lll4ldvw6",
+   "Name": "Partner Initiative Funding Cash Claim",
+   "Description": "Partner Initiative Funding Cash Claim",
+   "Programs": [
+    "PIF"
+   ],
+   "FulfillmentTypes": [
+    "CASH"
+   ],
+   "Status": "ACTIVE"
+  },
+  {
+   "Id": "ben-93m4hh8puuf618",
+   "Catalog": "Sandbox",
+   "Arn": "arn:aws:partnercentral:us-east-1::catalog/Sandbox/benefit/ben-93m4hh8puuf618",
+   "Name": "SCA GenAI Innovation Sandbox Credits Benefit",
+   "Description": "SCA GenAI Innovation Sandbox Credits activities",
+   "Programs": [
+    "PIF"
+   ],
+   "FulfillmentTypes": [
+    "CASH",
+    "CREDITS"
+   ],
+   "Status": "ACTIVE"
+  },
+  {
+   "Id": "ben-27mxe1zwn5v2gw",
+   "Catalog": "Sandbox",
+   "Arn": "arn:aws:partnercentral:us-east-1::catalog/Sandbox/benefit/ben-27mxe1zwn5v2gw",
+   "Name": "VMware Incentives",
+   "Description": "VMware Incentives",
+   "Programs": [
+    "PIF"
+   ],
+   "FulfillmentTypes": [
+    "CREDITS",
+    "CASH"
+   ],
+   "Status": "ACTIVE"
+  },
+  {
+   "Id": "ben-rap6r8o0ja9j17",
+   "Catalog": "Sandbox",
+   "Arn": "arn:aws:partnercentral:us-east-1::catalog/Sandbox/benefit/ben-rap6r8o0ja9j17",
+   "Name": "SCA Strategic Opportunity Funding",
+   "Description": "SCA Strategic Opportunity Funding",
+   "Programs": [
+    "PIF"
+   ],
+   "FulfillmentTypes": [
+    "CREDITS",
+    "CASH"
+   ],
+   "Status": "ACTIVE"
+  },
+  {
+   "Id": "ben-tixav9xgq26p1j",
+   "Catalog": "Sandbox",
+   "Arn": "arn:aws:partnercentral:us-east-1::catalog/Sandbox/benefit/ben-tixav9xgq26p1j",
+   "Name": "SCA GenAI Production-Ready Funding Benefit",
+   "Description": "SCA GenAI Production-Ready Funding activities",
+   "Programs": [
+    "PIF"
+   ],
+   "FulfillmentTypes": [
+    "CASH",
+    "CREDITS"
+   ],
+   "Status": "ACTIVE"
+  },
+  {
+   "Id": "ben-4cpruuxpllid62",
+   "Catalog": "Sandbox",
+   "Arn": "arn:aws:partnercentral:us-east-1::catalog/Sandbox/benefit/ben-4cpruuxpllid62",
+   "Name": "MPOPP Grow",
+   "Description": "MPOPP Grow",
+   "Programs": [
+    "PIF"
+   ],
+   "FulfillmentTypes": [
+    "CREDITS"
+   ],
+   "Status": "ACTIVE"
+  },
+  {
+   "Id": "ben-n83i97gxr7bi16",
+   "Catalog": "Sandbox",
+   "Arn": "arn:aws:partnercentral:us-east-1::catalog/Sandbox/benefit/ben-n83i97gxr7bi16",
+   "Name": "Marketing Development Fund Cash Claim",
+   "Description": "Marketing Development Fund Cash Claim",
+   "Programs": [
+    "MDF"
+   ],
+   "FulfillmentTypes": [
+    "CASH"
+   ],
+   "Status": "ACTIVE"
+  },
+  {
+   "Id": "ben-rvqbml3xck99o2",
+   "Catalog": "Sandbox",
+   "Arn": "arn:aws:partnercentral:us-east-1::catalog/Sandbox/benefit/ben-rvqbml3xck99o2",
+   "Name": "Migration Acceleration Program Funding Template",
+   "Description": "Not Consumable Benefit for Migration Acceleration Program Funding Template",
+   "Programs": [
+    "MAP"
+   ],
+   "FulfillmentTypes": [
+    "CASH"
+   ],
+   "Status": "ACTIVE"
+  },
+  {
+   "Id": "ben-n67ou6ioiu1l1i",
+   "Catalog": "Sandbox",
+   "Arn": "arn:aws:partnercentral:us-east-1::catalog/Sandbox/benefit/ben-n67ou6ioiu1l1i",
+   "Name": "SCA GenAI Marketing Development Funds Benefit",
+   "Description": "SCA GenAI Marketing Development Funds activities",
+   "Programs": [
+    "PIF"
+   ],
+   "FulfillmentTypes": [
+    "CASH",
+    "CREDITS"
+   ],
+   "Status": "ACTIVE"
+  },
+  {
+   "Id": "ben-kzn49mjtrzss44",
+   "Catalog": "Sandbox",
+   "Arn": "arn:aws:partnercentral:us-east-1::catalog/Sandbox/benefit/ben-kzn49mjtrzss44",
+   "Name": "ISVWMP Funding Template",
+   "Description": "Consumable Benefit for ISVWMP Funding Template",
+   "Programs": [
+    "Misc"
+   ],
+   "FulfillmentTypes": [
+    "CREDITS"
+   ],
+   "Status": "ACTIVE"
+  },
+  {
+   "Id": "ben-f4rems6a2m26s3",
+   "Catalog": "Sandbox",
+   "Arn": "arn:aws:partnercentral:us-east-1::catalog/Sandbox/benefit/ben-f4rems6a2m26s3",
+   "Name": "Migration Acceleration Program Funding program",
+   "Description": "Migration Acceleration Program Funding program",
+   "Programs": [
+    "MAP"
+   ],
+   "FulfillmentTypes": [
+    "CASH"
+   ],
+   "Status": "ACTIVE"
+  },
+  {
+   "Id": "ben-ingqc99tzknq17",
+   "Catalog": "Sandbox",
+   "Arn": "arn:aws:partnercentral:us-east-1::catalog/Sandbox/benefit/ben-ingqc99tzknq17",
+   "Name": "Partner Initiative Funding Template",
+   "Description": "Not Consumable Benefit for Partner Initiative Funding Template",
+   "Programs": [
+    "PIF"
+   ],
+   "FulfillmentTypes": [
+    "CREDITS",
+    "CASH"
+   ],
+   "Status": "ACTIVE"
+  },
+  {
+   "Id": "ben-xl353ly36e1743",
+   "Catalog": "Sandbox",
+   "Arn": "arn:aws:partnercentral:us-east-1::catalog/Sandbox/benefit/ben-xl353ly36e1743",
+   "Name": "SCA GenAI Innovation Sandbox Credits",
+   "Description": "SCA GenAI Innovation Sandbox Credits",
+   "Programs": [
+    "PIF"
+   ],
+   "FulfillmentTypes": [
+    "CREDITS",
+    "CASH"
+   ],
+   "Status": "ACTIVE"
+  },
+  {
+   "Id": "ben-sjx9qeq3vdp118",
+   "Catalog": "Sandbox",
+   "Arn": "arn:aws:partnercentral:us-east-1::catalog/Sandbox/benefit/ben-sjx9qeq3vdp118",
+   "Name": "SCA GenAI Marketing Development Funds",
+   "Description": "SCA GenAI Marketing Development Funds",
+   "Programs": [
+    "PIF"
+   ],
+   "FulfillmentTypes": [
+    "CREDITS",
+    "CASH"
+   ],
+   "Status": "ACTIVE"
+  },
+  {
+   "Id": "ben-cuwvk86v07w1vm",
+   "Catalog": "Sandbox",
+   "Arn": "arn:aws:partnercentral:us-east-1::catalog/Sandbox/benefit/ben-cuwvk86v07w1vm",
+   "Name": "Microsoft Modernization Program",
+   "Description": "Microsoft Modernization Program",
+   "Programs": [
+    "PIF"
+   ],
+   "FulfillmentTypes": [
+    "CASH"
+   ],
+   "Status": "ACTIVE"
+  },
+  {
+   "Id": "ben-do7vdi9kdzc017",
+   "Catalog": "Sandbox",
+   "Arn": "arn:aws:partnercentral:us-east-1::catalog/Sandbox/benefit/ben-do7vdi9kdzc017",
+   "Name": "Training MDF Funding program",
+   "Description": "Training MDF Funding program",
+   "Programs": [
+    "MDF"
+   ],
+   "FulfillmentTypes": [
+    "CASH"
+   ],
+   "Status": "ACTIVE"
+  },
+  {
+   "Id": "ben-p414x9n8jl7b22",
+   "Catalog": "Sandbox",
+   "Arn": "arn:aws:partnercentral:us-east-1::catalog/Sandbox/benefit/ben-p414x9n8jl7b22",
+   "Name": "SCA Amazon Q Deployment Funding",
+   "Description": "SCA Amazon Q Deployment Funding",
+   "Programs": [
+    "PIF"
+   ],
+   "FulfillmentTypes": [
+    "CREDITS",
+    "CASH"
+   ],
+   "Status": "ACTIVE"
+  },
+  {
+   "Id": "ben-rpiwbyrdzbvs1b",
+   "Catalog": "Sandbox",
+   "Arn": "arn:aws:partnercentral:us-east-1::catalog/Sandbox/benefit/ben-rpiwbyrdzbvs1b",
+   "Name": "SCA GenAI Marketplace Deployment Funding Benefit",
+   "Description": "SCA GenAI Marketplace Deployment Funding",
+   "Programs": [
+    "PIF"
+   ],
+   "FulfillmentTypes": [
+    "CASH",
+    "CREDITS"
+   ],
+   "Status": "ACTIVE"
+  },
+  {
+   "Id": "ben-9fk6dmd5c6gjjm",
+   "Catalog": "Sandbox",
+   "Arn": "arn:aws:partnercentral:us-east-1::catalog/Sandbox/benefit/ben-9fk6dmd5c6gjjm",
+   "Name": "Generative AI Proof of Concept",
+   "Description": "Generative AI Proof of Concept program",
+   "Programs": [
+    "POC"
+   ],
+   "FulfillmentTypes": [
+    "CREDITS",
+    "CASH"
+   ],
+   "Status": "ACTIVE"
+  },
+  {
+   "Id": "ben-5yjtpw1w2p4e12",
+   "Catalog": "Sandbox",
+   "Arn": "arn:aws:partnercentral:us-east-1::catalog/Sandbox/benefit/ben-5yjtpw1w2p4e12",
+   "Name": "Partner Initiative Funding program",
+   "Description": "Partner Initiative Funding program",
+   "Programs": [
+    "PIF"
+   ],
+   "FulfillmentTypes": [
+    "CREDITS",
+    "CASH"
+   ],
+   "Status": "ACTIVE"
+  },
+  {
+   "Id": "ben-ov52pn340bdq1s",
+   "Catalog": "Sandbox",
+   "Arn": "arn:aws:partnercentral:us-east-1::catalog/Sandbox/benefit/ben-ov52pn340bdq1s",
+   "Name": "Sandbox Funding program",
+   "Description": "Consumable Benefit for Sandbox Funding program",
+   "Programs": [
+    "Sandbox"
+   ],
+   "FulfillmentTypes": [
+    "CREDITS"
+   ],
+   "Status": "ACTIVE"
+  },
+  {
+   "Id": "ben-q4zigrar32c2n0",
+   "Catalog": "Sandbox",
+   "Arn": "arn:aws:partnercentral:us-east-1::catalog/Sandbox/benefit/ben-q4zigrar32c2n0",
+   "Name": "Marketing Development Fund Funding Template",
+   "Description": "Not Consumable Benefit for Marketing Development Fund Funding Template",
+   "Programs": [
+    "MDF"
+   ],
+   "FulfillmentTypes": [
+    "CREDITS",
+    "CASH"
+   ],
+   "Status": "ACTIVE"
+  },
+  {
+   "Id": "ben-l7bh8u8xbs7r1t",
+   "Catalog": "Sandbox",
+   "Arn": "arn:aws:partnercentral:us-east-1::catalog/Sandbox/benefit/ben-l7bh8u8xbs7r1t",
+   "Name": "SCA GTM Funding",
+   "Description": "SCA GTM Funding",
+   "Programs": [
+    "MDF"
+   ],
+   "FulfillmentTypes": [
+    "CASH",
+    "CREDITS"
+   ],
+   "Status": "ACTIVE"
+  },
+  {
+   "Id": "ben-i6fgob8yw3smzo",
+   "Catalog": "Sandbox",
+   "Arn": "arn:aws:partnercentral:us-east-1::catalog/Sandbox/benefit/ben-i6fgob8yw3smzo",
+   "Name": "Well-Architected Partner Program",
+   "Description": "Well-Architected Partner Program",
+   "Programs": [
+    "PIF"
+   ],
+   "FulfillmentTypes": [
+    "CREDITS"
+   ],
+   "Status": "ACTIVE"
+  },
+  {
+   "Id": "ben-vz7mq4ou8uxs13",
+   "Catalog": "Sandbox",
+   "Arn": "arn:aws:partnercentral:us-east-1::catalog/Sandbox/benefit/ben-vz7mq4ou8uxs13",
+   "Name": "SCA Amazon Q Deployment Funding Benefit",
+   "Description": "SCA Amazon Q Deployment Funding activities",
+   "Programs": [
+    "PIF"
+   ],
+   "FulfillmentTypes": [
+    "CASH",
+    "CREDITS"
+   ],
+   "Status": "ACTIVE"
+  },
+  {
+   "Id": "ben-g6yyfdqmjt3718",
+   "Catalog": "Sandbox",
+   "Arn": "arn:aws:partnercentral:us-east-1::catalog/Sandbox/benefit/ben-g6yyfdqmjt3718",
+   "Name": "Proof Of Concept Funding program",
+   "Description": "Proof Of Concept Funding program",
+   "Programs": [
+    "POC"
+   ],
+   "FulfillmentTypes": [
+    "CREDITS",
+    "CASH"
+   ],
+   "Status": "ACTIVE"
+  },
+  {
+   "Id": "ben-7rtfr0bzwruia2",
+   "Catalog": "Sandbox",
+   "Arn": "arn:aws:partnercentral:us-east-1::catalog/Sandbox/benefit/ben-7rtfr0bzwruia2",
+   "Name": "SCA Operation Funding",
+   "Description": "SCA Operation Funding",
+   "Programs": [
+    "PIF"
+   ],
+   "FulfillmentTypes": [
+    "CREDITS",
+    "CASH"
+   ],
+   "Status": "ACTIVE"
+  },
+  {
+   "Id": "ben-i4o22kuml07g1x",
+   "Catalog": "Sandbox",
+   "Arn": "arn:aws:partnercentral:us-east-1::catalog/Sandbox/benefit/ben-i4o22kuml07g1x",
+   "Name": "SCA GenAI Proof Of Concept Funding Benefit",
+   "Description": "SCA GenAI Proof Of Concept Funding activities",
+   "Programs": [
+    "PIF"
+   ],
+   "FulfillmentTypes": [
+    "CASH",
+    "CREDITS"
+   ],
+   "Status": "ACTIVE"
+  },
+  {
+   "Id": "ben-5053n1mmfwxah4",
+   "Catalog": "Sandbox",
+   "Arn": "arn:aws:partnercentral:us-east-1::catalog/Sandbox/benefit/ben-5053n1mmfwxah4",
+   "Name": "Generative AI Production-Ready Funding",
+   "Description": "Generative AI Production-Ready Funding",
+   "Programs": [
+    "PIF"
+   ],
+   "FulfillmentTypes": [
+    "CREDITS",
+    "CASH"
+   ],
+   "Status": "ACTIVE"
+  },
+  {
+   "Id": "ben-dxw6vma7wep41j",
+   "Catalog": "Sandbox",
+   "Arn": "arn:aws:partnercentral:us-east-1::catalog/Sandbox/benefit/ben-dxw6vma7wep41j",
+   "Name": "MPOPP Activate",
+   "Description": "MPOPP Activate",
+   "Programs": [
+    "PIF"
+   ],
+   "FulfillmentTypes": [
+    "CREDITS"
+   ],
+   "Status": "ACTIVE"
+  },
+  {
+   "Id": "ben-6loeftx75srnnr",
+   "Catalog": "Sandbox",
+   "Arn": "arn:aws:partnercentral:us-east-1::catalog/Sandbox/benefit/ben-6loeftx75srnnr",
+   "Name": "Customer Engagement Incentive (CEI)",
+   "Description": "Customer Engagement Incentive (CEI)",
+   "Programs": [
+    "PIF"
+   ],
+   "FulfillmentTypes": [
+    "CREDITS",
+    "CASH"
+   ],
+   "Status": "ACTIVE"
+  },
+  {
+   "Id": "ben-y41ip603hfk9u1",
+   "Catalog": "Sandbox",
+   "Arn": "arn:aws:partnercentral:us-east-1::catalog/Sandbox/benefit/ben-y41ip603hfk9u1",
+   "Name": "Marketing Development Fund Funding program",
+   "Description": "Marketing Development Fund Funding program",
+   "Programs": [
+    "MDF"
+   ],
+   "FulfillmentTypes": [
+    "CREDITS",
+    "CASH"
+   ],
+   "Status": "ACTIVE"
+  },
+  {
+   "Id": "ben-jpu7duhn7myel3",
+   "Catalog": "Sandbox",
+   "Arn": "arn:aws:partnercentral:us-east-1::catalog/Sandbox/benefit/ben-jpu7duhn7myel3",
+   "Name": "SCA Non-Standard Proof of Concept",
+   "Description": "SCA Non-Standard Proof of Concept",
+   "Programs": [
+    "POC"
+   ],
+   "FulfillmentTypes": [
+    "CREDITS",
+    "CASH"
+   ],
+   "Status": "ACTIVE"
+  },
+  {
+   "Id": "ben-68u8wernybf61a",
+   "Catalog": "Sandbox",
+   "Arn": "arn:aws:partnercentral:us-east-1::catalog/Sandbox/benefit/ben-68u8wernybf61a",
+   "Name": "Proof Of Concept Cash Claim",
+   "Description": "Proof Of Concept Cash Claim",
+   "Programs": [
+    "POC"
+   ],
+   "FulfillmentTypes": [
+    "CASH"
+   ],
+   "Status": "ACTIVE"
+  },
+  {
+   "Id": "ben-7y10bpnw1528gp",
+   "Catalog": "Sandbox",
+   "Arn": "arn:aws:partnercentral:us-east-1::catalog/Sandbox/benefit/ben-7y10bpnw1528gp",
+   "Name": "AWS Activate Partner Program",
+   "Description": "AWS Activate Partner Program",
+   "Programs": [
+    "PIF"
+   ],
+   "FulfillmentTypes": [
+    "CASH"
+   ],
+   "Status": "ACTIVE"
+  },
+  {
+   "Id": "ben-fbd6s6u7ww5t7e",
+   "Catalog": "Sandbox",
+   "Arn": "arn:aws:partnercentral:us-east-1::catalog/Sandbox/benefit/ben-fbd6s6u7ww5t7e",
+   "Name": "Generative AI Marketing Development Fund",
+   "Description": "Generative AI Marketing Development Fund",
+   "Programs": [
+    "MDF"
+   ],
+   "FulfillmentTypes": [
+    "CASH",
+    "CREDITS"
+   ],
+   "Status": "ACTIVE"
+  },
+  {
+   "Id": "ben-zyl712wbsb1j1j",
+   "Catalog": "Sandbox",
+   "Arn": "arn:aws:partnercentral:us-east-1::catalog/Sandbox/benefit/ben-zyl712wbsb1j1j",
+   "Name": "T2K Win Room",
+   "Description": "T2K Win Room",
+   "Programs": [
+    "PIF"
+   ],
+   "FulfillmentTypes": [
+    "CREDITS",
+    "CASH"
+   ],
+   "Status": "ACTIVE"
+  }
+ ],
+ "applications": [],
+ "attributions": [
+  {
+   "Arn": "arn:aws:partnercentral:us-east-1:2365••••3393:catalog/Sandbox/revenue-attribution/ra-7ja264zgepwuy",
+   "Id": "ra-7ja264zgepwuy",
+   "Catalog": "Sandbox",
+   "Name": "Harbour Loom Suite (fictional)",
+   "TenancyModel": "MULTI_TENANT",
+   "CreatedDate": "2026-12-21T23:45:41.082000-05:00",
+   "LastModifiedDate": "2026-12-21T23:45:41.082000-05:00",
+   "LatestRevision": "1",
+   "TotalActiveRevenueAttributionAllocationCount": 0,
+   "TotalRevenueAttributionAllocationCount": 0
+  }
+ ]
+}

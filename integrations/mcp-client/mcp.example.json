@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "sandbox-window": {
+      "command": ".venv\\Scripts\\sbw.exe",
+      "args": ["mcp"]
+    }
+  }
+}

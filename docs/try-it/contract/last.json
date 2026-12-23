@@ -1,0 +1,22 @@
+{
+  "utc": "2026-12-22T06:33:17.501351+00:00",
+  "checks": [
+    {
+      "contract": "hello",
+      "step": 1,
+      "name": "status",
+      "ok": true,
+      "observed": "complete",
+      "change": "same"
+    },
+    {
+      "contract": "hello",
+      "step": 1,
+      "name": "session_id_pattern",
+      "ok": true,
+      "observed": true,
+      "change": "same"
+    }
+  ],
+  "skipped": []
+}

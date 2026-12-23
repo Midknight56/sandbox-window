@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+{% block you %}
+<h3>Revenue attributions</h3>
+{% if view.attributions %}
+<ul class="plain" data-testid="attributions">
+  {% for row in view.attributions %}<li class="row" data-testid="attribution-row"><strong>{{ row.Name }}</strong> <span class="mono">{{ row.Id }}</span></li>{% endfor %}
+</ul>
+{% else %}
+<p class="empty">No attributions yet.</p>
+{% endif %}
+<h3>Shares</h3>
+{% if view.shares %}
+<div class="table-scroll"><table class="table" data-testid="shares">
+  <thead><tr><th>Opportunity</th><th>Share</th><th>From</th><th>Until</th></tr></thead>
+  <tbody>
+  {% for row in view.shares %}
+  <tr data-testid="allocation-row"><td class="mono">{{ row.EntityIdentifier }}</td><td>{{ row.RevenueSharePercent }}%</td><td>{{ row.EffectiveFrom }}</td><td>{{ row.EffectiveUntil }}</td></tr>
+  {% endfor %}
+  </tbody>
+</table></div>
+{% else %}
+<p class="empty" data-testid="empty-shares">No shares yet. A share needs a Launched opportunity.</p>
+{% endif %}
+{% endblock %}
+{% block aws %}
+<h3>Month locks</h3>
+<ul class="plain" data-testid="locks">
+  {% for m in months %}
+  <li class="row" data-testid="lock-row">
+    <strong>{{ m.label }}</strong>
+    {% if m.open %}locks on <span class="nobreak">{{ m.lock }}</span> at 00:00 UTC, {{ m.days }} days left{% else %}locked on <span class="nobreak">{{ m.lock }}</span>{% endif %}
+  </li>
+  {% endfor %}
+</ul>
+{% endblock %}

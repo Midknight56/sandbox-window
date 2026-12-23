@@ -1,0 +1,69 @@
+%% One working day. Every place where a person must say yes is marked APPROVAL.
+%%{init: {"theme": "base", "themeVariables": {"fontFamily": "Nunito, Segoe UI, Arial, sans-serif", "primaryColor": "#DCEFEF", "primaryTextColor": "#13262C", "primaryBorderColor": "#0E7478", "lineColor": "#0A4850", "secondaryColor": "#EEF5F6", "tertiaryColor": "#FFFFFF", "clusterBkg": "#EEF5F6", "clusterBorder": "#0E7478", "edgeLabelBackground": "#FFFFFF", "actorBkg": "#0A4850", "actorBorder": "#07363D", "actorTextColor": "#FFFFFF", "actorLineColor": "#0E7478", "signalColor": "#0A4850", "signalTextColor": "#13262C", "noteBkgColor": "#DCEFEF", "noteBorderColor": "#0E7478", "noteTextColor": "#13262C", "labelBoxBkgColor": "#DCEFEF", "labelBoxBorderColor": "#0E7478", "labelTextColor": "#13262C", "loopTextColor": "#13262C", "activationBkgColor": "#DCEFEF", "activationBorderColor": "#0E7478", "sequenceNumberColor": "#FFFFFF"}, "sequence": {"actorMargin": 110, "messageMargin": 34, "wrap": true, "width": 170, "noteMargin": 10}}}%%
+sequenceDiagram
+  autonumber
+  actor P as Person
+  participant S as Sandbox Window
+  participant G as Catalog guard
+  participant A as AWS Sandbox APIs
+  participant Q as Event queue
+  participant AG as Partner Central agent
+
+  rect rgb(238, 245, 246)
+  Note over P,A: Morning, set up
+  P->>S: Seed the week of pipeline
+  S->>G: Is the catalog Sandbox
+  G->>A: Create, send, review, move stage
+  Note right of A: One write a second
+  A-->>S: Records made, or the refusal in AWS's own words
+  end
+
+  rect rgb(238, 245, 246)
+  Note over P,Q: Play the AWS side and watch
+  P->>S: Approve a record as AWS
+  S->>A: Set the review status
+  A->>Q: Event, opportunity updated
+  Q-->>S: Event arrives
+  S-->>P: Shown on the Events screen
+  Note over S: Account numbers are hidden
+  end
+
+  rect rgb(220, 239, 239)
+  Note over P,AG: Ask the agent. Nothing is written yet
+  P->>S: Ask the agent to change a record
+  S->>AG: Message
+  AG-->>S: Plan, and a request for approval
+  S-->>P: Show the request
+  Note over P,S: APPROVAL 1. A named person decides
+  alt Person says yes
+    P->>S: Approve, with their name
+    S->>AG: Approval answer
+    AG->>A: The write happens only now
+  else Person says no
+    P->>S: Reject, with their name
+    S->>AG: Rejection answer
+    AG-->>S: Nothing is written
+  else Person says change it
+    P->>S: Override, with a message
+    S->>AG: New instruction
+    AG-->>S: New request for approval
+    Note over P,S: APPROVAL 1 again
+  end
+  end
+
+  rect rgb(238, 245, 246)
+  Note over P,A: End of day
+  P->>S: Save a snapshot
+  S->>A: Read everything
+  S-->>P: Snapshot saved, with a shareable copy
+  P->>S: Tidy, dry run
+  S-->>P: Records outside the seed set. Nothing changed
+  Note over P,S: APPROVAL 2. Add the yes flag
+  P->>S: Tidy with yes
+  S->>A: Approve, then close each record
+  P->>S: Restore, dry run
+  S-->>P: What is missing. Nothing written
+  Note over P,S: APPROVAL 3. Apply the restore
+  P->>S: Restore and apply
+  S->>A: Put back the missing records
+  end

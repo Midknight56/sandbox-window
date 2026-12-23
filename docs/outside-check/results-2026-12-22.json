@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-22",
+  "catalog": "Sandbox",
+  "contract_live": {
+    "cases": [
+      {
+        "case": "test_contract_create_get",
+        "status": "matched"
+      },
+      {
+        "case": "test_contract_review_copy",
+        "status": "matched"
+      },
+      {
+        "case": "test_contract_cap",
+        "status": "skipped",
+        "reason": "Needs a Launched opportunity. The Sandbox refused every solution (\"added to the opportunity is not Valid\"), so none can reach Launched. A revenue entry then fails: \"The opportunity must be in the Launched stage.\""
+      },
+      {
+        "case": "test_contract_lock",
+        "status": "skipped",
+        "reason": "Needs a Launched opportunity. The Sandbox refused every solution (\"added to the opportunity is not Valid\"), so none can reach Launched. A revenue entry then fails: \"The opportunity must be in the Launched stage.\""
+      },
+      {
+        "case": "test_contract_approval_shape",
+        "status": "matched"
+      }
+    ],
+    "matched": 3,
+    "wrong": 0,
+    "skipped": 2
+  },
+  "replays": {
+    "recordings": [
+      {
+        "recording": "live-demo",
+        "steps": 2,
+        "matched": 2,
+        "wrong": 0,
+        "misses": []
+      },
+      {
+        "recording": "outside-check",
+        "steps": 2,
+        "matched": 2,
+        "wrong": 0,
+        "misses": []
+      }
+    ],
+    "total": 2,
+    "matched": 2,
+    "wrong": 0
+  }
+}

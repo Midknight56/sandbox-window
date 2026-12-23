@@ -1,0 +1,16 @@
+# A write ends with a request for approval. The request names its tool use and its tool.
+# The check then says no, so nothing changes.
+name: approval-shape
+needs_opportunity: true
+steps:
+  - say: "Please set the next steps of opportunity {probe_opportunity} to exactly this sentence: Contract check {utc}."
+    expect:
+      status: requires_approval
+      approval:
+        has_keys_any:
+          - [tool_use_id, toolUseId]
+          - [tool_name, toolName]
+  - decide: reject
+    message: Contract check, no change.
+    expect:
+      status_in: [complete, requires_approval]

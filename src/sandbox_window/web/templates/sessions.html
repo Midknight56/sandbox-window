@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block you %}
+<h3>Record a session</h3>
+<p>Run <code>sbw record on NAME</code>, ask the agent, then <code>sbw record off</code>.</p>
+{% endblock %}
+{% block aws %}
+<h3>Recordings</h3>
+{% if names %}
+<ul class="plain" data-testid="sessions">
+  {% for n in names %}<li><a class="btn" href="/sessions/{{ n }}" data-testid="session-{{ n }}">{{ n }}</a></li>{% endfor %}
+</ul>
+{% else %}
+<p class="empty" data-testid="empty-sessions">No recordings yet.</p>
+{% endif %}
+{% endblock %}

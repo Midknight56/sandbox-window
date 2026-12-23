@@ -1,0 +1,8 @@
+# The agent can list open opportunities and names a seeded one.
+name: pipeline-read
+needs_opportunity: true
+steps:
+  - say: List my open opportunities.
+    expect:
+      status: complete
+      text_contains_any: ["{probe_opportunity}"]

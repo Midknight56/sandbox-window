@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block you %}
+<div data-testid="about-what">
+  <h3>What this is</h3>
+  <p>Sandbox Window is a screen for the AWS Partner Central Sandbox. See the pipeline, put invented customers in, play the AWS side, and talk to the Partner Central agent.</p>
+  <p>Every change by the agent waits for a named person to decide.</p>
+  <p data-testid="about-invented">The customer names on these screens are invented. No real company is meant.</p>
+</div>
+{% endblock %}
+{% block aws %}
+<div data-testid="about-catalog">
+  <h3>Where it works</h3>
+  <p>It talks to the <strong>{{ catalog }}</strong> catalog only. A write to the live AWS catalog is refused before any call is made.</p>
+</div>
+<div data-testid="about-masking">
+  <h3>What it hides</h3>
+  <p>Every 12 digit number, such as an AWS account number, shows as <span class="mono">{{ example }}</span> on every screen, in saved copies made for sharing, and in command output.</p>
+</div>
+{% endblock %}

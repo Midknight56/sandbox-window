@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ product }}</title>
+<link rel="stylesheet" href="/static/app.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><path class="m3" d="M16 15 28 21 16 27 4 21z"/><path class="m2" d="M16 9.5 28 15.5 16 21.5 4 15.5z"/><path class="m1" d="M16 4 28 10 16 16 4 10z"/></svg>
+    <h1>{{ product }}</h1>
+    <span class="catalog" data-testid="catalog">{{ catalog }}</span>
+  </div>
+  <nav class="tabs" aria-label="Pages">
+    {% for key, href, label in nav %}
+    <a class="tab{% if key == active %} current{% endif %}" href="{{ href }}" data-testid="nav-{{ key }}"{% if key == active %} aria-current="page"{% endif %}>{{ label }}</a>
+    {% endfor %}
+  </nav>
+</header>
+<div class="notices">
+  {% if state and state.kind == "warmup" %}
+  <div class="notice warm" role="status" data-testid="warmup" data-refresh="5000">{{ state.text }}</div>
+  {% endif %}
+  {% if error %}
+  <div class="notice bad" role="alert" data-testid="error">{{ error }}</div>
+  {% endif %}
+  {% if result %}
+  <div class="notice good" role="status" data-testid="result">{{ result.text }}</div>
+  {% endif %}
+  <div class="notice working" role="status" data-testid="working" hidden>Working</div>
+</div>
+<div class="stage-wrap">
+{% block strip %}{% endblock %}
+<main class="split{% block split_class %}{% endblock %}">
+  <section class="side side-you" data-testid="side-you">
+    <h2>You</h2>
+    {% block you_sub %}{% endblock %}
+    {% block you %}{% endblock %}
+  </section>
+  <div class="glass-pane" aria-hidden="true"></div>
+  <section class="side side-aws" data-testid="side-aws">
+    <h2>AWS <svg class="cloud" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 18a4 4 0 0 1-.6-7.96A5.5 5.5 0 0 1 17 8.6 4.7 4.7 0 0 1 17 18z"/></svg></h2>
+    {% block aws_sub %}{% endblock %}
+    {% block aws %}{% endblock %}
+  </section>
+</main>
+</div>
+<div class="modal" data-testid="confirm" role="dialog" aria-modal="true" aria-labelledby="confirm-text" hidden>
+  <div class="modal-box">
+    <p id="confirm-text" data-testid="confirm-text"></p>
+    <div class="controls">
+      <button type="button" class="btn primary" data-testid="confirm-yes">Confirm</button>
+      <button type="button" class="btn" data-testid="confirm-no">Cancel</button>
+    </div>
+  </div>
+</div>
+<script src="/static/app.js"></script>
+</body>
+</html>

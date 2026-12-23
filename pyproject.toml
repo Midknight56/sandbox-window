@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sandbox-window"
+version = "0.2.0"
+description = "A window onto the AWS Partner Central Sandbox, with a shared client kit."
+readme = "README.md"
+requires-python = ">=3.12"
+license = { text = "Apache-2.0" }
+dependencies = [
+  "boto3==1.45.5",
+  "botocore==1.45.5",
+  "httpx==0.29.0",
+  "fastapi==0.168.3",
+  "uvicorn==0.58.0",
+  "Jinja2==3.1.6",
+  "python-multipart==0.0.37",
+  "mcp==2.4.0",
+  "PyYAML==6.0.5",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest==9.2.0",
+  "playwright==1.66.1",
+]
+
+[project.scripts]
+sbw = "sandbox_window.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["pckit*", "sandbox_window*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "probes", "."]
+
+[tool.setuptools.package-data]
+"sandbox_window.web" = ["templates/*.html", "static/*", "static/fonts/*"]

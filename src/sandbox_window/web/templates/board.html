@@ -1,0 +1,89 @@
+{% extends "base.html" %}
+{% block split_class %} has-strip{% endblock %}
+{% macro cards(stage, items, cap) %}
+  {% for card in items %}
+  <a class="card{% if loop.index > cap %} extra{% endif %}" href="/o/{{ card.id }}" data-testid="card-{{ card.id }}"{% if loop.index > cap %} hidden{% endif %}>
+    <span class="initials" aria-hidden="true">{{ card.company | initials }}</span>
+    <span class="card-body">
+      <strong>{{ card.company }}</strong>
+      <span>{{ card.title }}</span>
+      <em class="chip chip-{{ card.review | slug | lower }}">{{ card.review }}</em>
+    </span>
+  </a>
+  {% endfor %}
+  {% if items | length > cap %}
+  <button type="button" class="btn more" data-more data-testid="more-{{ stage | slug }}">Show {{ items | length - cap }} more</button>
+  {% endif %}
+{% endmacro %}
+{% block strip %}
+{% if not state and not error %}
+<div class="stats" data-testid="stats">
+  <div class="stat">
+    <span class="stat-num" data-testid="stat-records">{{ view.total }}</span>
+    <span class="stat-text"><span class="stat-label">{{ "record" if view.total == 1 else "records" }} shown</span><span class="stat-sub"><span data-testid="stat-hidden">{{ view.hidden }}</span> hidden</span></span>
+  </div>
+  <div class="stat">
+    <span class="stat-num" data-testid="stat-approved">{{ view.review.get("Approved", 0) }}</span>
+    <span class="stat-text"><span class="stat-label">Approved</span><span class="stat-sub">Review status</span></span>
+  </div>
+  {% set ar = view.review.get("Action Required", 0) %}
+  <div class="stat{% if ar %} stat-hot{% endif %}" data-testid="stat-ar">
+    <span class="stat-num" data-testid="stat-action-required">{{ ar }}</span>
+    <span class="stat-text"><span class="stat-label">Action Required</span><span class="stat-sub">AWS asked for changes</span></span>
+  </div>
+</div>
+{% endif %}
+{% endblock %}
+{% block you_sub %}<p class="sub">Partner environment pipeline</p>{% endblock %}
+{% block aws_sub %}<p class="sub">Partner review status</p>{% endblock %}
+{% block you %}
+<div class="controls scope" data-testid="scope">
+  {% if view.show_all %}
+  <a class="btn" href="/" data-testid="toggle-seed">Show the seed set only</a>
+  {% else %}
+  <a class="btn" href="/?all=1" data-testid="toggle-all">Show everything</a>
+  {% if view.hidden %}<span class="empty" data-testid="hidden-count">{{ view.hidden }} other record{{ " is" if view.hidden == 1 else "s are" }} hidden.</span>{% endif %}
+  {% endif %}
+</div>
+{% if view.total == 0 and not state %}
+<p class="empty" data-testid="empty-board">No opportunities yet. Seed a fixture on the Seed page.{% if view.hidden %} {{ view.hidden }} other record{{ " is" if view.hidden == 1 else "s are" }} hidden.{% endif %}</p>
+{% endif %}
+<div class="stages" data-testid="board">
+  {% for stage in stage_names if stage != "Closed Lost" %}
+  {% set items = view.stages.get(stage, []) %}
+  <section class="stage{% if not items %} stage-empty{% endif %}" data-testid="stage-{{ stage | slug }}">
+    <h3>{{ stage }} <span class="count">{{ items | length }}</span></h3>
+    {% if stage in ("Committed", "Launched") and not items and not view.has_solution %}
+    <p class="why-empty" data-testid="why-empty-{{ stage | slug }}">Empty for now. AWS asks for a valid solution first.</p>
+    {% endif %}
+    {{ cards(stage, items, view.cap) }}
+  </section>
+  {% endfor %}
+</div>
+{% set lost = view.stages.get("Closed Lost", []) %}
+<details class="stage folded" data-testid="stage-Closed-Lost">
+  <summary>Closed Lost <span class="count">{{ lost | length }}</span></summary>
+  {{ cards("Closed Lost", lost, view.cap) }}
+</details>
+{% endblock %}
+{% block aws %}
+<h3>Review</h3>
+<ul class="plain" data-testid="review-counts">
+  {% for name in review_names %}
+  {% set n = view.review.get(name, 0) %}<li class="review-row{% if name == "Action Required" and n %} hot{% endif %}" data-testid="review-{{ name | slug }}"><span class="lamp lamp-{{ name | slug | lower }}{% if name == "Action Required" and not n %} quiet{% endif %}"></span><span>{{ name }}</span> <span class="count">{{ n }}</span></li>
+  {% endfor %}
+</ul>
+<h3>AWS asked for changes</h3>
+{% if view.asked %}
+<ul class="plain" data-testid="asked">
+  {% for card in view.asked %}
+  <li><a class="card card-aws" href="/o/{{ card.id }}" data-testid="asked-{{ card.id }}">
+    <span class="initials" aria-hidden="true">{{ card.company | initials }}</span>
+    <span class="card-body"><strong>{{ card.company }}</strong><span class="tag">Action Required</span><span class="note">{{ (card.comments or "No comment.") | dates }}</span></span>
+  </a></li>
+  {% endfor %}
+</ul>
+{% else %}
+<p class="empty">Nothing asked for.</p>
+{% endif %}
+{% endblock %}

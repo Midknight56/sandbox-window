@@ -1,0 +1,125 @@
+# One revenue attribution, five launched opportunities with customer accounts, and one month of shares.
+# Every name is invented. The shares add up to 100 percent for the month.
+name: revenue-month
+partner_solution: S-1234567
+attribution:
+  name: Harbour Loom Suite (fictional)
+  tenancy_model: MULTI_TENANT
+  description: One month of shares for five customers.
+allocation_month_offset: 0
+opportunities:
+  - key: rm-amber-dental
+    company: Amber Dental Group (fictional)
+    website: https://example.com/amber-dental
+    industry: Healthcare
+    country: US
+    title: Patient messaging
+    problem: >-
+      Amber Dental Group sends patient messages by hand and misses follow ups. The office lead wanted
+      automatic messages before the new term and the tool is now live. The incumbent was a manual list.
+      A one office trial passed. The office lead owns the budget.
+    delivery_models: [SaaS or PaaS]
+    monthly_spend_usd: 1000
+    stage: Launched
+    target_close: -20d
+    next_steps: Review usage in {date:+14d}.
+    primary_need: Co-Sell - Deal Support
+    opportunity_type: Net New Business
+    contacts:
+      - {first_name: Iris, last_name: Cole, email: iris.cole@example.com, title: Office Lead}
+    submit: true
+    aws_review: Approved
+    customer_aws_account: "111122223333"
+    revenue_share_percent: "20.00"
+  - key: rm-birch-freight
+    company: Birch Freight Co (fictional)
+    website: https://example.com/birch-freight
+    industry: Transportation and Logistics
+    country: US
+    title: Load board
+    problem: >-
+      Birch Freight Co posts loads on a chat group and loses track of who took them. The dispatcher
+      wanted a shared board before peak season and it is now in use. The incumbent was the chat group.
+      A trial on one lane passed. The dispatcher owns the budget.
+    delivery_models: [SaaS or PaaS]
+    monthly_spend_usd: 1500
+    stage: Launched
+    target_close: -18d
+    next_steps: Review usage in {date:+14d}.
+    primary_need: Co-Sell - Deal Support
+    opportunity_type: Net New Business
+    contacts:
+      - {first_name: Sam, last_name: Orr, email: sam.orr@example.com, title: Dispatcher}
+    submit: true
+    aws_review: Approved
+    customer_aws_account: "444455556666"
+    revenue_share_percent: "20.00"
+  - key: rm-clover-farms
+    company: Clover Farms Market (fictional)
+    website: https://example.com/clover-farms
+    industry: Retail
+    country: US
+    title: Stall orders
+    problem: >-
+      Clover Farms Market takes stall orders on paper and mixes up pickups. The manager wanted online
+      orders before the summer season and it is live. The incumbent was a paper pad. A trial at one
+      stall passed. The manager owns the budget.
+    delivery_models: [SaaS or PaaS]
+    monthly_spend_usd: 700
+    stage: Launched
+    target_close: -15d
+    next_steps: Review usage in {date:+14d}.
+    primary_need: Co-Sell - Deal Support
+    opportunity_type: Net New Business
+    contacts:
+      - {first_name: Bea, last_name: Lund, email: bea.lund@example.com, title: Manager}
+    submit: true
+    aws_review: Approved
+    customer_aws_account: "777788889999"
+    revenue_share_percent: "20.00"
+  - key: rm-delta-print
+    company: Delta Print Shop (fictional)
+    website: https://example.com/delta-print
+    industry: Manufacturing
+    country: US
+    title: Job tracking
+    problem: >-
+      Delta Print Shop tracks jobs on sticky notes and misses deadlines. The owner wanted a job board
+      before the school rush and it is live. The incumbent was the wall of notes. A trial with one team
+      passed. The owner holds the budget.
+    delivery_models: [SaaS or PaaS]
+    monthly_spend_usd: 1100
+    stage: Launched
+    target_close: -12d
+    next_steps: Review usage in {date:+14d}.
+    primary_need: Co-Sell - Deal Support
+    opportunity_type: Net New Business
+    contacts:
+      - {first_name: Rex, last_name: Mills, email: rex.mills@example.com, title: Owner}
+    submit: true
+    aws_review: Approved
+    customer_aws_account: "222233334444"
+    revenue_share_percent: "20.00"
+  - key: rm-elm-academy
+    company: Elm Academy Trust (fictional)
+    website: https://example.com/elm-academy
+    industry: Education
+    country: US
+    title: Parent notices
+    problem: >-
+      Elm Academy Trust sends parent notices by paper and many never arrive. The head wanted digital
+      notices before the term and they are live. The incumbent was paper bags in backpacks. A trial in
+      one class passed. The head owns the budget.
+    delivery_models: [SaaS or PaaS]
+    monthly_spend_usd: 600
+    stage: Launched
+    target_close: -9d
+    next_steps: Review usage in {date:+14d}.
+    primary_need: Co-Sell - Deal Support
+    opportunity_type: Net New Business
+    contacts:
+      - {first_name: Nora, last_name: Pratt, email: nora.pratt@example.com, title: Head Teacher}
+    submit: true
+    aws_review: Approved
+    customer_aws_account: "555566667777"
+    revenue_share_percent: "20.00"

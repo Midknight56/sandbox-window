@@ -1,0 +1,7 @@
+# The agent answers a hello in one piece and gives a session id.
+name: hello
+steps:
+  - say: Hello, what can you help me with?
+    expect:
+      status: complete
+      session_id_pattern: '^session-[0-9a-fA-F]{8}(-[0-9a-fA-F]{4}){3}-[0-9a-fA-F]{12}$'

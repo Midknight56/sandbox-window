@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% block you %}
+<h3>Waiting for you</h3>
+{% set waiting = rows | selectattr("Status", "equalto", "PENDING") | list %}
+{% if waiting %}
+<ul class="plain">
+  {% for row in waiting %}<li class="row" data-testid="waiting-row">{{ row.EngagementTitle or row.Id }}</li>{% endfor %}
+</ul>
+{% else %}
+<p class="empty">Nothing waits for you.</p>
+{% endif %}
+{% endblock %}
+{% block aws %}
+<h3>Sent by AWS</h3>
+{% if rows %}
+<ul class="plain" data-testid="invitations">
+  {% for row in rows %}<li class="row" data-testid="invitation-row"><strong>{{ row.EngagementTitle or row.Id }}</strong> <span class="badge">{{ row.Status }}</span></li>{% endfor %}
+</ul>
+{% else %}
+<p class="empty" data-testid="empty-invitations">No invitations yet.</p>
+{% endif %}
+{% endblock %}

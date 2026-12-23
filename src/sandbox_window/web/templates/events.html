@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% block split_class %} split-wide{% endblock %}
+{% block you %}
+<h3>Check now</h3>
+<div class="controls">
+  <button type="button" class="btn primary" data-testid="check-now" data-poll="/api/events?poll=1">Check for changes</button>
+</div>
+<p class="empty" data-testid="events-loading" hidden>Checking</p>
+<p class="empty" data-testid="events-status"></p>
+{% endblock %}
+{% block aws %}
+<h3>Changes</h3>
+{% if rows %}
+<div class="table-scroll"><table class="table" data-testid="events">
+  <thead><tr><th>Time</th><th>What</th><th>Id</th></tr></thead>
+  <tbody id="event-rows">
+  {% for e in rows %}
+  <tr data-testid="event-row"><td>{{ e.utc }}</td><td>{{ e.detail_type }}</td><td class="mono">{{ e.identifier }}</td></tr>
+  {% endfor %}
+  </tbody>
+</table></div>
+{% else %}
+<p class="empty" data-testid="empty-events">No changes yet.</p>
+<div class="table-scroll"><table class="table" data-testid="events" hidden><tbody id="event-rows"></tbody></table></div>
+{% endif %}
+{% endblock %}

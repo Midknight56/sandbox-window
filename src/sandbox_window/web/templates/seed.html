@@ -1,0 +1,39 @@
+{% extends "base.html" %}
+{% block you %}
+<h3>Fixtures</h3>
+<ul class="plain" data-testid="fixtures">
+  {% for f in fixtures %}
+  <li class="row" data-testid="fixture-{{ f.name }}">
+    <strong>{{ f.name }}</strong> <span class="count">{{ f.count }}</span>
+    <form method="post" action="/seed/{{ f.name }}" class="controls">
+      <button type="submit" class="btn" name="dry_run" value="1" data-testid="preview-{{ f.name }}">Preview</button>
+      <button type="submit" class="btn primary" name="dry_run" value="0" data-confirm="Put {{ f.name }} into the Sandbox?" data-testid="seed-{{ f.name }}">Seed</button>
+    </form>
+  </li>
+  {% endfor %}
+</ul>
+<h3>Snapshots</h3>
+<form method="post" action="/snapshot/save" class="controls" data-testid="snapshot-save-form">
+  <label for="snapshot-name">Name</label>
+  <input id="snapshot-name" name="name" type="text" required maxlength="64" data-testid="snapshot-name">
+  <button type="submit" class="btn primary" data-confirm="Save a snapshot?" data-testid="snapshot-save">Save</button>
+</form>
+{% for s in snapshots %}
+<form method="post" action="/snapshot/restore" class="controls" data-testid="snapshot-{{ s.name }}">
+  <input type="hidden" name="name" value="{{ s.name }}">
+  <span class="mono">{{ s.name }}</span>
+  <button type="submit" class="btn" name="dry_run" value="1" data-testid="restore-preview-{{ s.name }}">Preview restore</button>
+  <button type="submit" class="btn" name="dry_run" value="0" data-confirm="Put back what is missing from {{ s.name }}?" data-testid="restore-{{ s.name }}">Restore</button>
+</form>
+{% else %}
+<p class="empty" data-testid="empty-snapshots">No snapshots yet.</p>
+{% endfor %}
+{% endblock %}
+{% block aws %}
+<h3>Result</h3>
+{% if report %}
+<pre class="report" data-testid="report">{{ report }}</pre>
+{% else %}
+<p class="empty">Nothing run yet.</p>
+{% endif %}
+{% endblock %}

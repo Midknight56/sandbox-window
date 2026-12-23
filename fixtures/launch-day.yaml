@@ -1,0 +1,73 @@
+# Three opportunities at the Committed stage, each with the AWS review approved. Every name is invented.
+name: launch-day
+partner_solution: S-1234567
+opportunities:
+  - key: cedar-point-clinics
+    company: Cedar Point Clinics (fictional)
+    website: https://example.com/cedar-point
+    industry: Healthcare
+    country: US
+    title: Clinic scheduling move
+    problem: >-
+      Cedar Point Clinics books visits across five sites with a shared calendar that double books
+      rooms. The operations lead wants one booking system live before the new year. The incumbent is the
+      shared calendar and a front desk team. The pilot at two sites passed. The operations lead holds
+      the budget.
+    delivery_models: [SaaS or PaaS]
+    monthly_spend_usd: 5200
+    stage: Committed
+    target_close: +14d
+    next_steps: Sign the order form by {date:+5d}.
+    primary_need: Co-Sell - Deal Support
+    opportunity_type: Net New Business
+    contacts:
+      - {first_name: Ada, last_name: Lowe, email: ada.lowe@example.com, title: Operations Lead}
+    submit: true
+    aws_review: Approved
+    customer_aws_account: "111122223333"
+  - key: ironbark-builders
+    company: Ironbark Builders (fictional)
+    website: https://example.com/ironbark
+    industry: Real Estate and Construction
+    country: US
+    title: Site photo records
+    problem: >-
+      Ironbark Builders keeps site photos on phones and loses them when staff change. The project
+      director wants one records tool before the next large build starts. The incumbent is a shared
+      folder with no structure. A trial on one site passed last month. The project director owns the
+      budget.
+    delivery_models: [SaaS or PaaS]
+    monthly_spend_usd: 2100
+    stage: Committed
+    target_close: +21d
+    next_steps: Confirm the start date by {date:+6d}.
+    primary_need: Co-Sell - Deal Support
+    opportunity_type: Net New Business
+    contacts:
+      - {first_name: Hugo, last_name: Reyes, email: hugo.reyes@example.com, title: Project Director}
+    submit: true
+    aws_review: Approved
+    customer_aws_account: "777788889999"
+  - key: lantern-books
+    company: Lantern Books Collective (fictional)
+    website: https://example.com/lantern-books
+    industry: Retail
+    country: US
+    title: Shared stock list
+    problem: >-
+      Lantern Books Collective has three shops that cannot see each other's stock, so customers are
+      sent away. The shop manager wants a shared stock list before the holiday weeks. The incumbent is
+      a text message group. A one week test across the three shops went well. The shop manager holds
+      the budget.
+    delivery_models: [SaaS or PaaS]
+    monthly_spend_usd: 950
+    stage: Committed
+    target_close: +10d
+    next_steps: Send the final quote by {date:+3d}.
+    primary_need: Co-Sell - Deal Support
+    opportunity_type: Net New Business
+    contacts:
+      - {first_name: Yuki, last_name: Brandt, email: yuki.brandt@example.com, title: Shop Manager}
+    submit: true
+    aws_review: Approved
+    customer_aws_account: "222233334444"

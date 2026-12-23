@@ -1,0 +1,130 @@
+{
+  "who": "Partners who build on the AWS Partner Central APIs and the Partner Central agent, and who need a place to test with real looking deals before they touch the live account.",
+  "problem": "The AWS Sandbox has no screen. A partner who tests there cannot see the deals the test made. Once a year AWS refreshes the data and some of it can be lost. A test setup that was made by hand is gone and has to be made again by hand.",
+  "why": "A partner who cannot see a test pipeline, or cannot rebuild it after a refresh, loses time every year. The same partner then has less to test with before the live account.",
+  "true_story": {
+    "kind": "public",
+    "words": "AWS's guide page 'Testing in a sandbox for the Selling API' says: 'Use the default solution \"S-1234567\" for testing the AssociateOpportunity action.' On 22 Dec 2026 the real Sandbox refused that id with its own words ('added to the opportunity is not Valid') and ListSolutions returned 0 solutions, so 0 test deals could reach Committed or Launched. The guide page 'Testing in a sandbox' says: 'AWS does not provide a user interface to the sandbox environment.' and that AWS refreshes the data once per year.",
+    "source": "https://docs.aws.amazon.com/partner-central/latest/developer-guide/testing-sandbox.html and https://docs.aws.amazon.com/partner-central/latest/developer-guide/testing.html (both downloaded and string tested 22 Dec 2026); Sandbox answer: https://github.com/Midknight56/sandbox-window/blob/main/docs/PROBE-RESULTS.md",
+    "impact": "AWS gives 0 screens for the Sandbox catalog and refreshes its data 1 time a year, after which you may lose some of it.",
+    "impact_source": "https://docs.aws.amazon.com/partner-central/latest/developer-guide/testing.html",
+    "why_not_public": ""
+  },
+  "story_note": "This is AWS's own guide plus the real Sandbox's own answer, not a named partner's account. The paragraph opens README.md.",
+  "said": {
+    "who": "FOR PARTNER CENTRAL DEVELOPERS Sandbox Window Your pipeline on one screen.",
+    "problem": "AWS says it provides no user interface for this catalog.",
+    "why": "Without a screen, you read the records as raw JSON."
+  },
+  "setting": "A partner's pipeline in the AWS Sandbox catalog: a board of deals by stage, one deal with its AWS review, the AWS side you can play, a seed, a saved copy, the Partner Central agent with a person's approval, a plugin, a contract check and a replay page.",
+  "place": [
+    {
+      "thing": "the board of deals by stage",
+      "at": "0:05"
+    },
+    {
+      "thing": "one deal with its AWS review and comment",
+      "at": "0:35"
+    },
+    {
+      "thing": "the seed report with the catalog's own refusals",
+      "at": "1:00"
+    },
+    {
+      "thing": "the saved copy and the restore report",
+      "at": "1:28"
+    },
+    {
+      "thing": "the agent's approval request and the named person's yes",
+      "at": "1:38"
+    },
+    {
+      "thing": "the events list",
+      "at": "1:57"
+    },
+    {
+      "thing": "the contract page",
+      "at": "2:09"
+    },
+    {
+      "thing": "the replay page",
+      "at": "2:29"
+    }
+  ],
+  "full_use": [
+    {
+      "step": "read the records as raw JSON",
+      "at": "0:23"
+    },
+    {
+      "step": "the same records as a board",
+      "at": "0:26"
+    },
+    {
+      "step": "open one deal and read its AWS review",
+      "at": "0:32"
+    },
+    {
+      "step": "play the AWS approve",
+      "at": "0:41"
+    },
+    {
+      "step": "AWS refuses a change after Approved",
+      "at": "0:50"
+    },
+    {
+      "step": "run the seed again: nothing new, one deal moves on",
+      "at": "1:00"
+    },
+    {
+      "step": "the board after the seed",
+      "at": "1:05"
+    },
+    {
+      "step": "save a copy and read the restore report",
+      "at": "1:28"
+    },
+    {
+      "step": "ask the agent and wait for a named person",
+      "at": "1:38"
+    },
+    {
+      "step": "the named person approves and the next steps change",
+      "at": "1:46"
+    },
+    {
+      "step": "tail the events",
+      "at": "1:57"
+    },
+    {
+      "step": "the plugin lists nine tools and reads the pipeline",
+      "at": "2:06"
+    },
+    {
+      "step": "the contract page and the outside check",
+      "at": "2:19"
+    },
+    {
+      "step": "a recorded session on one page, no network",
+      "at": "2:29"
+    }
+  ],
+  "real_data": {
+    "what": "Our own pipeline of 14 open deals read live from the real AWS Sandbox catalog, the catalog's own refusal texts, and the two AWS guide pages. No customer data.",
+    "source": "owner, 22 Dec 2026, our own Sandbox catalog; the AWS guide that defines it: https://docs.aws.amazon.com/partner-central/latest/developer-guide/testing.html",
+    "at": "0:05"
+  },
+  "outside_check": {
+    "answer_by": "AWS: the real Sandbox's own answers and the recorded agent sessions",
+    "source": "https://docs.aws.amazon.com/partner-central/latest/developer-guide/testing-sandbox.html",
+    "total": 7,
+    "matched": 5,
+    "refused": 2,
+    "wrong": 0,
+    "said": "We checked 7 answers against AWS: 5 matched, 2 refused, 0 wrong.",
+    "proof": "docs/outside-check/results-2026-12-22.json",
+    "at": "2:14",
+    "note": "Made by tools/outside_check.py on 22 Dec 2026. Matched: 3 live contract cases and 2 of 2 replays. Refused: 2 contract cases (cap, lock) stay skipped because the Sandbox accepts no valid solution, so no opportunity reaches Launched. The results file is in the repo."
+  },
+  "film_note": "The film (23 Dec 2026, 172 s) was recorded live on the real Sandbox catalog with Alder Health Partners: an approve, a change AWS refused, the seed run, and an agent write with a named yes. Facts and call counts are in docs/FILM.md. Nothing in the film shows a Committed or Launched card, a revenue entry or a filing the real Sandbox refused."
+}

@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block split_class %} split-wide{% endblock %}
+{% block you %}
+<h3>Run the checks</h3>
+<p>Run <code>sbw contract run</code> in a terminal. Each check asks the agent a question.</p>
+{% endblock %}
+{% block aws %}
+<h3>Last run</h3>
+{% if last %}
+<p class="mono">{{ last.utc }}</p>
+<div class="table-scroll"><table class="table" data-testid="checks">
+  <thead><tr><th>Check</th><th>Result</th><th>Change</th></tr></thead>
+  <tbody>
+  {% for c in last.checks %}
+  <tr data-testid="check-row"><td>{{ c.contract }} {{ c.step }} {{ c.name }}</td><td>{{ "Pass" if c.ok else "Fail" }}</td><td>{{ c.change }}</td></tr>
+  {% endfor %}
+  </tbody>
+</table></div>
+{% for name in last.skipped %}<p class="empty">{{ name }} was skipped. Seed an opportunity first.</p>{% endfor %}
+{% else %}
+<p class="empty" data-testid="empty-contract">No contract run yet.</p>
+{% endif %}
+{% endblock %}

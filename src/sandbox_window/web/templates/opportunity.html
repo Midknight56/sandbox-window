@@ -1,0 +1,53 @@
+{% extends "base.html" %}
+{% block you %}
+<p><a class="btn" href="/" data-testid="back">Back to the board</a></p>
+{% if record %}
+{% set c = record.Customer.Account %}
+<dl class="facts" data-testid="record">
+  <dt>Id</dt><dd data-testid="record-id">{{ record.Id }}</dd>
+  <dt>Company</dt><dd>{{ c.CompanyName }}</dd>
+  <dt>Title</dt><dd>{{ record.Project.Title }}</dd>
+  <dt>Stage</dt><dd data-testid="record-stage">{{ record.LifeCycle.Stage }}</dd>
+  <dt>Next steps</dt><dd>{{ record.LifeCycle.NextSteps | dates }}</dd>
+  <dt>Target close</dt><dd>{{ record.LifeCycle.TargetCloseDate }}</dd>
+  <dt>Origin</dt><dd>{{ record.Origin }}</dd>
+</dl>
+<p class="problem">{{ record.Project.CustomerBusinessProblem | dates }}</p>
+<details data-testid="raw-record">
+  <summary>Full record</summary>
+  <pre>{{ raw }}</pre>
+</details>
+{% else %}
+<p class="empty">No record to show.</p>
+{% endif %}
+{% endblock %}
+{% block aws %}
+{% if record %}
+<dl class="facts" data-testid="review-status-box">
+  <dt>Review</dt><dd data-testid="review-status">{{ record.LifeCycle.ReviewStatus }}</dd>
+  {% if record.LifeCycle.ReviewComments %}<dt>Comments</dt><dd data-testid="review-comments">{{ record.LifeCycle.ReviewComments | dates }}</dd>{% endif %}
+</dl>
+<div data-testid="aws-summary">
+  <h3>What AWS knows</h3>
+  {% if summary %}
+  <dl class="facts">
+    {% if summary.CosellMotion %}<dt>Co-sell</dt><dd>{{ summary.CosellMotion }}</dd>{% endif %}
+    {% if summary.InvolvementType %}<dt>Involvement</dt><dd>{{ summary.InvolvementType }}</dd>{% endif %}
+    {% if summary.Origin %}<dt>Origin</dt><dd>{{ summary.Origin }}</dd>{% endif %}
+  </dl>
+  {% else %}
+  <p class="empty">AWS has nothing to add yet.</p>
+  {% endif %}
+</div>
+<form method="post" action="/o/{{ record.Id }}/play" class="play" data-testid="play-form">
+  <label for="comments">Comments</label>
+  <textarea id="comments" name="comments" rows="3" data-testid="comments"></textarea>
+  <div class="controls">
+    <button type="submit" class="btn primary" name="action" value="approve" data-confirm="Approve this opportunity as AWS?" data-testid="play-approve">Approve</button>
+    <button type="submit" class="btn" name="action" value="action_required" data-confirm="Ask for changes as AWS? Comments are needed." data-testid="play-action-required">Ask for changes</button>
+  </div>
+</form>
+{% else %}
+<p class="empty">Nothing from AWS.</p>
+{% endif %}
+{% endblock %}
