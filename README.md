@@ -20,7 +20,7 @@ It fits the theme because it brings Partner Central into the tools a team alread
 
 The picture above is the board as it was on 22 Dec 2026.
 
-Film (2:52, with voice and captions): https://www.youtube.com/watch?v=zCua5n7G0BY
+Film (2:52, with voice and captions): https://www.youtube.com/watch?v=VNwrQWuIYD0
 
 Try it in a browser with no AWS account (a recorded walk through, no login): https://sandbox-window-walk.pages.dev/
 
