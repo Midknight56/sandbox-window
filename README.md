@@ -130,7 +130,7 @@ a past target close date is refused on create; an AWS referral is made but never
 .venv\Scripts\python tools\gate.py
 ```
 
-Lint, unit, contract on the fake, end to end in a headless browser (three sizes), the whole suite in one process, then a short run against the real Sandbox when `PCKIT_KEY_FILE` names a key file. Set `PCKIT_GATE_WAIT_FOR_GAME=yes` to make the whole gate wait while a game runs (a rule for a shared PC).
+Lint, unit, contract on the fake, end to end in a headless browser (three sizes), the whole suite in one process, then a short run against the real Sandbox when `PCKIT_KEY_FILE` names a key file.
 
 ### Use it from a coding tool
 

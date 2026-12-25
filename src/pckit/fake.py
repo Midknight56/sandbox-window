@@ -430,7 +430,7 @@ class _Revenue(_Base):
             return "IMMUTABLE_ALLOCATION", "The month is locked."
         others = sum(Decimal(a["RevenueSharePercent"]) for a in applied
                      if a["Status"] == "ACTIVE" and a["EffectiveFrom"][:7] == row["EffectiveFrom"][:7] and a is not existing)
-        if others + Decimal(row["RevenueSharePercent"]) > 100:  # source: guide, as the plan words it (sum per attribution and month)
+        if others + Decimal(row["RevenueSharePercent"]) > 100:  # source: guide (sum per attribution and month)
             return "ALLOCATION_CAP_EXCEEDED", "The shares for this month would add up to more than 100 percent."
         if existing is not None:
             existing.update({k: row[k] for k in ("RevenueSharePercent", "EffectiveFrom", "EffectiveUntil", "CustomerAwsAccountId")})

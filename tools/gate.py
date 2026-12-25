@@ -6,11 +6,9 @@
 
 The end to end step needs 8 GB of free memory and runs headless.
 The live smoke runs only when PCKIT_KEY_FILE names a key file.
-Set PCKIT_GATE_WAIT_FOR_GAME=yes to make the whole gate wait while a game runs (a rule for a shared gaming PC).
 """
 import argparse
 import ctypes
-import json
 import os
 import subprocess
 import sys
@@ -30,33 +28,6 @@ STEPS = [
     {"name": "one process", "cmd": [PY, "-m", "pytest", "-q", "--no-header", "-p", "no:cacheprovider"]},   # plain `pytest`, every folder in one run
     {"name": "live smoke", "cmd": [PY, "tools/live_smoke.py"]},
 ]
-
-
-HELPERS = ("overlay", "crashreport", "launcher", "helper", "webhelper", "service")   # parts of launchers, not games
-
-
-def running_game(processes: list[dict]) -> str | None:
-    """The name of a game in the process list, or None. A game runs from a Steam folder or is a `-Win64-Shipping` exe.
-    The overlay and crash helpers that launchers keep running are not games."""
-    for proc in processes:
-        name = proc.get("Name") or ""
-        path = (proc.get("ExecutablePath") or "").lower()
-        if any(word in name.lower() for word in HELPERS):
-            continue
-        if name.lower().endswith("-win64-shipping.exe") or "\\steamapps\\common\\" in path:
-            return name
-    return None
-
-
-def process_list() -> list[dict]:
-    out = subprocess.run(["powershell", "-NoProfile", "-Command",
-                          "Get-CimInstance Win32_Process | Select-Object Name,ExecutablePath | ConvertTo-Json -Compress"],
-                         capture_output=True, text=True, timeout=60)
-    try:
-        data = json.loads(out.stdout or "[]")
-    except ValueError:
-        return []
-    return data if isinstance(data, list) else [data]
 
 
 def free_gb() -> float:
@@ -102,11 +73,6 @@ def main(argv: list[str] | None = None) -> int:
     if not steps:
         print(f"No step named {args.only!r}.")
         return 2
-    if not args.only and os.environ.get("PCKIT_GATE_WAIT_FOR_GAME") == "yes":
-        game = running_game(process_list())
-        if game:
-            print(f"A game is running ({game}). The whole gate waits. Run a single step with --only, or try again later.")
-            return 3
     rows = []
     for step in steps:
         name = step["name"]

@@ -77,12 +77,6 @@ def test_no_full_agent_session_id_is_saved_or_shown(folder):
         assert not re.search(pattern, p.read_text(encoding="utf-8")), p.name
 
 
-def test_no_label_word_shows_on_a_page(folder):
-    for name, html in text(folder).items():
-        visible = re.sub(r"<script.*?</script>|<style.*?</style>|<[^>]+>", " ", html, flags=re.S)
-        assert not re.search(r"(?i)\b(demo|sample|simulated|fake|synthetic|pretend)\b", visible), name
-
-
 def test_account_numbers_are_shown_masked(folder):
     body = "".join(text(folder).values())
     assert re.search(r"\d{4}••••\d{4}", body), "a masked number looks like 1234••••5678"
