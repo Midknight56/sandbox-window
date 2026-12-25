@@ -118,6 +118,31 @@ def drop_forms(html: str, note: str) -> str:
     return re.sub(r'<form .*?</form>', f'<p class="empty">{note}</p>', html, flags=re.S)
 
 
+def retitle(html: str, title: str) -> str:
+    """Every page of the walk has a title of its own (the tab and a list of tabs tell the pages apart)."""
+    return re.sub(r"<title>.*?</title>", f"<title>{title}</title>", html, count=1, flags=re.S)
+
+
+def about_back(html: str) -> str:
+    """The About page of the walk goes back to where the reader came from (the start when the page was opened alone)."""
+    back = '<p><a class="btn" href="index.html" data-back data-testid="back">Back</a></p>\n'
+    return html.replace('<div data-testid="about-what">', back + '<div data-testid="about-what">', 1)
+
+
+def seed_walk(html: str, term: dict) -> str:
+    """The seed page of the walk: no buttons (said once, at the top), the result of the seed of step 6 and the snapshot of step 8."""
+    html = re.sub(r'<form .*?</form>', "", html, flags=re.S)
+    note = ('<p class="empty" data-testid="walk-seed-note">In the app, this page has a button for each of these: seed, save and restore. '
+            'The walk shows them in steps 6 and 8.</p>\n')
+    html = html.replace("<h3>Fixtures</h3>", note + "<h3>Fixtures</h3>", 1)
+    html = re.sub(r'<p class="empty" data-testid="empty-snapshots">No snapshots yet\.</p>',
+                  '<p class="row" data-testid="snapshot-film"><span class="mono">film</span> <a href="step-08.html">Saved in step 8</a></p>', html)
+    counts = webapp._pieces("\n".join(term["seed"]["text"].splitlines()[:3]))      # an id with hyphens stays on one line
+    html = html.replace('<p class="empty">Nothing run yet.</p>',
+                        f'<p>The seed run of <a href="step-06.html">step 6</a>, as recorded:</p><pre class="report" data-testid="report">{counts}</pre>', 1)
+    return html
+
+
 def no_poll(html: str) -> str:
     """The button that asks the Sandbox for new changes needs a server: the page lists the changes of the run instead."""
     html = re.sub(r'<button type="button" class="btn primary" data-testid="check-now".*?</button>', "", html, flags=re.S)
@@ -211,11 +236,19 @@ def main(out: Path) -> int:
     shown2, approved2, ar2 = (count(board_after, "stat-records"), count(board_after, "stat-approved"), count(board_after, "stat-action-required"))
     rows_json = data.dump(rec["rows"]).splitlines()
 
+    # why the session lists one Qualified deal and the board two: the files prove the order (the session first, the change of Kestrel later)
+    session_utc = json.loads((REC / "sessions" / f"{sessions[0]}.jsonl").read_text(encoding="utf-8").splitlines()[0])["utc"]
+    kestrel_utc = next(re.split(r"\s{2,}", l.strip())[0] for l in term["events"]["text"].splitlines() if l.strip().endswith(KESTREL))
+    assert datetime.fromisoformat(session_utc) < datetime.fromisoformat(kestrel_utc), "the session was not recorded before the change of Kestrel"
+    assert sum(1 for r in rec["records"].values() if r["LifeCycle"]["Stage"] == "Qualified") == 2, "the board does not show two Qualified deals"
+    assert "1 Qualified opportunity" in session_pages[sessions[0]], "the recorded answer does not say one Qualified deal"
+    later = (f"The agent answered at {webapp._when(session_utc).striptags()} that it sees one Qualified deal. "
+             f"Kestrel Logistics was moved to Qualified later, in step 6. Its change is an event at {webapp._when(kestrel_utc).striptags()} (step 12), so the board now shows two.")
     steps = [
         ("Without a screen, you read the records as raw JSON", "step-01.html", "Without a screen, you read the records as raw JSON. AWS's guide names a default solution to use. The catalog lists none."),
         ("The same records as a board", "step-02.html", f"The same records as a board: {shown} deals, {approved_n} Approved, {ar} where AWS asked for changes. Open Kestrel Logistics."),
-        ("Open a deal and read AWS's review", "step-03.html", "AWS's review says Action Required and gives its comment. Press Approve to play the AWS side."),
-        ("The review turns Approved", "step-04.html", "The status turns Approved. Now press Ask for changes on the same deal."),
+        ("Open a deal and read AWS's review", "step-03.html", "AWS's review says Action Required and gives its comment. Press <a class=\"walk-jump\" href=\"#play-approve\">Approve</a> to play the AWS side."),
+        ("The review turns Approved", "step-04.html", "The status turns Approved. Now press <a class=\"walk-jump\" href=\"#play-action-required\">Ask for changes</a> on the same deal."),
         ("AWS refuses a change after Approved", "step-05.html", "Once approved, AWS refuses a change, and the screen shows its words."),
         ("Run the seed again", "step-06.html", "Run the seed again: nothing new is made, one approved deal moves on, and AWS's refusals print in its own words."),
         ("The board after the seed", "step-07.html", f"The board now: {shown2} deals, {approved2} Approved, {ar2} where AWS asked for changes. Committed and Launched stay empty: the catalog has no valid solution."),
@@ -227,14 +260,14 @@ def main(out: Path) -> int:
         ("The plugin for a coding tool", "step-13.html", "A short client lists the nine tools of the plugin, then reads the pipeline."),
         ("The contract page", "step-14.html", "The contract page keeps the last check that the agent still answers the way you rely on."),
         ("The outside check", "step-15.html", "We checked 7 answers against AWS: 5 matched, 2 refused with AWS's own text, 0 wrong."),
-        ("A recorded agent session", "step-16.html", "A recorded agent session, as the app shows it: your message on one side, the agent's answer on the other. No network and no AWS account."),
+        ("A recorded agent session", "step-16.html", "A recorded agent session, as the app shows it: your message on one side, the agent's answer on the other. No network and no AWS account. " + later),
     ]
     total = len(steps)
     nav_target = lambda i: steps[i][1] if 0 <= i < total else None
 
     def step(i: int, html: str) -> None:
         bar = walk_bar(i + 1, total, steps[i][2], nav_target(i - 1) or "index.html", nav_target(i + 1) or "index.html")
-        files[steps[i][1]] = put_bar(html, bar)
+        files[steps[i][1]] = put_bar(retitle(html, f"Step {i + 1} of {total}, Sandbox Window"), bar)
 
     play_note = "The walk through plays one deal. In the app, the Approve and Ask for changes buttons play the AWS review of any deal."
     # 1 raw json + solutions
@@ -247,11 +280,11 @@ def main(out: Path) -> int:
     step(1, localise(board_before, "step-02.html", "step-03.html"))
     # 3 Kestrel before: Approve is the next step
     h = localise(opp_before, "step-02.html")
-    h = re.sub(r'<form .*?</form>', '<p><a class="btn primary" href="step-04.html" data-testid="play-approve">Approve</a></p>', h, flags=re.S)
+    h = re.sub(r'<form .*?</form>', '<p><a class="btn primary" href="step-04.html" id="play-approve" data-testid="play-approve">Approve</a></p>', h, flags=re.S)
     step(2, h)
     # 4 approved: Ask for changes is the next step
     h = localise(approved, "step-02.html")
-    h = re.sub(r'<form .*?</form>', '<p><a class="btn" href="step-05.html" data-testid="play-action-required">Ask for changes</a></p>', h, flags=re.S)
+    h = re.sub(r'<form .*?</form>', '<p><a class="btn" href="step-05.html" id="play-action-required" data-testid="play-action-required">Ask for changes</a></p>', h, flags=re.S)
     step(3, h)
     # 5 refused
     h = drop_forms(localise(refused, "step-02.html"), "The review stays Approved.")
@@ -297,9 +330,11 @@ def main(out: Path) -> int:
     for name, html in menu.items():
         h = localise(html, "board.html")
         if name == "seed.html":
-            h = drop_forms(h, "In the app, this page has a button for each of these: seed, save and restore. The walk shows them in steps 6 and 8.")
+            h = seed_walk(h, term)
         if name == "events.html":
             h = no_poll(h)
+        if name == "about.html":
+            h = about_back(h)
         files[name] = put_bar(h, menu_bar())
     for oid, html in opps.items():
         files[f"o-{oid}.html"] = put_bar(drop_forms(localise(html, "board.html"), play_note), menu_bar())
@@ -307,7 +342,7 @@ def main(out: Path) -> int:
         files[f"sessions-{n}.html"] = put_bar(localise(html, "board.html"), menu_bar())
     # the sessions list, with links to the saved pages
     files["index.html"] = localise(env.get_template("intro.html").render(
-        product="Sandbox Window", catalog="Sandbox", nav=webapp.NAV, active=None, state=None, result=None, error=None,
+        product="Sandbox Window", title="A recorded walk through, Sandbox Window", catalog="Sandbox", nav=webapp.NAV, active=None, state=None, result=None, error=None,
         steps=[{"title": t, "file": f} for t, f, _ in steps]), "step-02.html")
 
     # ---- write the folder
@@ -319,8 +354,11 @@ def main(out: Path) -> int:
     (out / "static" / "app.css").write_text(css, encoding="utf-8")
     shutil.copy(src / "app.js", out / "static" / "app.js")
     shutil.copytree(src / "fonts", out / "static" / "fonts")
+    def unlink(html: str) -> str:
+        """A link to a deal with no page of its own in the walk is plain text (an event id with no recorded deal)."""
+        return re.sub(r'<a href="(o-O\d+\.html)"[^>]*>(.*?)</a>', lambda m: m.group(0) if m.group(1) in files else m.group(2), html, flags=re.S)
     for name, html in files.items():
-        text = redact.mask_text(html)
+        text = redact.mask_text(unlink(html))
         (out / name).write_text(text, encoding="utf-8", newline="\n")
     size = sum(p.stat().st_size for p in out.rglob("*") if p.is_file())
     print(f"wrote {len(files)} pages and {len(list((out / 'static').rglob('*.*')))} static files to {out} ({size:,} bytes)")

@@ -47,7 +47,7 @@ Masked summaries. Full files are in probes/out (not in git).
 - Right after `create_partner` made the Sandbox partner, a read of the selling API (`list_opportunities`) failed with `AccessDeniedException`, reason `INCOMPATIBLE_BENEFIT_AWS_PARTNER_STATE`: "This action requires an active AWS Partner benefit."
 - The same call 52 seconds later answered HTTP 200 with 0 opportunities.
 - So that reason is a short delay after a new partner is made, not a lasting block. The kit retries it for a short time after a partner is created.
-- The agent door's answer is JSON text inside one text block (`role`, `status`, `content`, `sessionId`). The first P3 run failed only because the probe did not unwrap it. The fixed probe passes: status `complete`, session id present, no `Mcp-Session-Id` header.
+- The Partner Central MCP server's answer is JSON text inside one text block (`role`, `status`, `content`, `sessionId`). The first P3 run failed only because the probe did not unwrap it. The fixed probe passes: status `complete`, session id present, no `Mcp-Session-Id` header.
 
 ## P04 opportunity life by API
 

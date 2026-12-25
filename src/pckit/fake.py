@@ -513,7 +513,7 @@ class _Sts(_Base):
 
 
 class FakeAgent:
-    """Plays scripted agent turns in order. Each turn is a raw `result` as the agent door sends it."""
+    """Plays scripted agent turns in order. Each turn is a raw `result` as the Partner Central MCP server sends it."""
 
     def __init__(self, turns: list[dict]):
         self.turns = list(turns)

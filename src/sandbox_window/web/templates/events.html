@@ -15,7 +15,7 @@
   <thead><tr><th>Time</th><th>What</th><th>Id</th></tr></thead>
   <tbody id="event-rows">
   {% for e in rows %}
-  <tr data-testid="event-row"><td>{{ e.utc | when }}</td><td>{{ e.detail_type | what }}</td><td class="mono">{{ e.identifier }}</td></tr>
+  <tr data-testid="event-row"><td>{{ e.utc | when }}</td><td>{{ e.detail_type | what }}</td><td class="mono">{% if e.identifier is deal_id %}<a href="/o/{{ e.identifier }}">{{ e.identifier }}</a>{% else %}{{ e.identifier }}{% endif %}</td></tr>
   {% endfor %}
   </tbody>
 </table></div>

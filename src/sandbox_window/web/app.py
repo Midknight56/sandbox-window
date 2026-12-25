@@ -1,6 +1,7 @@
 """The web screens. `sbw serve` binds 127.0.0.1 only; the host and the origin are checked on every request."""
 from __future__ import annotations
 
+import json
 import os
 import re
 from datetime import datetime, timedelta, timezone
@@ -28,6 +29,7 @@ NAV = (("board", "/", "Board"), ("invitations", "/invitations", "Invitations"), 
        ("revenue", "/revenue", "Revenue"), ("events", "/events", "Events"), ("sessions", "/sessions", "Sessions"),
        ("seed", "/seed", "Seed"), ("contract", "/contract", "Contract"), ("about", "/about", "About"))
 BOARD_CAP = 6          # cards a stage column shows before "show more"
+LIST_CAP = 8           # rows of the benefits list shown before "show more"
 WARMUP_TEXT = "The Sandbox is getting ready after a new partner was made. This page tries again by itself."
 
 
@@ -110,6 +112,7 @@ def _env(showcase: bool = False) -> Environment:
     env.filters["when"] = _when
     env.filters["what"] = _what
     env.filters["answer"] = richtext.render
+    env.tests["deal_id"] = lambda value: bool(re.fullmatch(r"O\d+", str(value or "")))     # an id that has a page of its own in the app
     return env
 
 
@@ -131,8 +134,11 @@ def create_app(ctx: Context, port: int = 8765, showcase: bool | None = None) -> 
 
     # ---- helpers
     def render(request: Request, template: str, active: str, status: int = 200, **values: Any) -> HTMLResponse:
+        label = next((name for key, _, name in NAV if key == active), None)
         page = {"product": "Sandbox Window", "catalog": ctx.settings.catalog, "nav": NAV, "active": active,
                 "state": None, "result": None, "error": None, **values}
+        page.setdefault("title", None)
+        page["title"] = page["title"] or (f"{label}, {page['product']}" if label else page["product"])   # every page has a title of its own
         if page["state"] and page["state"]["kind"] == "error":     # a read failed: show its words in the error box
             page["error"] = page["error"] or page["state"]["text"]
             page["state"] = None
@@ -203,7 +209,7 @@ def create_app(ctx: Context, port: int = 8765, showcase: bool | None = None) -> 
             summary, _ = guarded(lambda: selling.aws_summary(ctx.settings, identifier, client=ctx.selling), {})
         if state and state["kind"] == "error" and status == 200:
             status = 404 if "ResourceNotFoundException" in state["text"] else 502
-        return render(request, "opportunity.html", "board", status=status, identifier=identifier,
+        return render(request, "opportunity.html", "board", status=status, identifier=identifier, title=f"Opportunity {identifier}, Sandbox Window",
                       record=data.plain(record) if record else None, summary=data.plain(summary or {}),
                       state=state if (state and state["kind"] == "warmup") else None,
                       error=error or (state["text"] if state and state["kind"] == "error" else None), result=result,
@@ -246,7 +252,7 @@ def create_app(ctx: Context, port: int = 8765, showcase: bool | None = None) -> 
         view, state = guarded(lambda: {"benefits": data.plain(list(benefits.list_benefits(ctx.settings, client=ctx.benefits))),
                                        "applications": data.plain(list(benefits.list_applications(ctx.settings, client=ctx.benefits)))},
                               {"benefits": [], "applications": []})
-        return render(request, "benefits.html", "benefits", view=view, state=state)
+        return render(request, "benefits.html", "benefits", view=view, state=state, cap=LIST_CAP)
 
     @app.get("/revenue", response_class=HTMLResponse)
     def revenue_page(request: Request):
@@ -284,9 +290,18 @@ def create_app(ctx: Context, port: int = 8765, showcase: bool | None = None) -> 
     def session_names() -> list[str]:
         return sorted(p.stem for p in ctx.sessions_dir.glob("*.jsonl")) if ctx.sessions_dir.exists() else []
 
+    def recorded_at(name: str) -> str | None:
+        """When a recording was made: the time of its first line (the file says it, so the page does)."""
+        try:
+            with (ctx.sessions_dir / f"{name}.jsonl").open(encoding="utf-8") as handle:
+                return json.loads(handle.readline()).get("utc")
+        except (OSError, ValueError, AttributeError):
+            return None
+
     @app.get("/sessions", response_class=HTMLResponse)
     def sessions(request: Request):
-        return render(request, "sessions.html", "sessions", names=session_names())
+        names = session_names()
+        return render(request, "sessions.html", "sessions", names=names, entries=[{"name": n, "utc": recorded_at(n)} for n in names])
 
     @app.get("/sessions/{name}", response_class=HTMLResponse)
     def session(request: Request, name: str):
@@ -294,7 +309,7 @@ def create_app(ctx: Context, port: int = 8765, showcase: bool | None = None) -> 
             return render(request, "sessions.html", "sessions", status=404, names=session_names(),
                           error=f"No recording named {name}.")
         items = data.plain(replay_export._timeline(ctx.sessions_dir / f"{name}.jsonl"))
-        return render(request, "session.html", "sessions", name=name, items=items)
+        return render(request, "session.html", "sessions", name=name, items=items, recorded=recorded_at(name), title=f"Recording {name}, Sandbox Window")
 
     # ---- seed and snapshots
     def seed_page(request: Request, status: int = 200, report: str | None = None, error: str | None = None, result: dict | None = None):

@@ -31,10 +31,23 @@
 
   document.addEventListener("submit", function () { working.hidden = false; });
 
+  var cameFrom = false;
+  try {
+    var last = window.sessionStorage.getItem("sbw-last");
+    cameFrom = !!last && last !== window.location.href;
+    window.sessionStorage.setItem("sbw-last", window.location.href);
+  } catch (error) { cameFrom = false; }
+
   document.addEventListener("click", function (event) {
+    var back = event.target.closest("[data-back]");
+    if (back && cameFrom) {      // a Back link goes back to where the reader came from; opened alone, its address leads to the start
+      event.preventDefault();
+      window.history.back();
+      return;
+    }
     var more = event.target.closest("[data-more]");
     if (!more) { return; }
-    var column = more.closest(".stage");
+    var column = more.closest(".stage, [data-fold]");
     Array.prototype.forEach.call(column.querySelectorAll(".extra"), function (card) { card.hidden = false; });
     more.hidden = true;
   });

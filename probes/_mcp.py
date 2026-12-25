@@ -1,4 +1,4 @@
-"""Signed calls to the Partner Central agent door (MCP over HTTPS) for the probes."""
+"""Signed calls to the Partner Central MCP server (over HTTPS) for the probes."""
 from __future__ import annotations
 
 import json

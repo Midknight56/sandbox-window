@@ -1,6 +1,6 @@
 A partner team that follows the AWS developer guide for the Sandbox meets two limits on day one. The guide page ["Testing in a sandbox for the Selling API"](https://docs.aws.amazon.com/partner-central/latest/developer-guide/testing-sandbox.html) says: “Use the default solution "S-1234567" for testing the AssociateOpportunity action.” On 22 Dec 2026 the real Sandbox refused that id with its own words, “added to the opportunity is not Valid”, and ListSolutions returned 0 solutions, so 0 test deals could reach the Committed or Launched stage ([probe results](https://github.com/Midknight56/sandbox-window/blob/main/docs/PROBE-RESULTS.md)). The guide page ["Testing in a sandbox"](https://docs.aws.amazon.com/partner-central/latest/developer-guide/testing.html) also says: “AWS does not provide a user interface to the sandbox environment.” It adds that AWS refreshes the sandbox data once per year, so the Sandbox has 1 refresh a year and 0 screens from AWS.
 
-Sandbox Window is for the people who build on the Partner Central APIs and the Partner Central agent, such as a partner's integration developer. It gives the Sandbox a screen, a reset and an AWS side you can play. You seed invented customers into the Sandbox from a file, so a lost pipeline is one command to rebuild. You see the pipeline on a board. You play the AWS review yourself, watch the change arrive, save a copy and put it back, and ask the Partner Central agent a question. Through `sbw` and the plugin, every write the agent asks for waits for a named person's yes.
+Sandbox Window is for the people who build on the Partner Central APIs and the Partner Central agent, such as a partner's integration developer. It gives the Sandbox a board, 1 command that puts your deals back, and an AWS side you can play. You seed invented customers into the Sandbox from a file, so a lost pipeline is one command to rebuild. You see the pipeline on a board. You play the AWS review yourself, watch the change arrive, save a copy and put it back, and ask the Partner Central agent a question. Through `sbw` and the plugin, every write the agent asks for waits for a named person's yes.
 
 It fits the theme because it brings Partner Central into the tools a team already uses: a web screen, a command line, and a plugin (an MCP server, nine tools) for a coding tool. It is for Track 4, Community Connectors, under the Apache 2.0 licence. It uses the Partner Central agent through the Partner Central MCP server, and the Partner Central APIs: Selling (opportunities), Benefits, Account and Revenue Measurement.
 
@@ -14,23 +14,23 @@ It fits the theme because it brings Partner Central into the tools a team alread
 
 **Innovation/Idea.** AWS gives no screen and no AWS side in the Sandbox. This tool plays the AWS review, so a partner can see an opportunity go from Pending Submission to Approved ([play.py](https://github.com/Midknight56/sandbox-window/blob/main/src/sandbox_window/play.py)). It saves and restores a pipeline ([snapshot.py](https://github.com/Midknight56/sandbox-window/blob/main/src/sandbox_window/snapshot.py)). It runs a contract check that tells you when the agent stops answering the way you rely on ([contract.py](https://github.com/Midknight56/sandbox-window/blob/main/src/sandbox_window/contract.py)). It turns a recorded agent session into a page that needs no network ([replay_export.py](https://github.com/Midknight56/sandbox-window/blob/main/src/sandbox_window/replay_export.py)). We did not compare it with other projects.
 
-**Presentation.** The board below was read from the real Sandbox on 22 Dec 2026, with Committed and Launched empty because the Sandbox has no valid solution (a [phone width picture](https://github.com/Midknight56/sandbox-window/blob/main/docs/pictures/board-phone.png) is in the repo too). Two diagrams are in the repo: [architecture](https://github.com/Midknight56/sandbox-window/blob/main/docs/pictures/architecture.png) and the [flow with three approval points](https://github.com/Midknight56/sandbox-window/blob/main/docs/pictures/flow.png); their sources are [architecture.mmd](https://github.com/Midknight56/sandbox-window/blob/main/docs/diagrams/architecture.mmd) and [flow.mmd](https://github.com/Midknight56/sandbox-window/blob/main/docs/diagrams/flow.mmd).
+**Presentation.** The board below was read from the real Sandbox on 22 Dec 2026, with Committed and Launched empty because the Sandbox has no valid solution (a [phone width picture](https://github.com/Midknight56/sandbox-window/blob/main/docs/pictures/board-phone.png) is in the repo too). Two diagrams are in the repo: [architecture](https://github.com/Midknight56/sandbox-window/blob/main/docs/pictures/architecture.png) and the [flow with three approval points](https://github.com/Midknight56/sandbox-window/blob/main/docs/pictures/flow.png); their sources are [architecture.svg](https://github.com/Midknight56/sandbox-window/blob/main/docs/diagrams/architecture.svg) and [flow.svg](https://github.com/Midknight56/sandbox-window/blob/main/docs/diagrams/flow.svg).
 
 ![The Sandbox Window board, read from the real Sandbox on 22 Dec 2026](docs/pictures/board.png)
 
 The picture above is the board as it was on 22 Dec 2026.
 
-Film (2:52, with voice and captions): https://www.youtube.com/watch?v=VNwrQWuIYD0
+Film (2:52, with voice and captions): https://www.youtube.com/watch?v=0q4lllmw3FQ
 
 Try it in a browser with no AWS account (a recorded walk through, no login): https://sandbox-window-walk.pages.dev/
 
-The walk is built from saved real answers: 38 reads of the real Sandbox from 22 Dec 2026, the words the real commands printed in the first film run (22 Dec 2026), and 2 saved agent sessions. The app's in memory copy plays them back, so the page sends nothing anywhere.
+The walk is built from saved real answers of 22 and 23 Dec 2026 (UTC): 38 reads of the real Sandbox, the words the real commands printed in the first film run, and 2 saved agent sessions. The app's in memory copy plays them back, so the page sends nothing anywhere.
 
 What the Sandbox does not allow: the stages Committed and Launched need a valid solution, and this Sandbox has none (`S-1234567` was refused). The seed stops there and prints the Sandbox's own words. Revenue entries need a Launched opportunity, so they are not shown working.
 
 ## What runs on real data in the film
 
-Everything in the film ran live on the real Sandbox catalog on 23 Dec 2026. The outside check prints the saved results of 22 Dec. Nothing is a mock up. The commands in the film ran for real, and each answer ends with the time it took. `sbw decide` is shown with `<approval id>` in place of the real id. The film shows each command in a plain terminal window, the way it looks on your PC. The app itself has no terminal screen.
+Everything in the film ran live on the real Sandbox catalog on 23 Dec 2026. The outside check prints the saved results of 22 Dec. Nothing is a mock up. The commands in the film ran for real, and each answer ends with the time it took. `sbw decide` is shown with the real approval id of that run. The film shows each command in a plain terminal window, the way it looks on your PC. The app itself has no terminal screen.
 
 | Part of the film | What ran | Real data |
 | --- | --- | --- |
@@ -101,7 +101,7 @@ The kit only writes to the `Sandbox` catalog. Account numbers are masked on the 
 
 ## Sandbox Window
 
-`sbw` gives the Sandbox a screen, a reset and an AWS side you can play.
+`sbw` gives the Sandbox a board, 1 command that puts your deals back, and an AWS side you can play.
 
 | Command | What it does |
 | --- | --- |

@@ -1,5 +1,5 @@
 {
- "note": "Text printed by the real commands during the film run of 22 Dec 2026, copied from the recorded film. Times are the time each command took. Agent session ids are shortened. The data folder in the saved file path is left out.",
+ "note": "Text printed by the real commands during the film run of 22 and 23 Dec 2026 (UTC), copied from the recorded film. Times are the time each command took. Agent session ids are shortened. The data folder in the saved file path is left out.",
  "solutions": {
   "command": "sbw list solutions",
   "took": "0.8 s",

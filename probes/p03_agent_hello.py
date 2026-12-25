@@ -1,4 +1,4 @@
-"""P3: say hello to the agent door. Saves serverInfo, every header and both tool schemas."""
+"""P3: say hello to the Partner Central MCP server. Saves serverInfo, every header and both tool schemas."""
 import sys
 
 import _mcp

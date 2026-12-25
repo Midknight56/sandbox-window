@@ -12,9 +12,12 @@
 {% block aws %}
 <h3>On offer</h3>
 {% if view.benefits %}
+<div data-fold>
 <ul class="plain" data-testid="benefits">
-  {% for row in view.benefits %}<li class="row" data-testid="benefit-row"><strong>{{ row.Name or row.Id }}</strong> <span class="badge">{{ row.Status }}</span></li>{% endfor %}
+  {% for row in view.benefits %}<li class="row{% if loop.index > cap %} extra{% endif %}" data-testid="benefit-row"{% if loop.index > cap %} hidden{% endif %}><strong>{{ row.Name or row.Id }}</strong> <span class="badge">{{ row.Status }}</span></li>{% endfor %}
 </ul>
+{% if view.benefits | length > cap %}<button type="button" class="btn more" data-more data-testid="more-benefits">Show {{ view.benefits | length - cap }} more</button>{% endif %}
+</div>
 {% else %}
 <p class="empty">No benefits listed.</p>
 {% endif %}

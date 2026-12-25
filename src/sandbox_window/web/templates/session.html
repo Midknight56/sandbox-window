@@ -3,6 +3,7 @@
 {% block you %}
 <p><a class="btn" href="/sessions" data-testid="back">All recordings</a></p>
 <h3>{{ name }}</h3>
+{% if recorded %}<p class="count" data-testid="recorded">Recorded {{ recorded | when }}</p>{% endif %}
 {% for item in items if item.side == "you" %}
 <div class="msg" data-testid="you-item">{% if item.kind == "decision" %}Decision: {{ item.decision }}{% if item.message %} ({{ item.message }}){% endif %}{% elif item.kind == "document" %}File: {{ item.filename }}{% else %}{{ item.text | pieces }}{% endif %}</div>
 {% else %}<p class="empty">Nothing sent.</p>{% endfor %}

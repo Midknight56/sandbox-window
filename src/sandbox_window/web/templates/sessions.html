@@ -7,7 +7,7 @@
 <h3>Recordings</h3>
 {% if names %}
 <ul class="plain" data-testid="sessions">
-  {% for n in names %}<li><a class="btn" href="/sessions/{{ n }}" data-testid="session-{{ n }}">{{ n }}</a></li>{% endfor %}
+  {% for e in entries %}<li><a class="btn" href="/sessions/{{ e.name }}" data-testid="session-{{ e.name }}">{{ e.name }}</a>{% if e.utc %} <span class="count" data-testid="recorded-{{ e.name }}">Recorded {{ e.utc | when }}</span>{% endif %}</li>{% endfor %}
 </ul>
 {% else %}
 <p class="empty" data-testid="empty-sessions">No recordings yet.</p>

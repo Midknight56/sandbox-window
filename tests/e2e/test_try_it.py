@@ -69,6 +69,9 @@ def test_every_page_of_the_folder_opens_with_no_request_out_and_no_dead_link(tab
         for h in hrefs:
             assert not h.startswith(("http", "//", "/")), f"{name}: {h}"
             target = h.split("#")[0]
+            if not target:                       # a jump inside the page: its target must be there
+                assert page.locator(f'[id="{h[1:]}"]').count() == 1, f"{name}: the jump {h} has no target"
+                continue
             assert (folder / target).is_file(), f"{name}: dead link {h}"
             queue.append(target)
         buttons = page.evaluate("Array.from(document.querySelectorAll('button:not([hidden])')).map(b => b.dataset.more !== undefined ? 'more' : (b.type + ':' + b.textContent.trim()))")
@@ -158,3 +161,41 @@ def test_the_replay_page_formats_an_answer_exactly_like_the_app(browser, tmp_pat
     page.close()
     assert len(got) == len(samples)
     assert got == want
+
+
+@pytest.mark.parametrize("step, label, target", [("step-03.html", "Approve", "play-approve"), ("step-04.html", "Ask for changes", "play-action-required")])
+def test_on_a_phone_the_banner_link_brings_the_named_button_into_view(tab, step, label, target):
+    """The banner says which button to press. At 390 x 844 the button is below the screen: the name in the banner is a link that jumps to it."""
+    if tab["name"] != "phone":
+        pytest.skip("phone only")
+    page = tab["page"]
+    open_(tab, step)
+    button = page.locator(f'[data-testid="{target}"]')
+    before = button.bounding_box()
+    assert before["y"] + before["height"] > 844, "the button is already in view: this test does not prove the jump"
+    page.locator(".walk-jump").click()
+    page.wait_for_timeout(300)
+    box = button.bounding_box()
+    bar = page.locator('[data-testid="walk"]').bounding_box()
+    assert 0 <= box["y"] and box["y"] + box["height"] <= 844, box
+    assert box["y"] >= bar["y"] + bar["height"] - 1 or bar["y"] + bar["height"] < 0 or bar["y"] < 0, "the sticky banner covers the button"
+    assert page.locator(".walk-jump").inner_text() == label
+
+
+def test_the_about_back_link_goes_back_to_where_the_reader_came_from(tab):
+    page = tab["page"]
+    open_(tab, "step-03.html")
+    page.locator('[data-testid="nav-about"]').click()
+    page.wait_for_load_state("load")
+    assert page.url.endswith("about.html")
+    page.locator('[data-testid="back"]').click()
+    page.wait_for_load_state("load")
+    assert page.url.endswith("step-03.html"), page.url
+
+
+def test_opened_alone_the_about_back_link_leads_to_the_start(tab):
+    page = tab["page"]
+    open_(tab, "about.html")
+    page.locator('[data-testid="back"]').click()
+    page.wait_for_load_state("load")
+    assert page.url.endswith("index.html"), page.url

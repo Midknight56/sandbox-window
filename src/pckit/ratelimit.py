@@ -1,4 +1,4 @@
-"""A token bucket for the agent door limits."""
+"""A token bucket for the Partner Central MCP server limits."""
 from __future__ import annotations
 
 import threading
@@ -42,6 +42,6 @@ class TokenBucket:
             self._sleep(wait)
 
 
-# Limits from the agent door guide: sendMessage 2 a minute (burst 10), other calls 10 a minute (burst 20).
+# Limits from the Partner Central MCP server guide: sendMessage 2 a minute (burst 10), other calls 10 a minute (burst 20).
 AGENT_MESSAGES = TokenBucket(2, 10)
 AGENT_OTHER = TokenBucket(10, 20)

@@ -1,4 +1,4 @@
-"""A signed client for the Partner Central agent door (JSON-RPC over HTTPS)."""
+"""A signed client for the Partner Central MCP server (JSON-RPC over HTTPS)."""
 from __future__ import annotations
 
 import json

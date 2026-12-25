@@ -257,3 +257,8 @@ details { margin-bottom: var(--gap); } summary { cursor: pointer; padding: 8px 0
 .termwin-body .term { background: transparent; border-radius: 0; box-shadow: none; padding: 0; margin: 0 0 var(--gap); }
 .intro-steps { padding-left: 1.4em; }
 .intro-steps li { margin: 0 0 6px; }
+
+/* a list folded after its first rows (benefits): the same "Show n more" button as the board */
+[data-fold] > .more { margin: var(--gap) 0 0; }
+.walk-text a { color: var(--mint); font-weight: 700; text-decoration: underline; }
+[id].btn { scroll-margin-top: 160px; }

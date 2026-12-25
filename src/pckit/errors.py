@@ -1,4 +1,4 @@
-"""Errors of the Partner Central agent door and of the kit."""
+"""Errors of the Partner Central MCP server and of the kit."""
 from __future__ import annotations
 
 from typing import Any
