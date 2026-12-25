@@ -215,7 +215,7 @@ def main(out: Path) -> int:
         ("Without a screen, you read the records as raw JSON", "step-01.html", "Without a screen, you read the records as raw JSON. AWS's guide names a default solution to use. The catalog lists none."),
         ("The same records as a board", "step-02.html", f"The same records as a board: {shown} deals, {approved_n} Approved, {ar} where AWS asked for changes. Open Kestrel Logistics."),
         ("Open a deal and read AWS's review", "step-03.html", "AWS's review says Action Required and gives its comment. Press Approve to play the AWS side."),
-        ("The review turns Approved", "step-04.html", "The status turns Approved. Now ask for changes, with a comment, on the same deal."),
+        ("The review turns Approved", "step-04.html", "The status turns Approved. Now press Ask for changes on the same deal."),
         ("AWS refuses a change after Approved", "step-05.html", "Once approved, AWS refuses a change, and the screen shows its words."),
         ("Run the seed again", "step-06.html", "Run the seed again: nothing new is made, one approved deal moves on, and AWS's refusals print in its own words."),
         ("The board after the seed", "step-07.html", f"The board now: {shown2} deals, {approved2} Approved, {ar2} where AWS asked for changes. Committed and Launched stay empty: the catalog has no valid solution."),
