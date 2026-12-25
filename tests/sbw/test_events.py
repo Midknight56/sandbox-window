@@ -85,13 +85,13 @@ def test_collect_stores_events_for_the_page(ctx, now):
     assert ctx.store.events()[0]["catalog"] == "Sandbox"
 
 
-# real event details seen on the queue, 22 Dec 2026
+# the shapes of the engagement events seen on the queue, with invented ids
 def test_identifier_from_the_real_engagement_events(settings):
     cases = {
-        "Engagement Member Added": ({"engagement": {"id": "eng-1elu6gkzfbi3mr"}, "engagementMember": {"accountId": "111122223333"}}, "eng-1elu6gkzfbi3mr"),
-        "Engagement Resource Snapshot Created": ({"resourceSnapshot": {"arn": "arn:x", "engagementId": "eng-z0xx91k4frmukh", "resourceId": "O16579704"}}, "O16579704"),
-        "Engagement Invitation Created": ({"engagementInvitation": {"arn": "arn:y", "id": "engi-0nxsvv0txligh", "engagementId": "eng-cqczc2v4fnr794"}}, "engi-0nxsvv0txligh"),
-        "Engagement Created": ({"engagement": {"engagementArn": "arn:z", "engagementId": "eng-erqau142s30ye6"}}, "eng-erqau142s30ye6"),
+        "Engagement Member Added": ({"engagement": {"id": "eng-1aaaa1bbbb2ccc"}, "engagementMember": {"accountId": "111122223333"}}, "eng-1aaaa1bbbb2ccc"),
+        "Engagement Resource Snapshot Created": ({"resourceSnapshot": {"arn": "arn:x", "engagementId": "eng-2dddd3eeee4fff", "resourceId": "O10000004"}}, "O10000004"),
+        "Engagement Invitation Created": ({"engagementInvitation": {"arn": "arn:y", "id": "engi-3ggggg4hhhhh5", "engagementId": "eng-4iiii5jjjj6kkk"}}, "engi-3ggggg4hhhhh5"),
+        "Engagement Created": ({"engagement": {"engagementArn": "arn:z", "engagementId": "eng-5llll6mmmm7nnn"}}, "eng-5llll6mmmm7nnn"),
     }
     for detail_type, (detail, expected) in cases.items():
         body = {"detail-type": detail_type, "time": "2026-12-22T12:00:00Z", "detail": {"catalog": "Sandbox", "schemaVersion": "1", **detail}}

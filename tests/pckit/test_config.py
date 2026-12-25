@@ -5,8 +5,7 @@ import pytest
 from pckit import config
 
 
-def test_defaults(tmp_path, monkeypatch):
-    monkeypatch.setattr(config, "DEFAULT_KEY_FILE", tmp_path / "missing.json")
+def test_defaults(tmp_path):
     s = config.load_settings("App", env={"PCKIT_DATA_DIR": str(tmp_path / "d")})
     assert s.catalog == "Sandbox"
     assert s.region == "us-east-1"
@@ -30,16 +29,18 @@ def test_default_data_dir_name(tmp_path, monkeypatch):
     assert (tmp_path / ".pckit").is_dir()
 
 
-def test_default_key_file_used_when_it_exists(tmp_path, monkeypatch):
-    key = tmp_path / "key.json"
-    key.write_text("{}")
-    monkeypatch.setattr(config, "DEFAULT_KEY_FILE", key)
+def test_a_key_file_in_the_home_folder_is_never_picked_up(tmp_path, monkeypatch):
+    """The key comes only from the environment, never from a path that only one PC has."""
+    home = tmp_path / "home"
+    (home / ".keys").mkdir(parents=True)
+    (home / ".keys" / "some-key.json").write_text("{}")
+    monkeypatch.setattr(Path, "home", classmethod(lambda cls: home))
     s = config.load_settings("App", env={"PCKIT_DATA_DIR": str(tmp_path / "d")})
-    assert s.key_file == key
+    assert s.key_file is None
+    assert not hasattr(config, "DEFAULT_KEY_FILE")
 
 
-def test_env_key_file_wins(tmp_path, monkeypatch):
-    monkeypatch.setattr(config, "DEFAULT_KEY_FILE", tmp_path / "default.json")
+def test_env_key_file_wins(tmp_path):
     s = config.load_settings("App", env={"PCKIT_KEY_FILE": str(tmp_path / "mine.json"),
                                          "PCKIT_DATA_DIR": str(tmp_path / "d")})
     assert s.key_file == tmp_path / "mine.json"

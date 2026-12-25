@@ -4,12 +4,14 @@
     python tools/gate.py --only unit
     python tools/gate.py --no-live
 
-The whole gate refuses to start while a game runs (single steps with --only are allowed: they use no window).
 The end to end step needs 8 GB of free memory and runs headless.
+The live smoke runs only when PCKIT_KEY_FILE names a key file.
+Set PCKIT_GATE_WAIT_FOR_GAME=yes to make the whole gate wait while a game runs (a rule for a shared gaming PC).
 """
 import argparse
 import ctypes
 import json
+import os
 import subprocess
 import sys
 import time
@@ -17,7 +19,6 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 PY = sys.executable
-DEFAULT_KEY_FILE = Path.home() / ".keys" / "partner-sandbox-key.json"
 MIN_FREE_GB = 8
 
 STEPS = [
@@ -76,8 +77,9 @@ def _masked(text: str) -> str:
     return redact.mask_text(text)
 
 
-def live_allowed(key_file: Path = DEFAULT_KEY_FILE) -> bool:
-    return Path(key_file).exists()
+def live_allowed() -> bool:
+    named = os.environ.get("PCKIT_KEY_FILE")
+    return bool(named) and Path(named).exists()
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -90,7 +92,7 @@ def main(argv: list[str] | None = None) -> int:
     if not steps:
         print(f"No step named {args.only!r}.")
         return 2
-    if not args.only:
+    if not args.only and os.environ.get("PCKIT_GATE_WAIT_FOR_GAME") == "yes":
         game = running_game(process_list())
         if game:
             print(f"A game is running ({game}). The whole gate waits. Run a single step with --only, or try again later.")

@@ -30,7 +30,11 @@ _ACCOUNT_CACHE: dict = {}
 def session(settings: Settings) -> boto3.Session:
     """A session from the key file, else from the profile. The key file is read, never printed."""
     if settings.key_file is not None:
-        data = json.loads(Path(settings.key_file).read_text(encoding="utf-8"))
+        try:
+            data = json.loads(Path(settings.key_file).read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            raise ValueError(f"The key file {settings.key_file} cannot be read as JSON. Set PCKIT_KEY_FILE to a JSON file "
+                             "with aws_access_key_id and aws_secret_access_key.") from None
         missing = [n for n in ("aws_access_key_id", "aws_secret_access_key") if not data.get(n)]
         if missing:
             raise ValueError(f"Key file lacks: {', '.join(missing)}")
@@ -39,7 +43,8 @@ def session(settings: Settings) -> boto3.Session:
                              region_name=data.get("region") or settings.region)
     if settings.profile:
         return boto3.Session(profile_name=settings.profile, region_name=settings.region)
-    raise ValueError("No key file and no profile are set.")
+    raise ValueError("No AWS key is set. Set PCKIT_KEY_FILE to a JSON file with aws_access_key_id and aws_secret_access_key, "
+                     "or set PCKIT_PROFILE to an AWS profile.")
 
 
 def client(settings: Settings, service: str, region: str | None = None, session: boto3.Session | None = None,

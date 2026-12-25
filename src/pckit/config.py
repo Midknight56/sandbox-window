@@ -6,7 +6,6 @@ from collections.abc import Mapping
 from dataclasses import dataclass
 from pathlib import Path
 
-DEFAULT_KEY_FILE = Path.home() / ".keys" / "partner-sandbox-key.json"
 CATALOGS = ("Sandbox", "AWS")
 
 
@@ -29,11 +28,8 @@ def load_settings(source_product: str, env: Mapping[str, str] | None = None) -> 
     catalog = env.get("PCKIT_CATALOG", "Sandbox")
     if catalog not in CATALOGS:
         raise ValueError(f"PCKIT_CATALOG must be one of {CATALOGS}, got {catalog!r}")
-    key_env = env.get("PCKIT_KEY_FILE")
-    if key_env:
-        key_file: Path | None = Path(key_env)
-    else:
-        key_file = DEFAULT_KEY_FILE if DEFAULT_KEY_FILE.exists() else None
+    key_env = env.get("PCKIT_KEY_FILE")   # the key file comes only from the environment, never from a fixed path
+    key_file: Path | None = Path(key_env) if key_env else None
     data_dir = Path(env.get("PCKIT_DATA_DIR", ".pckit"))
     data_dir.mkdir(parents=True, exist_ok=True)
     return Settings(key_file=key_file, profile=env.get("PCKIT_PROFILE") or None, data_dir=data_dir,

@@ -1,4 +1,4 @@
-"""P13: what does the agent say about revenue measurement. Decides how the Day Seven steps are worded."""
+"""P13: what does the agent say about revenue measurement. Decides how the revenue steps of a tool are worded."""
 import sys
 
 import _mcp

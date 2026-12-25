@@ -27,6 +27,8 @@ An Approved review cannot be changed back, so playing the approve is one way onl
 
 204 in all: ListOpportunities 15, ListSolutions 12, GetOpportunity 92, GetAwsOpportunitySummary 73, UpdateOpportunity 5 (1 approve, 1 refused, 3 in the seed), CreateOpportunity 1 (the seed's AWS referral attempt, which changes nothing), revenue list 2, invitations list 1, benefits list 1, agent messages 2. The plugin client starts its own process and made a few more reads.
 
+Calls and time for the commands the film shows, from the film server's own count: `sbw seed week-of-pipeline` 42 calls in 12.8 s, `sbw snapshot save film` 139 calls in 44.5 s, `sbw snapshot restore film` (dry run) 1 call in 0.4 s, `sbw ask` 1 call in 17.3 s, `sbw decide` 1 call in 9.0 s, `sbw events tail` 5 calls in 0.3 s.
+
 ## The files here
 
 `film/mcp_client.py` and `film/show_outside.py` are the two small scripts the film runs on screen. The recorder, the cut and the sound were made with a separate film tool kit and are not part of this product.

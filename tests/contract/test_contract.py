@@ -14,7 +14,7 @@ from pckit.agent_reply import parse_turn
 from pckit.fake import FakeAgent, FakePartnerCentral
 from tests.samples import create_body, launched, new_attribution, row, start
 
-LIVE = os.environ.get("PCKIT_CONTRACT_LIVE") == "yes" and config.DEFAULT_KEY_FILE.exists()
+LIVE = os.environ.get("PCKIT_CONTRACT_LIVE") == "yes" and bool(os.environ.get("PCKIT_KEY_FILE")) and Path(os.environ["PCKIT_KEY_FILE"]).exists()
 
 
 @pytest.fixture(params=["fake", pytest.param("live", marks=pytest.mark.skipif(not LIVE, reason="set PCKIT_CONTRACT_LIVE=yes and have a key file"))])

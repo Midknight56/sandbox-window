@@ -42,12 +42,12 @@ def test_approval_block_rejects_unknown_decision():
 
 def test_add_and_get_and_pending(tmp_path, now):
     s = store(tmp_path, now)
-    ids = s.add(turn(), "Day Seven", "O1", {"field": "NextSteps"})
+    ids = s.add(turn(), "Example App", "O1", {"field": "NextSteps"})
     assert len(ids) == 1
     row = s.get(ids[0])
-    assert row["state"] == "pending" and row["app"] == "Day Seven" and row["tool_use_id"] == "t1"
+    assert row["state"] == "pending" and row["app"] == "Example App" and row["tool_use_id"] == "t1"
     assert row["parameters"] == {"payload": {"Identifier": "O1"}} and row["summary"] == {"field": "NextSteps"}
-    assert [r["id"] for r in s.pending("Day Seven")] == ids
+    assert [r["id"] for r in s.pending("Example App")] == ids
     assert s.pending("Other") == []
 
 

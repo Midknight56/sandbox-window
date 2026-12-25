@@ -216,7 +216,7 @@ def main() -> int:
         save("launched-refusals", launch)
         lines.append("Launched was not accepted. Refusals saved. The first unresolved field needs a human choice.")
         verdict = "UNKNOWN"
-    probe.finish(verdict, decision="Went Live is built from launched-requirements.json.", key_lines=lines)
+    probe.finish(verdict, decision="a tool that launches deals would be built from launched-requirements.json.", key_lines=lines)
     return exit_code(verdict)
 
 

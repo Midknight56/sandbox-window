@@ -1,16 +1,16 @@
 A partner team that follows the AWS developer guide for the Sandbox meets two limits on day one. The guide page ["Testing in a sandbox for the Selling API"](https://docs.aws.amazon.com/partner-central/latest/developer-guide/testing-sandbox.html) says: “Use the default solution "S-1234567" for testing the AssociateOpportunity action.” On 22 Dec 2026 the real Sandbox refused that id with its own words, “added to the opportunity is not Valid”, and ListSolutions returned 0 solutions, so 0 test deals could reach the Committed or Launched stage ([probe results](https://github.com/Midknight56/sandbox-window/blob/main/docs/PROBE-RESULTS.md)). The guide page ["Testing in a sandbox"](https://docs.aws.amazon.com/partner-central/latest/developer-guide/testing.html) also says: “AWS does not provide a user interface to the sandbox environment.” It adds that AWS refreshes the sandbox data once per year, so the Sandbox has 1 refresh a year and 0 screens from AWS.
 
-Sandbox Window is for the people who build on the Partner Central APIs and the Partner Central agent, such as a partner's integration developer. It gives the Sandbox a screen, a reset and an AWS side you can play. You seed invented customers into the Sandbox from a file, so a lost pipeline is one command to rebuild. You see the pipeline on a board. You play the AWS review yourself, watch the change arrive, save a copy and put it back, and ask the Partner Central agent a question. Every write the agent wants to make waits for a named person's yes.
+Sandbox Window is for the people who build on the Partner Central APIs and the Partner Central agent, such as a partner's integration developer. It gives the Sandbox a screen, a reset and an AWS side you can play. You seed invented customers into the Sandbox from a file, so a lost pipeline is one command to rebuild. You see the pipeline on a board. You play the AWS review yourself, watch the change arrive, save a copy and put it back, and ask the Partner Central agent a question. Through `sbw` and the plugin, every write the agent asks for waits for a named person's yes.
 
 It fits the theme because it brings Partner Central into the tools a team already uses: a web screen, a command line, and a plugin (an MCP server, nine tools) for a coding tool. It is for Track 4, Community Connectors, under the Apache 2.0 licence. It uses the Partner Central agent through the Partner Central MCP server, and the Partner Central APIs: Selling (opportunities), Benefits, Account and Revenue Measurement.
 
 ## Judging criteria at a glance
 
-**Technological Implementation.** Every call goes through one kit, `pckit`. It signs the agent calls with SigV4 and reads the agent's reply, including the approval request ([mcp_client.py](https://github.com/Midknight56/sandbox-window/blob/main/src/pckit/mcp_client.py), [agent_reply.py](https://github.com/Midknight56/sandbox-window/blob/main/src/pckit/agent_reply.py)). A guard refuses any write to the live `AWS` catalog before a call is made ([guard.py](https://github.com/Midknight56/sandbox-window/blob/main/src/pckit/guard.py)). A write waits for a named person in a local store ([approvals.py](https://github.com/Midknight56/sandbox-window/blob/main/src/pckit/approvals.py)). The kit also holds an in memory Sandbox that follows the rules the real one showed us ([fake.py](https://github.com/Midknight56/sandbox-window/blob/main/src/pckit/fake.py)). On 22 Dec 2026 the 5 live contract cases ran once on the real Sandbox: 3 matched what the in memory Sandbox does, 2 stayed skipped with AWS's own refusal text (they need a Launched opportunity), and 0 were wrong. Then 2 of 2 replay pages matched the recorded real agent sessions they were made from, step by step, with 0 misses ([results-2026-12-22.json](https://github.com/Midknight56/sandbox-window/blob/main/docs/outside-check/results-2026-12-22.json), [outside_check.py](https://github.com/Midknight56/sandbox-window/blob/main/tools/outside_check.py)). Proof today: 733 tests pass with no live call (660 unit, 5 contract on the fake, 68 end to end in a headless browser), and 14 probes asked the real Sandbox real questions ([PROBE-RESULTS.md](https://github.com/Midknight56/sandbox-window/blob/main/docs/PROBE-RESULTS.md)).
+**Technological Implementation.** The screens, the command line and the plugin make their calls through one kit, `pckit` (the probes in `probes` keep their own small helpers). The kit signs the agent calls with SigV4 and reads the agent's reply, including the approval request ([mcp_client.py](https://github.com/Midknight56/sandbox-window/blob/main/src/pckit/mcp_client.py), [agent_reply.py](https://github.com/Midknight56/sandbox-window/blob/main/src/pckit/agent_reply.py)). A guard refuses a write to the live `AWS` catalog before a call is made, in the selling, revenue and account helpers and so in tidy ([guard.py](https://github.com/Midknight56/sandbox-window/blob/main/src/pckit/guard.py)). A write that the agent asks for waits for a named person in a local store ([approvals.py](https://github.com/Midknight56/sandbox-window/blob/main/src/pckit/approvals.py)). The kit also holds an in memory Sandbox that follows the rules the real one showed us ([fake.py](https://github.com/Midknight56/sandbox-window/blob/main/src/pckit/fake.py)). On 22 Dec 2026 the 5 live contract cases ran once on the real Sandbox: 3 matched what the in memory Sandbox does, 2 stayed skipped with AWS's own refusal text (they need a Launched opportunity), and 0 were wrong. Then 2 of 2 replay pages matched the recorded real agent sessions they were made from, step by step, with 0 misses ([results-2026-12-22.json](https://github.com/Midknight56/sandbox-window/blob/main/docs/outside-check/results-2026-12-22.json), [outside_check.py](https://github.com/Midknight56/sandbox-window/blob/main/tools/outside_check.py)). Proof today: 1,225 tests pass with no live call (725 unit, 5 contract on the fake, 495 end to end in a headless browser) and 40 are skipped (5 live contract cases that need a key, and 35 browser cases that belong to another screen size), and 14 probes asked the real Sandbox real questions ([PROBE-RESULTS.md](https://github.com/Midknight56/sandbox-window/blob/main/docs/PROBE-RESULTS.md)).
 
-**Design.** One product, not a proof of concept: 11 screens (board, opportunity, invitations, benefits, revenue, events, sessions, session, seed, contract, about), the same actions on a command line with 15 commands, and a plugin with 9 tools. The screens run at 3 sizes in the tests (1366 by 768, 1920 by 1080 and a 390 pixel phone), and a test fails on any console error, any sideways scroll and any text that spills out of its box ([conftest.py](https://github.com/Midknight56/sandbox-window/blob/main/tests/e2e/conftest.py), [app.py](https://github.com/Midknight56/sandbox-window/blob/main/src/sandbox_window/web/app.py)). Every 12 digit number shows as `1234••••5678`. Writes are one a second.
+**Design.** One product, not a proof of concept: 11 screens (board, opportunity, invitations, benefits, revenue, events, sessions, session, seed, contract, about), a command line with 15 commands, and a plugin with 9 tools. The screens run at 3 sizes in the tests (1366 by 768, 1920 by 1080 and a 390 pixel phone), and a test fails on a console error (a few expected 400 and 404 answers are allowed), on a sideways scroll at the phone size, and on text that spills out of its box or has a contrast under 4.5 to 1 ([conftest.py](https://github.com/Midknight56/sandbox-window/blob/main/tests/e2e/conftest.py), [app.py](https://github.com/Midknight56/sandbox-window/blob/main/src/sandbox_window/web/app.py)). Every 12 digit number shows as `1234••••5678` on the screens and in command output (the local data folder keeps the raw text). The seed, play, restore and tidy steps write at most once a second.
 
-**Potential Impact.** The audience is a partner's integration developer, and the problem is in AWS's own guide (the story above). Today the tool seeds 20 invented opportunities from 3 fixture files ([fixtures](https://github.com/Midknight56/sandbox-window/tree/main/fixtures)), and a test proves that a second seed creates nothing new. On the real Sandbox it closed 33 leftover test records in one run with 0 failures and said "Nothing to tidy" on the second run ([TEST-LOG.md](https://github.com/Midknight56/sandbox-window/blob/main/docs/TEST-LOG.md)). It also writes down every rule the Sandbox enforced, with AWS's own refusal text, so the next developer does not find them again ([PROBE-RESULTS.md](https://github.com/Midknight56/sandbox-window/blob/main/docs/PROBE-RESULTS.md)). We have not yet measured hours saved.
+**Potential Impact.** The audience is a partner's integration developer, and the problem is in AWS's own guide (the story above). Today the tool seeds 20 invented opportunities from 3 fixture files ([fixtures](https://github.com/Midknight56/sandbox-window/tree/main/fixtures)), and a test proves that a second seed creates nothing new. On the real Sandbox it closed 33 leftover test records in one run on 22 Dec 2026 with 0 failures and said "Nothing to tidy" on the second run ([PROBE-RESULTS.md](https://github.com/Midknight56/sandbox-window/blob/main/docs/PROBE-RESULTS.md); the command is tested in [test_tidy_cmd.py](https://github.com/Midknight56/sandbox-window/blob/main/tests/sbw/test_tidy_cmd.py)). It also writes down every rule we met in the Sandbox, with AWS's own refusal text, so the next developer does not find them again ([PROBE-RESULTS.md](https://github.com/Midknight56/sandbox-window/blob/main/docs/PROBE-RESULTS.md)). We have not yet measured hours saved.
 
 **Innovation/Idea.** AWS gives no screen and no AWS side in the Sandbox. This tool plays the AWS review, so a partner can see an opportunity go from Pending Submission to Approved ([play.py](https://github.com/Midknight56/sandbox-window/blob/main/src/sandbox_window/play.py)). It saves and restores a pipeline ([snapshot.py](https://github.com/Midknight56/sandbox-window/blob/main/src/sandbox_window/snapshot.py)). It runs a contract check that tells you when the agent stops answering the way you rely on ([contract.py](https://github.com/Midknight56/sandbox-window/blob/main/src/sandbox_window/contract.py)). It turns a recorded agent session into a page that needs no network ([replay_export.py](https://github.com/Midknight56/sandbox-window/blob/main/src/sandbox_window/replay_export.py)). We did not compare it with other projects.
 
@@ -23,6 +23,8 @@ The picture above is the board as it was on 22 Dec 2026.
 Film (2:52, with voice and captions): https://www.youtube.com/watch?v=VNwrQWuIYD0
 
 Try it in a browser with no AWS account (a recorded walk through, no login): https://sandbox-window-walk.pages.dev/
+
+The walk is built from saved real answers: 38 reads of the real Sandbox from 22 Dec 2026, the words the real commands printed in the first film run (22 Dec 2026), and 2 saved agent sessions. The app's in memory copy plays them back, so the page sends nothing anywhere.
 
 What the Sandbox does not allow: the stages Committed and Launched need a valid solution, and this Sandbox has none (`S-1234567` was refused). The seed stops there and prints the Sandbox's own words. Revenue entries need a Launched opportunity, so they are not shown working.
 
@@ -47,34 +49,30 @@ What the film does not show: any Committed or Launched card, any revenue entry, 
 
 ## Try it
 
-You need Python 3.12 or newer, and for the live steps an AWS key for an IAM user (a login made for programs) that may use the Partner Central APIs. Use the Sandbox catalog only.
+You need Python 3.12 or newer, and for the live steps an AWS key for an IAM user (a login made for programs) that may use the Partner Central APIs. Use the Sandbox catalog only. Steps 1 to 4 need no key and no network (step 1 downloads the packages). Steps 5 to 11 need the key.
 
-0. Want to see it first, with no key and no network? Run `python tools/build_try_it.py`, then open `try-it\index.html`. It is a recorded walk through of one real run, made from files. The hosted copy is at https://sandbox-window-walk.pages.dev/.
-1. Install: `python -m venv .venv`, then `.venv\Scripts\python -m pip install -e ".[dev]"`.
-2. Run the checks with no key and no network use: `.venv\Scripts\python tools\gate.py --no-live`. It runs lint, unit, contract on the fake and end to end.
-3. Point the tool at your key: set `PCKIT_KEY_FILE` to a JSON file with `aws_access_key_id` and `aws_secret_access_key`, or set `PCKIT_PROFILE` to an AWS profile.
-4. Check the four doctor tests: `sbw doctor`.
-5. Look at what the seed would do: `sbw seed week-of-pipeline --dry-run`. Then run it without `--dry-run`.
-6. Open the screens: `sbw serve`, then go to `http://127.0.0.1:8765`.
-7. Play the AWS side from the command line or the opportunity page: `sbw play approve <opportunity id>`, with an id from `sbw list opportunities`.
-8. Save a copy with `sbw snapshot save NAME`. A restore is a dry run until you add `--apply`.
-9. For a coding tool: copy `integrations/mcp-client/mcp.example.json` into your MCP client's settings and run `sbw mcp`.
+The commands below are for Windows (PowerShell). On macOS or Linux, write `.venv/bin/python` where you see `.venv\Scripts\python`, activate with `source .venv/bin/activate`, and use `/` in paths (`tools/gate.py`, `try-it/index.html`).
 
-The first AWS call after a new Sandbox partner is made can be refused for about a minute. The kit waits and tries again for up to 120 seconds.
+1. Install: `python -m venv .venv`, then `.venv\Scripts\python -m pip install -e ".[dev]"`. Then activate the environment (`.venv\Scripts\activate`) so that the `sbw` command is found in the steps below.
+2. Install the browser for the browser tests: `.venv\Scripts\python -m playwright install chromium`. The browser tests are skipped when less than 8 GB of memory is free.
+3. Run the checks with no key and no network use: `.venv\Scripts\python tools\gate.py --no-live`. It runs lint, unit, contract on the fake, end to end, and then the whole suite once more in one process, so it takes about ten minutes.
+4. Want to see it with no key and no network? Run `.venv\Scripts\python tools\build_try_it.py` (it needs step 1), then open `try-it\index.html`. It is the recorded walk through described above. The hosted copy is at https://sandbox-window-walk.pages.dev/.
+5. Point the tool at your key: set `PCKIT_KEY_FILE` to a JSON file with `aws_access_key_id` and `aws_secret_access_key`, or set `PCKIT_PROFILE` to an AWS profile. Without one of them `sbw doctor` says what is missing.
+6. Check the four doctor tests: `sbw doctor`.
+7. Look at what the seed would do: `sbw seed week-of-pipeline --dry-run`. Then run it without `--dry-run`.
+8. Open the screens: `sbw serve`, then go to `http://127.0.0.1:8765`.
+9. Play the AWS side from the command line or the opportunity page: `sbw play approve <opportunity id>`, with an id from `sbw list opportunities`.
+10. Save a copy with `sbw snapshot save NAME`. A restore is a dry run until you add `--apply`.
+11. For a coding tool: copy `integrations/mcp-client/mcp.example.json` into your MCP client's settings and run `sbw mcp`.
 
-## Set up
-
-```
-python -m venv .venv
-.venv\Scripts\python -m pip install -e ".[dev]"
-```
+The first AWS call after a new Sandbox partner is made can be refused for about a minute (52 seconds were seen). `sbw doctor` says so in words when it meets that refusal, and you try again. The kit can wait and retry for up to 120 seconds after `pckit.account.ensure_sandbox_partner` made the partner; probe P1 makes its partner another way, so it does not.
 
 ## What is in the kit
 
 | Part | What it does |
 | --- | --- |
 | `pckit.config` | Settings from the environment. Never reads or prints a key. |
-| `pckit.guard` | Refuses every write to the live `AWS` catalog. |
+| `pckit.guard` | Refuses a write to the live `AWS` catalog in the selling, revenue and account helpers. |
 | `pckit.aws` | Sessions and clients. Waits out the short delay after a new partner is made. |
 | `pckit.selling` | Opportunities, engagements, invitations, and Sandbox only helpers that play the AWS side. |
 | `pckit.revenue` | Revenue attributions and monthly allocations. |
@@ -91,7 +89,7 @@ python -m venv .venv
 .venv\Scripts\python -m pytest -q
 ```
 
-No test calls AWS. `tests\contract` also runs against the real Sandbox when a key file exists and `PCKIT_CONTRACT_LIVE=yes` is set.
+Run it after steps 1 and 2 above. No test calls AWS. `tests\contract` also runs against the real Sandbox when a key file exists and `PCKIT_CONTRACT_LIVE=yes` is set.
 
 ## Probes
 
@@ -132,7 +130,7 @@ a past target close date is refused on create; an AWS referral is made but never
 .venv\Scripts\python tools\gate.py
 ```
 
-Lint, unit, contract on the fake, end to end in a headless browser (three sizes), then a short run against the real Sandbox when a key file exists. The whole gate waits while a game runs.
+Lint, unit, contract on the fake, end to end in a headless browser (three sizes), the whole suite in one process, then a short run against the real Sandbox when `PCKIT_KEY_FILE` names a key file. Set `PCKIT_GATE_WAIT_FOR_GAME=yes` to make the whole gate wait while a game runs (a rule for a shared PC).
 
 ### Use it from a coding tool
 

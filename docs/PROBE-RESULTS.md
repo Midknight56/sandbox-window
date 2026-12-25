@@ -58,7 +58,7 @@ Masked summaries. Full files are in probes/out (not in git).
 - co-sell submit: ok
 - approval copy: ok
 - Launched was not accepted. Refusals saved. The first unresolved field needs a human choice.
-- Decision: Went Live is built from launched-requirements.json.
+- Decision: a tool that launches deals would be built from launched-requirements.json.
 
 ## P04 opportunity life by API
 
@@ -69,7 +69,7 @@ Masked summaries. Full files are in probes/out (not in git).
 - co-sell submit: ok
 - approval copy: ok
 - Launched was not accepted. Refusals saved. The first unresolved field needs a human choice.
-- Decision: Went Live is built from launched-requirements.json.
+- Decision: a tool that launches deals would be built from launched-requirements.json.
 
 ## P04 opportunity life by API
 
@@ -80,7 +80,7 @@ Masked summaries. Full files are in probes/out (not in git).
 - co-sell submit: ok
 - approval copy: ok
 - Launched was not accepted. Refusals saved. The first unresolved field needs a human choice.
-- Decision: Went Live is built from launched-requirements.json.
+- Decision: a tool that launches deals would be built from launched-requirements.json.
 
 ## P04 opportunity life by API
 
@@ -91,7 +91,7 @@ Masked summaries. Full files are in probes/out (not in git).
 - co-sell submit: ok
 - approval copy: ok
 - Launched was not accepted. Refusals saved. The first unresolved field needs a human choice.
-- Decision: Went Live is built from launched-requirements.json.
+- Decision: a tool that launches deals would be built from launched-requirements.json.
 
 ## P05 agent write and approval
 
@@ -236,3 +236,9 @@ Masked summaries. Full files are in probes/out (not in git).
 - **Order that works:** make at Prospect, send to AWS, set the review to Approved, then move the stage.
 - **The stage cannot change while the status is Action Required.** The review status cannot be changed once Approved. So an opportunity that AWS asked to change stays at its stage.
 - **Qualified, Technical Validation and Business Validation** work with no listed solution when the project has an `OtherSolutionDescription`. Without it the move is refused: "Associate atleast one solution OR include the OtherSolutionDescription". **Committed and Launched** need a valid solution.
+
+## Tidy on the real Sandbox (22 Dec 2026)
+
+- `sbw tidy` listed 33 leftover test records, `sbw tidy --yes` closed all 33 (review set to Approved, then stage Closed Lost with a reason) with 0 failures, and a second run said "Nothing to tidy".
+- Records in Pending Submission, Action Required and Approved all worked this way. The Sandbox has no call that deletes an opportunity, so a closed record keeps its identifier.
+- The command is tested on the in memory Sandbox in `tests/sbw/test_tidy_cmd.py` and `tests/pckit/test_tidy.py`.

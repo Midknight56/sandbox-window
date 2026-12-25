@@ -1,4 +1,5 @@
 import json
+from dataclasses import replace
 from datetime import timedelta
 
 import boto3
@@ -129,3 +130,17 @@ def test_other_errors_are_not_retried(settings, now):
     with pytest.raises(ClientError):
         aws.invoke(settings, fn, now=now, sleep=lambda s: None)
     assert len(tries) == 1
+
+
+def test_no_key_and_no_profile_says_in_words_what_to_set(settings):
+    with pytest.raises(ValueError) as caught:
+        aws.session(settings)
+    text = str(caught.value)
+    assert "PCKIT_KEY_FILE" in text and "PCKIT_PROFILE" in text
+
+
+def test_an_unreadable_key_file_names_the_file_not_the_content(settings, tmp_path):
+    missing = tmp_path / "nothing-here.json"
+    with pytest.raises(ValueError) as caught:
+        aws.session(replace(settings, key_file=missing))
+    assert str(missing) in str(caught.value)

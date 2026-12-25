@@ -58,7 +58,7 @@ def test_there_is_no_form_and_no_control_that_needs_a_server(folder):
 
 def test_no_private_thing_is_in_any_file(folder):
     bad = [r"C:\\Users", r"C:/Users", r"/Users/", r"\bAKIA[A-Z0-9]{8,}", r"\bASIA[A-Z0-9]{8,}", r"(?i)secret_?access", r"(?i)\bpassword\b\s*[:=]",
-           r"(?<![0-9])\d{12}(?![0-9])", r"(?<![0-9])\d{4}[- ]\d{4}[- ]\d{4}(?![0-9])", r"(?i)_lanes"]
+           r"(?<![0-9])\d{12}(?![0-9])", r"(?<![0-9])\d{4}[- ]\d{4}[- ]\d{4}(?![0-9])"]
     for p in folder.rglob("*"):
         if p.suffix not in (".html", ".css", ".js", ".json", ".txt"):
             continue

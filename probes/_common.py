@@ -18,7 +18,6 @@ HERE = Path(__file__).resolve().parent
 REPO = HERE.parent
 OUT_DIR = HERE / "out"
 RESULTS_FILE = REPO / "docs" / "PROBE-RESULTS.md"
-DEFAULT_KEY_FILE = Path.home() / ".keys" / "partner-sandbox-key.json"
 REGION = "us-east-1"
 SANDBOX = "Sandbox"
 AGENT_GAP_SECONDS = 35
@@ -74,7 +73,10 @@ def save(name: str, data: Any, out_dir: Path | None = None, now: datetime | None
 
 def load_key(path: Path | str | None = None) -> KeyFile:
     """Read the key file. Errors name the file or the missing field, never a value."""
-    path = Path(path or os.environ.get("PCKIT_KEY_FILE") or DEFAULT_KEY_FILE)
+    named = path or os.environ.get("PCKIT_KEY_FILE")
+    if not named:
+        raise KeyFileError("No key file is named. Set PCKIT_KEY_FILE to a JSON file with aws_access_key_id and aws_secret_access_key.")
+    path = Path(named)
     if not path.exists():
         raise KeyFileError(f"Key file not found: {path}")
     try:

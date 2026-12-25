@@ -35,6 +35,21 @@ def test_probe_stops_cleanly_without_a_key_file(name, tmp_path, monkeypatch, cap
     assert "key" in capsys.readouterr().out.lower()
 
 
+def test_a_probe_with_no_key_named_in_the_environment_says_what_to_set(tmp_path, monkeypatch, capsys):
+    """No fixed key path: a home folder that holds a key file is ignored."""
+    home = tmp_path / "home"
+    (home / ".keys").mkdir(parents=True)
+    (home / ".keys" / "some-key.json").write_text("{}")
+    monkeypatch.setattr(Path, "home", classmethod(lambda cls: home))
+    monkeypatch.delenv("PCKIT_KEY_FILE", raising=False)
+    monkeypatch.setattr(httpx, "post", lambda *a, **k: (_ for _ in ()).throw(AssertionError("network")))
+    module = importlib.import_module("p02_selling_read")
+    assert module.main() == 2
+    out = capsys.readouterr().out
+    assert "PCKIT_KEY_FILE" in out
+    assert not hasattr(importlib.import_module("_common"), "DEFAULT_KEY_FILE")
+
+
 @pytest.mark.parametrize("name", PROBES)
 def test_probe_has_a_docstring_and_main(name):
     module = importlib.import_module(name)
