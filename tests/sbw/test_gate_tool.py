@@ -62,8 +62,14 @@ def test_a_running_game_does_not_stop_the_gate_unless_the_environment_asks(monke
     assert "A game is running" in capsys.readouterr().out
 
 
-def test_memory_floor_is_eight_gb():
-    assert load().MIN_FREE_GB == 8
+def test_memory_floor_is_eight_gb(monkeypatch):
+    gate = load()
+    assert gate.MIN_FREE_GB == 8
+    monkeypatch.setattr(gate.sys, "platform", "darwin")
+    assert gate.free_gb() == float("inf")          # on another system no Windows call is made (the browser tests then run)
+    from tests.e2e import conftest
+    monkeypatch.setattr(conftest.sys, "platform", "darwin")
+    assert conftest.free_gb() == float("inf")
 
 
 def test_the_epic_overlay_helper_is_not_a_game():
