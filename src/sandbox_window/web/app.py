@@ -17,7 +17,7 @@ from markupsafe import Markup, escape
 from pckit import benefits, clock, redact, revenue, selling
 from pckit.errors import PcError
 
-from .. import contract, data, events, fixtures, play, replay_export, seed, snapshot, tidy
+from .. import contract, data, events, fixtures, play, replay_export, richtext, seed, snapshot, tidy
 from ..context import Context
 from ..errors_text import error_text, is_warmup
 
@@ -83,6 +83,7 @@ def _env(showcase: bool = False) -> Environment:
     env.filters["initials"] = _initials
     env.filters["dates"] = _dates
     env.filters["pieces"] = _pieces
+    env.filters["answer"] = richtext.render
     return env
 
 

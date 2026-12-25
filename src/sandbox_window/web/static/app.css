@@ -179,6 +179,14 @@ details { margin-bottom: var(--gap); } summary { cursor: pointer; padding: 8px 0
 .side-aws .table th, .side-aws .table td { border-bottom-color: var(--on-teal-line); }
 .table-scroll { max-width: 100%; overflow-x: auto; }
 .report { padding: 12px; background: var(--panel); border: 1px solid var(--edge); border-radius: var(--radius-small); }
+.answer .line { min-height: 1.2em; }
+.answer ul { margin: 4px 0; padding-left: 1.3em; }
+.answer strong { font-weight: 800; }
+.answer code { font-family: var(--mono); font-size: .92em; }
+.answer-table { border-collapse: collapse; width: 100%; margin: 6px 0; font-size: 13px; white-space: normal; }
+.answer-table th, .answer-table td { text-align: left; vertical-align: top; padding: 4px 6px; border-bottom: 1px solid var(--edge); overflow-wrap: break-word; }
+.side-aws .answer-table th, .side-aws .answer-table td { border-bottom-color: var(--on-teal-line); }
+.answer-table th { font-weight: 800; }
 .msg { padding: 8px 12px; margin-bottom: var(--gap); border: 1px solid var(--edge); border-radius: var(--radius); background: var(--panel); white-space: pre-wrap; overflow-wrap: break-word; }
 .card-warn { border-left: 5px solid var(--mint); }
 .play { margin-top: var(--gap); }

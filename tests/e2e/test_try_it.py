@@ -129,3 +129,32 @@ def test_the_offline_check_can_see_a_request_that_leaves(browser, tmp_path):
     page.wait_for_load_state("load")
     context.close()
     assert seen == ["https://example.invalid/x.png"]
+
+
+def test_the_replay_page_formats_an_answer_exactly_like_the_app(browser, tmp_path):
+    """The same small formatter in Python (the app) and in JavaScript (the replay page): the same DOM for every kind of answer."""
+    from pckit.cassette import Cassette
+    from pckit.fake import FakeAgent
+    from sandbox_window import replay_export, richtext
+    samples = [
+        "Opportunities are owned by another agent.\nYou have 1 Qualified opportunity:\n\n| Opp ID | Customer | Target Close Date | Expected Spend |\n|---|---|---|---|\n| O16579758 | Brightwater Cooperative | 2027-02-15 | $3,200 |",
+        "<script>alert(1)</script> <img src=x onerror=alert(1)> \"q\" 'r' javascript:alert(1) [x](javascript:alert(1))",
+        "| a | b |\n| 1 | 2 |",
+        "| a | b |\n|---|---|\n| 1 | 2 | 3 |",
+        "It is **done** for `O1` and **a-b/c:d**.\n- one\n- two **x**\n\nlast line",
+    ]
+    cassette = Cassette(tmp_path / "s.jsonl", "record")
+    for i, text in enumerate(samples):
+        ask = {"method": "tools/call", "params": {"name": "sendMessage", "arguments": {"content": [{"type": "text", "text": f"q{i}"}], "catalog": "Sandbox"}}}
+        cassette.record("mcp", "partnercentral-agents-mcp", "tools/call:sendMessage", ask, FakeAgent.complete_result(text))
+    out = tmp_path / "site"
+    replay_export.export(tmp_path / "s.jsonl", out)
+    page = browser.new_page()
+    page.goto((out / "index.html").as_uri())
+    page.locator('[data-testid="all"]').click()
+    got = page.evaluate("Array.from(document.querySelectorAll('#aws .answer')).map(e => e.outerHTML)")
+    want = page.evaluate("htmls => htmls.map(h => { const d = document.createElement('div'); d.innerHTML = h; return d.firstChild.outerHTML; })",
+                         [str(richtext.render(t)) for t in samples])
+    page.close()
+    assert len(got) == len(samples)
+    assert got == want
