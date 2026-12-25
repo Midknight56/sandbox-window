@@ -49,21 +49,21 @@ What the film does not show: any Committed or Launched card, any revenue entry, 
 
 ## Try it
 
-You need Python 3.12 or newer, and for the live steps an AWS key for an IAM user (a login made for programs) that may use the Partner Central APIs. Use the Sandbox catalog only. Steps 1 to 4 need no key and no network (step 1 downloads the packages). Steps 5 to 11 need the key.
+You need Python 3.12 or newer, and for the live steps an AWS key for an IAM user (a login made for programs) that may use the Partner Central APIs. Use the Sandbox catalog only. Steps 1 and 2 download packages and a browser. Steps 3 and 4 need no key and no network. Steps 5 to 11 need the key, except the dry run in step 7, which needs none.
 
 The commands below are for Windows (PowerShell). On macOS or Linux, write `.venv/bin/python` where you see `.venv\Scripts\python`, activate with `source .venv/bin/activate`, and use `/` in paths (`tools/gate.py`, `try-it/index.html`).
 
 1. Install: `python -m venv .venv`, then `.venv\Scripts\python -m pip install -e ".[dev]"`. Then activate the environment (`.venv\Scripts\activate`) so that the `sbw` command is found in the steps below.
-2. Install the browser for the browser tests: `.venv\Scripts\python -m playwright install chromium`. The browser tests are skipped when less than 8 GB of memory is free.
+2. Install the browser for the browser tests: `.venv\Scripts\python -m playwright install chromium`. A plain `pytest` skips the browser tests when less than 8 GB of memory is free. `tools/gate.py` does not skip them: it marks that step "waits" and ends with code 1, so free some memory and run it again.
 3. Run the checks with no key and no network use: `.venv\Scripts\python tools\gate.py --no-live`. It runs lint, unit, contract on the fake, end to end, and then the whole suite once more in one process, so it takes about ten minutes.
 4. Want to see it with no key and no network? Run `.venv\Scripts\python tools\build_try_it.py` (it needs step 1), then open `try-it\index.html`. It is the recorded walk through described above. The hosted copy is at https://sandbox-window-walk.pages.dev/.
 5. Point the tool at your key: set `PCKIT_KEY_FILE` to a JSON file with `aws_access_key_id` and `aws_secret_access_key`, or set `PCKIT_PROFILE` to an AWS profile. Without one of them `sbw doctor` says what is missing.
-6. Check the four doctor tests: `sbw doctor`.
+6. Check the four doctor tests: `sbw doctor`. On a new account it says "no Sandbox partner yet. Make one first." Make it once with `.venv\Scripts\python probes\p01_identity.py` (see Probes below), then wait a minute.
 7. Look at what the seed would do: `sbw seed week-of-pipeline --dry-run`. Then run it without `--dry-run`.
 8. Open the screens: `sbw serve`, then go to `http://127.0.0.1:8765`.
 9. Play the AWS side from the command line or the opportunity page: `sbw play approve <opportunity id>`, with an id from `sbw list opportunities`.
 10. Save a copy with `sbw snapshot save NAME`. A restore is a dry run until you add `--apply`.
-11. For a coding tool: copy `integrations/mcp-client/mcp.example.json` into your MCP client's settings and run `sbw mcp`.
+11. For a coding tool: copy `integrations/mcp-client/mcp.example.json` into your MCP client's settings and run `sbw mcp`. The example holds a Windows path; on macOS or Linux the command is `.venv/bin/sbw`. The client must also pass `PCKIT_KEY_FILE` or `PCKIT_PROFILE`: the `env` part of the example file is the best way.
 
 The first AWS call after a new Sandbox partner is made can be refused for about a minute (52 seconds were seen). `sbw doctor` says so in words when it meets that refusal, and you try again. The kit can wait and retry for up to 120 seconds after `pckit.account.ensure_sandbox_partner` made the partner; probe P1 makes its partner another way, so it does not.
 
@@ -97,7 +97,7 @@ Run it after steps 1 and 2 above. No test calls AWS. `tests\contract` also runs 
 
 ## Safety
 
-The kit only writes to the `Sandbox` catalog. Account numbers are masked before anything is saved or shown.
+The kit only writes to the `Sandbox` catalog. Account numbers are masked on the screens, in command output, in recorded sessions and in saved probe results (the id map file next to a recording holds the real numbers, on your own disk). They are not masked in a snapshot file and in the approval store, on your own disk, because a restore needs them.
 
 ## Sandbox Window
 
@@ -134,7 +134,7 @@ Lint, unit, contract on the fake, end to end in a headless browser (three sizes)
 
 ### Use it from a coding tool
 
-`sbw mcp` is an MCP server over stdio with nine tools. The plugin works with any MCP client (a program that talks to tools over the MCP protocol). `integrations/mcp-client/mcp.example.json` is an example config. It was run in one coding tool on 22 Dec 2026: the server connected, listed its nine tools and answered a `sandbox_status` call from the real Sandbox. Run it from the repo folder, or change the command to the full path of `sbw.exe`. No other coding tool has been tried.
+`sbw mcp` is an MCP server over stdio with nine tools. The plugin works with any MCP client (a program that talks to tools over the MCP protocol). `integrations/mcp-client/mcp.example.json` is an example config. It was run in one coding tool on 22 Dec 2026: the server connected, listed its nine tools and answered a `sandbox_status` call from the real Sandbox. Run it from the repo folder, or change the command to the full path of `sbw.exe`. In the plugin, the person's yes is the coding tool's own approval step; then `agent_decide` sends the decision with the name that the coding tool passes as `by`. No other coding tool has been tried.
 
 ### Tidy up
 
