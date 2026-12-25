@@ -9,6 +9,8 @@
   --on-teal: #FFFFFF; --on-teal-muted: #BDDFDF; --on-teal-row: rgba(255, 255, 255, .09); --on-teal-line: rgba(255, 255, 255, .22);
   /* the signal colour: coral, only for Action Required */
   --signal: #C6402B; --signal-soft: #FBE4DE; --signal-ink: #8C2616;
+  /* the title bar of the plain terminal window in the recorded walk */
+  --termwin-bar: #F4F9F9;
   /* quiet chips */
   --chip-quiet-bg: #E4ECEE; --chip-quiet-ink: #34484F;
   /* the glass pane */
@@ -245,5 +247,13 @@ details { margin-bottom: var(--gap); } summary { cursor: pointer; padding: 8px 0
 .term .prompt { color: var(--mint); font-weight: 700; }
 .term .cmd { font-weight: 700; }
 .term .dim { color: var(--on-teal-muted); }
+/* a command in a plain terminal window of its own (the app itself has no such screen) */
+.desktop { background: var(--ground); padding: 24px var(--edge-space) 48px; min-height: 70vh; }
+.termwin { max-width: 1100px; margin: 0 auto; background: var(--teal-deeper); border-radius: var(--radius); box-shadow: var(--shadow-modal); overflow: hidden; }
+.termwin-bar { display: flex; align-items: center; gap: var(--gap); padding: 10px var(--edge-space); background: var(--termwin-bar); color: var(--ink); border-bottom: 1px solid var(--edge); font-weight: 700; font-size: 14px; }
+.termwin-title { flex: 1 1 auto; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.termwin-keys { flex: none; color: var(--muted); }
+.termwin-body { padding: var(--edge-space); }
+.termwin-body .term { background: transparent; border-radius: 0; box-shadow: none; padding: 0; margin: 0 0 var(--gap); }
 .intro-steps { padding-left: 1.4em; }
 .intro-steps li { margin: 0 0 6px; }

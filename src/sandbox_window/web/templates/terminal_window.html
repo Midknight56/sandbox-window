@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ product }}</title>
+<link rel="stylesheet" href="/static/app.css">
+</head>
+<body>
+<main class="desktop" data-testid="desktop">
+  <section class="termwin" data-testid="terminal-window" aria-label="Terminal">
+    <div class="termwin-bar"><span class="termwin-title" data-testid="terminal-title">{{ title or "Terminal" }}</span><span class="termwin-keys" aria-hidden="true">&#x2013; &#x25A1; &#x2715;</span></div>
+    <div class="termwin-body">
+{% for block in blocks %}
+<pre class="term" data-testid="terminal"><span class="prompt">&gt;</span> <span class="cmd">{{ block.command | pieces }}</span>
+{{ block.text | pieces }}{% if block.more %}
+<span class="dim">{{ block.more }}</span>{% endif %}
+
+<span class="dim">(took {{ block.took }})</span></pre>
+{% endfor %}
+    </div>
+  </section>
+</main>
+</body>
+</html>

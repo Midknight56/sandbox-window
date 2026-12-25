@@ -30,7 +30,7 @@ What the Sandbox does not allow: the stages Committed and Launched need a valid 
 
 ## What runs on real data in the film
 
-Everything in the film ran live on the real Sandbox catalog on 23 Dec 2026. The outside check prints the saved results of 22 Dec. Nothing is a mock up. The commands in the film ran for real, and each answer ends with the time it took. `sbw decide` is shown with `<approval id>` in place of the real id. The film draws the command line inside the app's frame, so that it is easy to read. On your PC you type the same commands in your own terminal.
+Everything in the film ran live on the real Sandbox catalog on 23 Dec 2026. The outside check prints the saved results of 22 Dec. Nothing is a mock up. The commands in the film ran for real, and each answer ends with the time it took. `sbw decide` is shown with `<approval id>` in place of the real id. The film shows each command in a plain terminal window, the way it looks on your PC. The app itself has no terminal screen.
 
 | Part of the film | What ran | Real data |
 | --- | --- | --- |

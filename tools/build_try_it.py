@@ -146,8 +146,8 @@ def put_bar(html: str, bar: str) -> str:
 
 
 def terminal_page(env, blocks: list[dict], heading: str, notes: list[str], active: str | None = None, board: str = "board.html") -> str:
-    html = env.get_template("terminal.html").render(product="Sandbox Window", catalog="Sandbox", nav=webapp.NAV, active=active,
-                                                    state=None, result=None, error=None, blocks=blocks, heading=heading, notes=notes)
+    # a plain terminal window of its own: the app has no such screen, so the walk does not draw one inside the app's frame
+    html = env.get_template("terminal_window.html").render(product="Sandbox Window", blocks=blocks, title=blocks[-1]["command"] if blocks else "")
     return localise(html, board)
 
 
