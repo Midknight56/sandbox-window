@@ -127,7 +127,7 @@ class McpClient:
         self.other_bucket.acquire()
         return self._rpc("initialize", {
             "protocolVersion": PROTOCOL_VERSION, "capabilities": {},
-            "clientInfo": {"name": self.settings.source_product, "version": "0.2.0",
+            "clientInfo": {"name": self.settings.source_product, "version": "0.2.1",
                            "integrator": self.settings.integrator, "sourceProduct": self.settings.source_product}})
 
     def list_tools(self) -> dict:

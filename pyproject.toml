@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "sandbox-window"
-version = "0.2.0"
+version = "0.2.1"
 description = "A window onto the AWS Partner Central Sandbox, with a shared client kit."
 readme = "README.md"
 requires-python = ">=3.12"
