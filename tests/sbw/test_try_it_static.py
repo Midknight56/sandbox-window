@@ -125,3 +125,12 @@ def test_the_refusal_and_the_numbers_come_from_the_recording(folder):
 def test_the_folder_is_small(folder):
     size = sum(p.stat().st_size for p in folder.rglob("*") if p.is_file())
     assert size < 2_000_000, size
+
+
+def test_no_page_shows_a_machine_time_in_its_words(folder):
+    """A person reads "23 Dec 2026, 08:51:56 UTC", not "2026-12-23T08:51:56.271000+00:00". The command lines and the raw record keep the exact value."""
+    for name, html in text(folder).items():
+        html = re.sub(r"<pre.*?</pre>|<details.*?</details>|<script.*?</script>|<style.*?</style>", " ", html, flags=re.S)
+        visible = re.sub(r"<[^>]+>", " ", html)
+        assert "+00:00" not in visible and not re.search(r"\d{4}-\d{2}-\d{2}T\d{2}:\d{2}", visible), name
+        assert "(polled)" not in visible, name

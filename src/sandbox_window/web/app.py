@@ -56,6 +56,30 @@ def _dates(value: Any) -> Markup:
     return Markup(_DATE.sub(lambda m: f'<span class="nobreak">{m.group(0)}</span>', text))
 
 
+_UTC_TIME = re.compile(r"^(\d{4})-(\d{2})-(\d{2})T(\d{2}):(\d{2}):(\d{2})(?:\.\d+)?(?:\+00:00|Z)$")
+_MONTHS = ("Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec")
+
+
+def _when(value: Any) -> Markup:
+    """A time for a person: "23 Dec 2026, 08:51:56 UTC". The exact value stays in the page (datetime and title), for a script and for the mouse."""
+    text = str(value if value is not None else "")
+    found = _UTC_TIME.match(text)
+    if not found:
+        return Markup(str(escape(text)))
+    year, month, day, hour, minute, second = found.groups()
+    shown = f"{int(day)} {_MONTHS[int(month) - 1]} {year}, {hour}:{minute}:{second} UTC"
+    return Markup(f'<time datetime="{escape(text)}" title="{escape(text)}">{shown}</time>')
+
+
+def _what(value: Any) -> str:
+    """"Opportunity Updated (polled)" as a person says it: "Opportunity updated, found by a check". Other names stay as they are."""
+    text = str(value if value is not None else "")
+    if text.endswith(" (polled)"):
+        words = text[:-len(" (polled)")].split()
+        return " ".join([words[0], *[w.lower() for w in words[1:]]]) + ", found by a check" if words else text
+    return text
+
+
 def _pieces(value: Any) -> Markup:
     """Text where a run of characters with a hyphen, slash or colon in it is kept on one line (an address, an id, a path)."""
     out = []
@@ -83,6 +107,8 @@ def _env(showcase: bool = False) -> Environment:
     env.filters["initials"] = _initials
     env.filters["dates"] = _dates
     env.filters["pieces"] = _pieces
+    env.filters["when"] = _when
+    env.filters["what"] = _what
     env.filters["answer"] = richtext.render
     return env
 

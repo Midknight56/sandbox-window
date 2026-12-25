@@ -388,3 +388,12 @@ def test_the_board_with_no_seed_records_says_so(ctx):
 
 def web_client(c):
     return TestClient(create_app(c, port=PORT), base_url=BASE)
+
+
+def test_times_are_readable_and_the_exact_value_stays_in_the_page(client, ctx):
+    ctx.store.add_event({"utc": "2026-12-23T08:51:56.271000+00:00", "detail_type": "Opportunity Updated (polled)", "catalog": "Sandbox", "identifier": "O16579680"})
+    html = client.get("/events").text
+    visible = re.sub(r"<[^>]+>", " ", html)
+    assert "23 Dec 2026, 08:51:56 UTC" in visible and "+00:00" not in visible
+    assert "Opportunity updated, found by a check" in visible and "polled" not in visible
+    assert 'datetime="2026-12-23T08:51:56.271000+00:00"' in html and 'title="2026-12-23T08:51:56.271000+00:00"' in html

@@ -7,7 +7,7 @@
 {% block aws %}
 <h3>Last run</h3>
 {% if last %}
-<p class="mono">{{ last.utc }}</p>
+<p class="mono">{{ last.utc | when }}</p>
 <div class="table-scroll"><table class="table" data-testid="checks">
   <thead><tr><th>Check</th><th>Result</th><th>Change</th></tr></thead>
   <tbody>
