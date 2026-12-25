@@ -96,7 +96,7 @@ class ApprovalStore:
     def decide(self, mcp: Any, approval_id: str, decision: str, by: str, message: str | None = None) -> AgentTurn:
         """Send the person's decision in the same session. `by` names who decided."""
         if not by or not by.strip():
-            raise ValueError("Say who decided. The name cannot be empty.")
+            raise ValueError("Type the name of the person who decides.")
         row = self.get(approval_id)
         if row["state"] != "pending":
             raise PcError("already_decided", f"This approval is already {row['state']}.")

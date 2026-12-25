@@ -76,8 +76,9 @@ def test_decide_states(tmp_path, now, decision, state, message):
 def test_decide_needs_a_name(tmp_path, now):
     s = store(tmp_path, now)
     (aid,) = s.add(turn(), "app", "O1", {})
-    with pytest.raises(ValueError):
+    with pytest.raises(ValueError) as err:
         s.decide(FakeMcp(), aid, "approve", "")
+    assert str(err.value) == "Type the name of the person who decides."
     assert s.get(aid)["state"] == "pending"
 
 

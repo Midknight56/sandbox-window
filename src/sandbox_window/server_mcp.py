@@ -158,7 +158,7 @@ def build_server(ctx: Context) -> MCPServer:
         The person's own approval step in the harness comes before this call."""
         _need_sandbox(ctx)
         if not by or not by.strip():
-            raise ToolError("Say who decided. `by` cannot be empty.")
+            raise ToolError("Type the name of the person who decides.")
         turn = ctx.approvals.decide(ctx.agent, approval_id, decision, by, message)
         return _out(_turn(ctx, turn))
 

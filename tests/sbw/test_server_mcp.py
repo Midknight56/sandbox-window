@@ -48,8 +48,10 @@ def test_mcp_decide_needs_a_name(make_ctx, fake_ok):
     server = server_mcp.build_server(c)
     asked = call(server, "agent_ask", text="Set it")
     approval_id = asked["approvals"][0]["id"]
-    with pytest.raises(Exception):
+    with pytest.raises(Exception) as err:
         call(server, "agent_decide", approval_id=approval_id, decision="approve", by="  ")
+    assert "Type the name of the person who decides." in str(err.value)
+    assert "cannot be empty" not in str(err.value)
     assert len(agent.calls) == 1
     done = call(server, "agent_decide", approval_id=approval_id, decision="approve", by="Alex")
     assert done["text"] == "done" and done["status"] == "complete"
