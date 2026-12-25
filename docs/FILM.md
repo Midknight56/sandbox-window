@@ -8,7 +8,7 @@ The film is 2:52 long, with a 15 second cut for phones. It shows Sandbox Window 
 | --- | --- | --- |
 | The board | The web screens (`sbw serve --showcase`) | 14 records read live from the Sandbox catalog |
 | The two AWS guide pages | Loaded live, with the sentences marked | AWS's own words |
-| Raw JSON and `sbw list solutions` | The command line | The catalog's records and its empty solution list |
+| Raw JSON, `sbw list opportunities --json` | The command line | The catalog's records |
 | Play the AWS side | One approve that worked, and one change that AWS refused | AWS's own refusal text: an Approved review cannot be changed back |
 | `sbw seed week-of-pipeline` | Run again on the real catalog | 0 made, 11 skipped, 1 deal brought up to date, and AWS's own refusals for Committed and Launched |
 | `sbw snapshot save` and `restore` | Save is real, restore is a dry run | Every record read live |

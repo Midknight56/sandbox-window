@@ -28,13 +28,13 @@ What the Sandbox does not allow: the stages Committed and Launched need a valid 
 
 ## What runs on real data in the film
 
-Everything in the film ran live on the real Sandbox catalog on 22 Dec 2026. Nothing is a mock up. The terminal in the film types a command and runs that exact command. The time each one took is printed under it.
+Everything in the film ran live on the real Sandbox catalog on 23 Dec 2026. The outside check prints the saved results of 22 Dec. Nothing is a mock up. The commands in the film ran for real, and each answer ends with the time it took. `sbw decide` is shown with `<approval id>` in place of the real id. The film draws the command line inside the app's frame, so that it is easy to read. On your PC you type the same commands in your own terminal.
 
 | Part of the film | What ran | Real data |
 | --- | --- | --- |
 | The board | The web screens (`sbw serve --showcase`) | 14 records read live from the Sandbox catalog |
 | The two AWS guide pages | Loaded live, with the sentences marked | AWS's own words |
-| Raw JSON, `sbw list solutions` | The command line | The catalog's records, and its empty solution list |
+| Raw JSON, `sbw list opportunities --json` | The command line | The catalog's records |
 | Play the AWS side | One approve that worked, and one change that AWS refused | AWS's own refusal text (an Approved review cannot be changed back) |
 | `sbw seed week-of-pipeline` | Run again on the real catalog | Created 0, skipped 11, one deal brought up to date, and AWS's own refusals for Committed and Launched |
 | `sbw snapshot save` and `restore` | Save is real; restore is a dry run | Every record read live; nothing is missing today, so nothing is restored |
