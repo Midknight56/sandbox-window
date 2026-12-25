@@ -10,7 +10,7 @@
   <dt>Stage</dt><dd data-testid="record-stage">{{ record.LifeCycle.Stage }}</dd>
   <dt>Next steps</dt><dd>{{ record.LifeCycle.NextSteps | dates }}</dd>
   <dt>Target close</dt><dd>{{ record.LifeCycle.TargetCloseDate }}</dd>
-  <dt>Origin</dt><dd>{{ record.Origin }}</dd>
+  {% if record.get("Origin") %}<dt>Origin</dt><dd>{{ record.Origin }}</dd>{% endif %}
 </dl>
 <p class="problem">{{ record.Project.CustomerBusinessProblem | dates }}</p>
 <details data-testid="raw-record">

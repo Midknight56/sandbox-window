@@ -46,6 +46,10 @@ def make_ctx(rec: dict, kestrel_before: bool, tmp: Path):
     fake = FakePartnerCentral(clock=lambda: datetime(2026, 12, 23, 6, 0, tzinfo=timezone.utc), account="123456789012")
     for row in rec["rows"]:
         fake.opportunities[row["Id"]] = copy.deepcopy(rec["records"].get(row["Id"], row))
+    for record in fake.opportunities.values():   # the recording holds dates as text; the stand in compares dates (else every write answers Conflict)
+        for key in ("LastModifiedDate", "CreatedDate"):
+            if isinstance(record.get(key), str):
+                record[key] = datetime.fromisoformat(record[key])
     if kestrel_before:
         life = fake.opportunities[KESTREL]["LifeCycle"]
         life["Stage"], life["ReviewStatus"] = "Prospect", "Action Required"
@@ -86,6 +90,8 @@ PAGES = {"/": "board.html", "/invitations": "invitations.html", "/benefits": "be
 def localise(html: str, board: str, kestrel_to: str | None = None) -> str:
     """Make a page of the app a plain file: relative links only, no form, no button that needs a server."""
     html = html.replace('href="/static/', 'href="static/').replace('src="/static/', 'src="static/')
+    html = html.replace('class="home" href="/"', 'class="home" href="index.html"')      # the name in the header goes to the start of the walk
+    html = re.sub(r'(other records? (?:is|are) hidden\.)(</span>|</p>)', r'\1 They are test records of other runs. In the app, Show everything lists them.\2', html)
 
     def link(m: re.Match) -> str:
         target = m.group(1)
@@ -121,7 +127,8 @@ def no_poll(html: str) -> str:
 
 def walk_bar(index: int, total: int, text: str, prev: str | None, nxt: str | None) -> str:
     back = f'<a class="btn" href="{prev}" data-testid="walk-back">Back</a>' if prev else ""
-    more = f'<a class="btn primary" href="{nxt}" data-testid="walk-next">Next</a>' if nxt else ""
+    label = "To the start" if index == total else "Next"        # the last step goes back to the start, not to another page
+    more = f'<a class="btn primary" href="{nxt}" data-testid="walk-next">{label}</a>' if nxt else ""
     return (f'<div class="walk" data-testid="walk"><span class="walk-count">Recorded walk through, step {index} of {total}</span>'
             f'<span class="walk-text" data-testid="walk-text">{text}</span>'
             f'<span class="walk-links">{back}{more}<a class="btn" href="index.html" data-testid="walk-all">All steps</a></span></div>')
@@ -173,6 +180,15 @@ def main(out: Path) -> int:
     # the app's own route plays the AWS side, then tries a change on an Approved record
     approved = post(cb, f"/o/{KESTREL}/play", {"action": "approve", "comments": ""})
     refused = post(cb, f"/o/{KESTREL}/play", {"action": "action_required", "comments": "Please add the buyer phone number."})
+    # the stand in must have refused for the right reason, and the review must stand at Approved on the AWS side, before AWS's own words go on the page
+    def aws_review(html: str) -> str | None:
+        found = re.search(r'data-testid="review-status">([^<]*)<', html.split('data-testid="side-aws"')[1])
+        return found.group(1) if found else None
+    assert 'class="notice bad"' not in approved, "step 4 holds an error notice"
+    assert aws_review(approved) == "Approved", f"step 4: the AWS side says {aws_review(approved)}"
+    notice = re.search(r'<div class="notice bad"[^>]*>(.*?)</div>', refused, flags=re.S)
+    assert notice and "ACTION_NOT_PERMITTED" in notice.group(1) and "Conflict" not in notice.group(1), f"step 5: the stand in refused for another reason: {notice and notice.group(1)[:120]}"
+    assert aws_review(refused) == "Approved", f"step 5: the AWS side says {aws_review(refused)}"
     refused = re.sub(r'(<div class="notice bad"[^>]*>).*?(</div>)', lambda m: m.group(1) + REFUSED + m.group(2), refused, count=1, flags=re.S)
     assert REFUSED in refused, "the refusal text is not on the page"
 
@@ -217,7 +233,7 @@ def main(out: Path) -> int:
     nav_target = lambda i: steps[i][1] if 0 <= i < total else None
 
     def step(i: int, html: str) -> None:
-        bar = walk_bar(i + 1, total, steps[i][2], nav_target(i - 1) or "index.html", nav_target(i + 1) or "about.html")
+        bar = walk_bar(i + 1, total, steps[i][2], nav_target(i - 1) or "index.html", nav_target(i + 1) or "index.html")
         files[steps[i][1]] = put_bar(html, bar)
 
     play_note = "The walk through plays one deal. In the app, the Approve and Ask for changes buttons play the AWS review of any deal."
@@ -281,7 +297,7 @@ def main(out: Path) -> int:
     for name, html in menu.items():
         h = localise(html, "board.html")
         if name == "seed.html":
-            h = drop_forms(h, "In the app these buttons seed, save and restore. The recorded walk through shows them in step 6 and step 8.")
+            h = drop_forms(h, "In the app, this page has a button for each of these: seed, save and restore. The walk shows them in steps 6 and 8.")
         if name == "events.html":
             h = no_poll(h)
         files[name] = put_bar(h, menu_bar())

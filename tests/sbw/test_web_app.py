@@ -91,10 +91,12 @@ def test_api_missing_opportunity(client):
 
 
 def test_detail_page_shows_record_summary_and_buttons(client, seeded):
+    seeded.backend.opportunities[oid(seeded, "harbour-loom")]["Origin"] = ""          # the real API gives no Origin on a read
     html = client.get(f"/o/{oid(seeded, 'harbour-loom')}").text
     for testid in ("play-approve", "play-action-required", "raw-record", "aws-summary", "review-status"):
         assert f'data-testid="{testid}"' in html, testid
     assert "Pending Submission" in html and "score" not in html.lower()
+    assert "<dt>Origin</dt><dd></dd>" not in html          # the real API gives no Origin here: no empty label
 
 
 def test_detail_page_missing_record_shows_the_error(client):

@@ -96,12 +96,14 @@ def test_the_walk_goes_from_the_first_step_to_the_last_with_next(tab):
         assert f"step {i} of 16" in page.inner_text('[data-testid="walk"]')
         page.locator('[data-testid="walk-next"]').click()
         page.wait_for_load_state("load")
-    assert page.url.endswith("about.html")
+    assert page.url.endswith("index.html")      # the last step goes back to the start
 
 
 @pytest.mark.parametrize("name", SAMPLE)
 def test_no_word_is_cut_and_nothing_scrolls_sideways(tab, name):
     open_(tab, name)
+    assert tab["page"].evaluate("Array.from(document.querySelectorAll('pre.term')).filter(e => e.scrollWidth > e.clientWidth + 1).length") == 0, \
+        f"{name}: a long word is cut in a terminal block"
     result = tab["page"].evaluate(CUT)
     assert result["tokens"] > 5
     assert not result["fails"], result["fails"][:5]

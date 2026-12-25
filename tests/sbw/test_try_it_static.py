@@ -31,6 +31,7 @@ def test_the_folder_has_an_index_16_steps_and_the_app_screens(folder):
     assert {f"step-{i:02d}.html" for i in range(1, 17)} <= names
     for page in ("board", "invitations", "benefits", "revenue", "events", "sessions", "seed", "contract", "about"):
         assert f"{page}.html" in names
+        assert 'class="home" href="index.html"' in (folder / f"{page}.html").read_text(encoding="utf-8"), f"{page}: the name in the header links to the start"
     assert (folder / "static" / "app.css").is_file() and (folder / "static" / "app.js").is_file()
     assert list((folder / "static" / "fonts").glob("*.woff2"))
 
@@ -103,9 +104,22 @@ def test_every_walk_step_has_a_bar_with_back_next_and_all_steps(folder):
         assert f"step {i} of 16" in html
         assert 'data-testid="walk-next"' in html and 'data-testid="walk-all"' in html
         assert ('data-testid="walk-back"' in html) == (i > 0)
+    last = (folder / "step-16.html").read_text(encoding="utf-8")
+    assert re.search(r'href="index.html" data-testid="walk-next">To the start<', last), "the last button goes to the start"
 
 
 def test_the_refusal_and_the_numbers_come_from_the_recording(folder):
+    pages_ = text(folder)
+    aws = lambda h: h.split('data-testid="side-aws"')[1]
+    assert re.search(r'data-testid="review-status">Action Required<', aws(pages_["step-03.html"]))
+    for step in ("step-04.html", "step-05.html"):        # the review really turns Approved, and stays Approved
+        assert re.search(r'data-testid="review-status">Approved<', aws(pages_[step])), f"{step}: the AWS side does not say Approved"
+    assert 'class="notice bad"' not in pages_["step-04.html"], "step 4 holds an error notice"
+    assert "ConflictException" not in "".join(pages_.values()) and "changed after you read it" not in "".join(pages_.values())
+    assert not [n for n, h in pages_.items() if re.search(r"<dt>Origin</dt>\s*<dd>\s*</dd>", h)], "an empty Origin label"
+    for name in ("step-02.html", "step-07.html", "board.html"):
+        assert "They are test records of other runs. In the app, Show everything lists them." in pages_[name], name
+    assert "In the app, this page has a button for each of these: seed, save and restore. The walk shows them in steps 6 and 8." in pages_["seed.html"]
     refused = (folder / "step-05.html").read_text(encoding="utf-8")
     assert "is not editable if status is Approved" in refused
     board = (folder / "step-07.html").read_text(encoding="utf-8")

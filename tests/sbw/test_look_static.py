@@ -74,6 +74,7 @@ def web(ctx, **kw):
 def test_the_pane_is_a_real_part_of_every_page(seeded, path):
     html = web(seeded).get(path).text
     assert 'class="glass-pane"' in html and "glass-line" not in html
+    assert 'class="home" href="/"' in html                         # the name in the header links to the start
     assert 'class="mark"' in html                                 # the small mark in the header
     assert "<svg" in html and 'aria-hidden="true"' in html
 

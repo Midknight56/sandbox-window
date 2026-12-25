@@ -18,6 +18,7 @@ CUT = """
   for (let node = walker.nextNode(); node; node = walker.nextNode()) {
     const owner = node.parentElement;
     if (!owner || skip.has(owner.tagName)) continue;
+    if (owner.closest('pre.term')) continue;   // a terminal block wraps a long address at its edge; test_try_it checks that it never scrolls sideways
     const style = getComputedStyle(owner);
     if (style.visibility === 'hidden' || style.display === 'none') continue;
     const re = /\\S+/g;
